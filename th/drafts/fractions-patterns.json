@@ -1,1 +1,2317 @@
-[{"id":"th-p3-frac-001","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"fraction representation","difficulty":"basic","format":"mcq","stem":{"th":"แบ่งกระดาษเป็น 5 ส่วนเท่า ๆ กัน ระบายสี 2 ส่วน เขียนเศษส่วนของส่วนที่ระบายสี","en":"A sheet is divided into 5 equal parts. 2 parts are coloured. What fraction is coloured?"},"hint":{"th":"ตัวเศษคือจำนวนส่วนที่ระบายสี ตัวส่วนคือจำนวนส่วนทั้งหมด","en":"The numerator counts coloured parts; the denominator counts all equal parts."},"solution":{"th":"ระบายสี 2 จาก 5 ส่วน จึงได้ 2/5","en":"2 of 5 equal parts are coloured, so the fraction is 2/5."},"options":[{"id":"1/5","label":"1/5"},{"id":"3/5","label":"3/5"},{"id":"0/5","label":"0/5"},{"id":"2/5","label":"2/5"}],"answer":"2/5","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"represent","n":2,"d":5}},{"id":"th-p3-frac-002","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"fraction representation","difficulty":"basic","format":"mcq","stem":{"th":"แบ่งกระดาษเป็น 6 ส่วนเท่า ๆ กัน ระบายสี 3 ส่วน เขียนเศษส่วนของส่วนที่ระบายสี","en":"A sheet is divided into 6 equal parts. 3 parts are coloured. What fraction is coloured?"},"hint":{"th":"ตัวเศษคือจำนวนส่วนที่ระบายสี ตัวส่วนคือจำนวนส่วนทั้งหมด","en":"The numerator counts coloured parts; the denominator counts all equal parts."},"solution":{"th":"ระบายสี 3 จาก 6 ส่วน จึงได้ 3/6","en":"3 of 6 equal parts are coloured, so the fraction is 3/6."},"options":[{"id":"4/6","label":"4/6"},{"id":"1/6","label":"1/6"},{"id":"3/6","label":"3/6"},{"id":"2/6","label":"2/6"}],"answer":"3/6","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"represent","n":3,"d":6}},{"id":"th-p3-frac-003","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"fraction representation","difficulty":"basic","format":"mcq","stem":{"th":"แบ่งกระดาษเป็น 7 ส่วนเท่า ๆ กัน ระบายสี 4 ส่วน เขียนเศษส่วนของส่วนที่ระบายสี","en":"A sheet is divided into 7 equal parts. 4 parts are coloured. What fraction is coloured?"},"hint":{"th":"ตัวเศษคือจำนวนส่วนที่ระบายสี ตัวส่วนคือจำนวนส่วนทั้งหมด","en":"The numerator counts coloured parts; the denominator counts all equal parts."},"solution":{"th":"ระบายสี 4 จาก 7 ส่วน จึงได้ 4/7","en":"4 of 7 equal parts are coloured, so the fraction is 4/7."},"options":[{"id":"2/7","label":"2/7"},{"id":"4/7","label":"4/7"},{"id":"3/7","label":"3/7"},{"id":"5/7","label":"5/7"}],"answer":"4/7","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"represent","n":4,"d":7}},{"id":"th-p3-frac-004","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"fraction representation","difficulty":"basic","format":"mcq","stem":{"th":"แบ่งกระดาษเป็น 8 ส่วนเท่า ๆ กัน ระบายสี 2 ส่วน เขียนเศษส่วนของส่วนที่ระบายสี","en":"A sheet is divided into 8 equal parts. 2 parts are coloured. What fraction is coloured?"},"hint":{"th":"ตัวเศษคือจำนวนส่วนที่ระบายสี ตัวส่วนคือจำนวนส่วนทั้งหมด","en":"The numerator counts coloured parts; the denominator counts all equal parts."},"solution":{"th":"ระบายสี 2 จาก 8 ส่วน จึงได้ 2/8","en":"2 of 8 equal parts are coloured, so the fraction is 2/8."},"options":[{"id":"2/8","label":"2/8"},{"id":"1/8","label":"1/8"},{"id":"3/8","label":"3/8"},{"id":"0/8","label":"0/8"}],"answer":"2/8","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"represent","n":2,"d":8}},{"id":"th-p3-frac-005","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"fraction representation","difficulty":"basic","format":"mcq","stem":{"th":"แบ่งกระดาษเป็น 9 ส่วนเท่า ๆ กัน ระบายสี 3 ส่วน เขียนเศษส่วนของส่วนที่ระบายสี","en":"A sheet is divided into 9 equal parts. 3 parts are coloured. What fraction is coloured?"},"hint":{"th":"ตัวเศษคือจำนวนส่วนที่ระบายสี ตัวส่วนคือจำนวนส่วนทั้งหมด","en":"The numerator counts coloured parts; the denominator counts all equal parts."},"solution":{"th":"ระบายสี 3 จาก 9 ส่วน จึงได้ 3/9","en":"3 of 9 equal parts are coloured, so the fraction is 3/9."},"options":[{"id":"2/9","label":"2/9"},{"id":"4/9","label":"4/9"},{"id":"1/9","label":"1/9"},{"id":"3/9","label":"3/9"}],"answer":"3/9","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"represent","n":3,"d":9}},{"id":"th-p3-frac-006","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"fraction representation","difficulty":"basic","format":"mcq","stem":{"th":"แบ่งกระดาษเป็น 10 ส่วนเท่า ๆ กัน ระบายสี 4 ส่วน เขียนเศษส่วนของส่วนที่ระบายสี","en":"A sheet is divided into 10 equal parts. 4 parts are coloured. What fraction is coloured?"},"hint":{"th":"ตัวเศษคือจำนวนส่วนที่ระบายสี ตัวส่วนคือจำนวนส่วนทั้งหมด","en":"The numerator counts coloured parts; the denominator counts all equal parts."},"solution":{"th":"ระบายสี 4 จาก 10 ส่วน จึงได้ 4/10","en":"4 of 10 equal parts are coloured, so the fraction is 4/10."},"options":[{"id":"5/10","label":"5/10"},{"id":"2/10","label":"2/10"},{"id":"4/10","label":"4/10"},{"id":"3/10","label":"3/10"}],"answer":"4/10","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"represent","n":4,"d":10}},{"id":"th-p3-frac-007","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"fraction representation","difficulty":"basic","format":"mcq","stem":{"th":"แบ่งกระดาษเป็น 11 ส่วนเท่า ๆ กัน ระบายสี 2 ส่วน เขียนเศษส่วนของส่วนที่ระบายสี","en":"A sheet is divided into 11 equal parts. 2 parts are coloured. What fraction is coloured?"},"hint":{"th":"ตัวเศษคือจำนวนส่วนที่ระบายสี ตัวส่วนคือจำนวนส่วนทั้งหมด","en":"The numerator counts coloured parts; the denominator counts all equal parts."},"solution":{"th":"ระบายสี 2 จาก 11 ส่วน จึงได้ 2/11","en":"2 of 11 equal parts are coloured, so the fraction is 2/11."},"options":[{"id":"0/11","label":"0/11"},{"id":"2/11","label":"2/11"},{"id":"1/11","label":"1/11"},{"id":"3/11","label":"3/11"}],"answer":"2/11","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"represent","n":2,"d":11}},{"id":"th-p3-frac-008","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"fraction representation","difficulty":"basic","format":"mcq","stem":{"th":"แบ่งกระดาษเป็น 12 ส่วนเท่า ๆ กัน ระบายสี 3 ส่วน เขียนเศษส่วนของส่วนที่ระบายสี","en":"A sheet is divided into 12 equal parts. 3 parts are coloured. What fraction is coloured?"},"hint":{"th":"ตัวเศษคือจำนวนส่วนที่ระบายสี ตัวส่วนคือจำนวนส่วนทั้งหมด","en":"The numerator counts coloured parts; the denominator counts all equal parts."},"solution":{"th":"ระบายสี 3 จาก 12 ส่วน จึงได้ 3/12","en":"3 of 12 equal parts are coloured, so the fraction is 3/12."},"options":[{"id":"3/12","label":"3/12"},{"id":"2/12","label":"2/12"},{"id":"4/12","label":"4/12"},{"id":"1/12","label":"1/12"}],"answer":"3/12","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"represent","n":3,"d":12}},{"id":"th-p3-frac-009","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"fraction representation","difficulty":"basic","format":"mcq","stem":{"th":"แบ่งกระดาษเป็น 13 ส่วนเท่า ๆ กัน ระบายสี 4 ส่วน เขียนเศษส่วนของส่วนที่ระบายสี","en":"A sheet is divided into 13 equal parts. 4 parts are coloured. What fraction is coloured?"},"hint":{"th":"ตัวเศษคือจำนวนส่วนที่ระบายสี ตัวส่วนคือจำนวนส่วนทั้งหมด","en":"The numerator counts coloured parts; the denominator counts all equal parts."},"solution":{"th":"ระบายสี 4 จาก 13 ส่วน จึงได้ 4/13","en":"4 of 13 equal parts are coloured, so the fraction is 4/13."},"options":[{"id":"3/13","label":"3/13"},{"id":"5/13","label":"5/13"},{"id":"2/13","label":"2/13"},{"id":"4/13","label":"4/13"}],"answer":"4/13","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"represent","n":4,"d":13}},{"id":"th-p3-frac-010","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"fraction representation","difficulty":"basic","format":"mcq","stem":{"th":"แบ่งกระดาษเป็น 14 ส่วนเท่า ๆ กัน ระบายสี 2 ส่วน เขียนเศษส่วนของส่วนที่ระบายสี","en":"A sheet is divided into 14 equal parts. 2 parts are coloured. What fraction is coloured?"},"hint":{"th":"ตัวเศษคือจำนวนส่วนที่ระบายสี ตัวส่วนคือจำนวนส่วนทั้งหมด","en":"The numerator counts coloured parts; the denominator counts all equal parts."},"solution":{"th":"ระบายสี 2 จาก 14 ส่วน จึงได้ 2/14","en":"2 of 14 equal parts are coloured, so the fraction is 2/14."},"options":[{"id":"3/14","label":"3/14"},{"id":"0/14","label":"0/14"},{"id":"2/14","label":"2/14"},{"id":"1/14","label":"1/14"}],"answer":"2/14","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"represent","n":2,"d":14}},{"id":"th-p3-frac-011","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"same-denominator comparison","difficulty":"basic","format":"mcq","stem":{"th":"เศษส่วนใดมากที่สุด: 1/6, 3/6, 2/6, 4/6?","en":"Which fraction is greatest: 1/6, 3/6, 2/6, 4/6?"},"hint":{"th":"เมื่อตัวส่วนเท่ากัน ให้เปรียบเทียบตัวเศษ","en":"With equal denominators, compare numerators."},"solution":{"th":"4 เป็นตัวเศษที่มากที่สุด ดังนั้น 4/6 มากที่สุด","en":"4 is the greatest numerator, so 4/6 is greatest."},"options":[{"id":"4/6","label":"4/6"},{"id":"1/6","label":"1/6"},{"id":"3/6","label":"3/6"},{"id":"2/6","label":"2/6"}],"answer":"4/6","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"max","numerators":[1,3,2,4],"d":6}},{"id":"th-p3-frac-012","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"same-denominator comparison","difficulty":"basic","format":"mcq","stem":{"th":"เศษส่วนใดมากที่สุด: 2/7, 4/7, 3/7, 5/7?","en":"Which fraction is greatest: 2/7, 4/7, 3/7, 5/7?"},"hint":{"th":"เมื่อตัวส่วนเท่ากัน ให้เปรียบเทียบตัวเศษ","en":"With equal denominators, compare numerators."},"solution":{"th":"5 เป็นตัวเศษที่มากที่สุด ดังนั้น 5/7 มากที่สุด","en":"5 is the greatest numerator, so 5/7 is greatest."},"options":[{"id":"2/7","label":"2/7"},{"id":"4/7","label":"4/7"},{"id":"3/7","label":"3/7"},{"id":"5/7","label":"5/7"}],"answer":"5/7","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"max","numerators":[2,4,3,5],"d":7}},{"id":"th-p3-frac-013","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"same-denominator comparison","difficulty":"basic","format":"mcq","stem":{"th":"เศษส่วนใดมากที่สุด: 3/8, 5/8, 4/8, 6/8?","en":"Which fraction is greatest: 3/8, 5/8, 4/8, 6/8?"},"hint":{"th":"เมื่อตัวส่วนเท่ากัน ให้เปรียบเทียบตัวเศษ","en":"With equal denominators, compare numerators."},"solution":{"th":"6 เป็นตัวเศษที่มากที่สุด ดังนั้น 6/8 มากที่สุด","en":"6 is the greatest numerator, so 6/8 is greatest."},"options":[{"id":"5/8","label":"5/8"},{"id":"4/8","label":"4/8"},{"id":"6/8","label":"6/8"},{"id":"3/8","label":"3/8"}],"answer":"6/8","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"max","numerators":[3,5,4,6],"d":8}},{"id":"th-p3-frac-014","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"same-denominator comparison","difficulty":"basic","format":"mcq","stem":{"th":"เศษส่วนใดมากที่สุด: 1/9, 3/9, 2/9, 4/9?","en":"Which fraction is greatest: 1/9, 3/9, 2/9, 4/9?"},"hint":{"th":"เมื่อตัวส่วนเท่ากัน ให้เปรียบเทียบตัวเศษ","en":"With equal denominators, compare numerators."},"solution":{"th":"4 เป็นตัวเศษที่มากที่สุด ดังนั้น 4/9 มากที่สุด","en":"4 is the greatest numerator, so 4/9 is greatest."},"options":[{"id":"2/9","label":"2/9"},{"id":"4/9","label":"4/9"},{"id":"1/9","label":"1/9"},{"id":"3/9","label":"3/9"}],"answer":"4/9","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"max","numerators":[1,3,2,4],"d":9}},{"id":"th-p3-frac-015","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"same-denominator comparison","difficulty":"basic","format":"mcq","stem":{"th":"เศษส่วนใดมากที่สุด: 2/10, 4/10, 3/10, 5/10?","en":"Which fraction is greatest: 2/10, 4/10, 3/10, 5/10?"},"hint":{"th":"เมื่อตัวส่วนเท่ากัน ให้เปรียบเทียบตัวเศษ","en":"With equal denominators, compare numerators."},"solution":{"th":"5 เป็นตัวเศษที่มากที่สุด ดังนั้น 5/10 มากที่สุด","en":"5 is the greatest numerator, so 5/10 is greatest."},"options":[{"id":"5/10","label":"5/10"},{"id":"2/10","label":"2/10"},{"id":"4/10","label":"4/10"},{"id":"3/10","label":"3/10"}],"answer":"5/10","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"max","numerators":[2,4,3,5],"d":10}},{"id":"th-p3-frac-016","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"same-denominator comparison","difficulty":"basic","format":"mcq","stem":{"th":"เศษส่วนใดมากที่สุด: 3/11, 5/11, 4/11, 6/11?","en":"Which fraction is greatest: 3/11, 5/11, 4/11, 6/11?"},"hint":{"th":"เมื่อตัวส่วนเท่ากัน ให้เปรียบเทียบตัวเศษ","en":"With equal denominators, compare numerators."},"solution":{"th":"6 เป็นตัวเศษที่มากที่สุด ดังนั้น 6/11 มากที่สุด","en":"6 is the greatest numerator, so 6/11 is greatest."},"options":[{"id":"3/11","label":"3/11"},{"id":"5/11","label":"5/11"},{"id":"4/11","label":"4/11"},{"id":"6/11","label":"6/11"}],"answer":"6/11","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"max","numerators":[3,5,4,6],"d":11}},{"id":"th-p3-frac-017","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"same-denominator comparison","difficulty":"basic","format":"mcq","stem":{"th":"เศษส่วนใดมากที่สุด: 1/12, 3/12, 2/12, 4/12?","en":"Which fraction is greatest: 1/12, 3/12, 2/12, 4/12?"},"hint":{"th":"เมื่อตัวส่วนเท่ากัน ให้เปรียบเทียบตัวเศษ","en":"With equal denominators, compare numerators."},"solution":{"th":"4 เป็นตัวเศษที่มากที่สุด ดังนั้น 4/12 มากที่สุด","en":"4 is the greatest numerator, so 4/12 is greatest."},"options":[{"id":"3/12","label":"3/12"},{"id":"2/12","label":"2/12"},{"id":"4/12","label":"4/12"},{"id":"1/12","label":"1/12"}],"answer":"4/12","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"max","numerators":[1,3,2,4],"d":12}},{"id":"th-p3-frac-018","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"same-denominator comparison","difficulty":"basic","format":"mcq","stem":{"th":"เศษส่วนใดมากที่สุด: 2/13, 4/13, 3/13, 5/13?","en":"Which fraction is greatest: 2/13, 4/13, 3/13, 5/13?"},"hint":{"th":"เมื่อตัวส่วนเท่ากัน ให้เปรียบเทียบตัวเศษ","en":"With equal denominators, compare numerators."},"solution":{"th":"5 เป็นตัวเศษที่มากที่สุด ดังนั้น 5/13 มากที่สุด","en":"5 is the greatest numerator, so 5/13 is greatest."},"options":[{"id":"3/13","label":"3/13"},{"id":"5/13","label":"5/13"},{"id":"2/13","label":"2/13"},{"id":"4/13","label":"4/13"}],"answer":"5/13","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"max","numerators":[2,4,3,5],"d":13}},{"id":"th-p3-frac-019","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"same-denominator comparison","difficulty":"basic","format":"mcq","stem":{"th":"เศษส่วนใดมากที่สุด: 3/14, 5/14, 4/14, 6/14?","en":"Which fraction is greatest: 3/14, 5/14, 4/14, 6/14?"},"hint":{"th":"เมื่อตัวส่วนเท่ากัน ให้เปรียบเทียบตัวเศษ","en":"With equal denominators, compare numerators."},"solution":{"th":"6 เป็นตัวเศษที่มากที่สุด ดังนั้น 6/14 มากที่สุด","en":"6 is the greatest numerator, so 6/14 is greatest."},"options":[{"id":"6/14","label":"6/14"},{"id":"3/14","label":"3/14"},{"id":"5/14","label":"5/14"},{"id":"4/14","label":"4/14"}],"answer":"6/14","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"max","numerators":[3,5,4,6],"d":14}},{"id":"th-p3-frac-020","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"same-denominator comparison","difficulty":"basic","format":"mcq","stem":{"th":"เศษส่วนใดมากที่สุด: 1/15, 3/15, 2/15, 4/15?","en":"Which fraction is greatest: 1/15, 3/15, 2/15, 4/15?"},"hint":{"th":"เมื่อตัวส่วนเท่ากัน ให้เปรียบเทียบตัวเศษ","en":"With equal denominators, compare numerators."},"solution":{"th":"4 เป็นตัวเศษที่มากที่สุด ดังนั้น 4/15 มากที่สุด","en":"4 is the greatest numerator, so 4/15 is greatest."},"options":[{"id":"1/15","label":"1/15"},{"id":"3/15","label":"3/15"},{"id":"2/15","label":"2/15"},{"id":"4/15","label":"4/15"}],"answer":"4/15","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"max","numerators":[1,3,2,4],"d":15}},{"id":"th-p3-frac-021","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"same-denominator addition","difficulty":"basic","format":"mcq","stem":{"th":"จงหาผลบวก 2/8 + 2/8 (ตอบโดยคงตัวส่วนเดิม)","en":"Find 2/8 + 2/8. Keep the original denominator."},"hint":{"th":"บวกตัวเศษและคงตัวส่วนเดิม","en":"Add the numerators and keep the denominator."},"solution":{"th":"(2 + 2)/8 = 4/8","en":"(2 + 2)/8 = 4/8"},"options":[{"id":"3/8","label":"3/8"},{"id":"5/8","label":"5/8"},{"id":"2/8","label":"2/8"},{"id":"4/8","label":"4/8"}],"answer":"4/8","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"add","a":2,"b":2,"d":8}},{"id":"th-p3-frac-022","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"same-denominator addition","difficulty":"basic","format":"mcq","stem":{"th":"จงหาผลบวก 3/9 + 3/9 (ตอบโดยคงตัวส่วนเดิม)","en":"Find 3/9 + 3/9. Keep the original denominator."},"hint":{"th":"บวกตัวเศษและคงตัวส่วนเดิม","en":"Add the numerators and keep the denominator."},"solution":{"th":"(3 + 3)/9 = 6/9","en":"(3 + 3)/9 = 6/9"},"options":[{"id":"7/9","label":"7/9"},{"id":"4/9","label":"4/9"},{"id":"6/9","label":"6/9"},{"id":"5/9","label":"5/9"}],"answer":"6/9","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"add","a":3,"b":3,"d":9}},{"id":"th-p3-frac-023","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"same-denominator addition","difficulty":"basic","format":"mcq","stem":{"th":"จงหาผลบวก 4/10 + 2/10 (ตอบโดยคงตัวส่วนเดิม)","en":"Find 4/10 + 2/10. Keep the original denominator."},"hint":{"th":"บวกตัวเศษและคงตัวส่วนเดิม","en":"Add the numerators and keep the denominator."},"solution":{"th":"(4 + 2)/10 = 6/10","en":"(4 + 2)/10 = 6/10"},"options":[{"id":"4/10","label":"4/10"},{"id":"6/10","label":"6/10"},{"id":"5/10","label":"5/10"},{"id":"7/10","label":"7/10"}],"answer":"6/10","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"add","a":4,"b":2,"d":10}},{"id":"th-p3-frac-024","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"same-denominator addition","difficulty":"basic","format":"mcq","stem":{"th":"จงหาผลบวก 2/11 + 3/11 (ตอบโดยคงตัวส่วนเดิม)","en":"Find 2/11 + 3/11. Keep the original denominator."},"hint":{"th":"บวกตัวเศษและคงตัวส่วนเดิม","en":"Add the numerators and keep the denominator."},"solution":{"th":"(2 + 3)/11 = 5/11","en":"(2 + 3)/11 = 5/11"},"options":[{"id":"5/11","label":"5/11"},{"id":"4/11","label":"4/11"},{"id":"6/11","label":"6/11"},{"id":"3/11","label":"3/11"}],"answer":"5/11","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"add","a":2,"b":3,"d":11}},{"id":"th-p3-frac-025","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"same-denominator addition","difficulty":"basic","format":"mcq","stem":{"th":"จงหาผลบวก 3/12 + 2/12 (ตอบโดยคงตัวส่วนเดิม)","en":"Find 3/12 + 2/12. Keep the original denominator."},"hint":{"th":"บวกตัวเศษและคงตัวส่วนเดิม","en":"Add the numerators and keep the denominator."},"solution":{"th":"(3 + 2)/12 = 5/12","en":"(3 + 2)/12 = 5/12"},"options":[{"id":"4/12","label":"4/12"},{"id":"6/12","label":"6/12"},{"id":"3/12","label":"3/12"},{"id":"5/12","label":"5/12"}],"answer":"5/12","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"add","a":3,"b":2,"d":12}},{"id":"th-p3-frac-026","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"same-denominator addition","difficulty":"basic","format":"mcq","stem":{"th":"จงหาผลบวก 4/13 + 3/13 (ตอบโดยคงตัวส่วนเดิม)","en":"Find 4/13 + 3/13. Keep the original denominator."},"hint":{"th":"บวกตัวเศษและคงตัวส่วนเดิม","en":"Add the numerators and keep the denominator."},"solution":{"th":"(4 + 3)/13 = 7/13","en":"(4 + 3)/13 = 7/13"},"options":[{"id":"8/13","label":"8/13"},{"id":"5/13","label":"5/13"},{"id":"7/13","label":"7/13"},{"id":"6/13","label":"6/13"}],"answer":"7/13","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"add","a":4,"b":3,"d":13}},{"id":"th-p3-frac-027","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"same-denominator addition","difficulty":"basic","format":"mcq","stem":{"th":"จงหาผลบวก 2/14 + 2/14 (ตอบโดยคงตัวส่วนเดิม)","en":"Find 2/14 + 2/14. Keep the original denominator."},"hint":{"th":"บวกตัวเศษและคงตัวส่วนเดิม","en":"Add the numerators and keep the denominator."},"solution":{"th":"(2 + 2)/14 = 4/14","en":"(2 + 2)/14 = 4/14"},"options":[{"id":"2/14","label":"2/14"},{"id":"4/14","label":"4/14"},{"id":"3/14","label":"3/14"},{"id":"5/14","label":"5/14"}],"answer":"4/14","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"add","a":2,"b":2,"d":14}},{"id":"th-p3-frac-028","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"same-denominator addition","difficulty":"basic","format":"mcq","stem":{"th":"จงหาผลบวก 3/15 + 3/15 (ตอบโดยคงตัวส่วนเดิม)","en":"Find 3/15 + 3/15. Keep the original denominator."},"hint":{"th":"บวกตัวเศษและคงตัวส่วนเดิม","en":"Add the numerators and keep the denominator."},"solution":{"th":"(3 + 3)/15 = 6/15","en":"(3 + 3)/15 = 6/15"},"options":[{"id":"6/15","label":"6/15"},{"id":"5/15","label":"5/15"},{"id":"7/15","label":"7/15"},{"id":"4/15","label":"4/15"}],"answer":"6/15","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"add","a":3,"b":3,"d":15}},{"id":"th-p3-frac-029","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"same-denominator addition","difficulty":"basic","format":"mcq","stem":{"th":"จงหาผลบวก 4/16 + 2/16 (ตอบโดยคงตัวส่วนเดิม)","en":"Find 4/16 + 2/16. Keep the original denominator."},"hint":{"th":"บวกตัวเศษและคงตัวส่วนเดิม","en":"Add the numerators and keep the denominator."},"solution":{"th":"(4 + 2)/16 = 6/16","en":"(4 + 2)/16 = 6/16"},"options":[{"id":"5/16","label":"5/16"},{"id":"7/16","label":"7/16"},{"id":"4/16","label":"4/16"},{"id":"6/16","label":"6/16"}],"answer":"6/16","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"add","a":4,"b":2,"d":16}},{"id":"th-p3-frac-030","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"same-denominator addition","difficulty":"basic","format":"mcq","stem":{"th":"จงหาผลบวก 2/17 + 3/17 (ตอบโดยคงตัวส่วนเดิม)","en":"Find 2/17 + 3/17. Keep the original denominator."},"hint":{"th":"บวกตัวเศษและคงตัวส่วนเดิม","en":"Add the numerators and keep the denominator."},"solution":{"th":"(2 + 3)/17 = 5/17","en":"(2 + 3)/17 = 5/17"},"options":[{"id":"6/17","label":"6/17"},{"id":"3/17","label":"3/17"},{"id":"5/17","label":"5/17"},{"id":"4/17","label":"4/17"}],"answer":"5/17","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"add","a":2,"b":3,"d":17}},{"id":"th-p3-frac-031","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"same-denominator subtraction","difficulty":"intermediate","format":"mcq","stem":{"th":"มีเค้ก 6/9 ของก้อน กินไป 2/9 ของก้อน เหลือเท่าไร (คงตัวส่วนเดิม)?","en":"There is 6/9 of a cake. 2/9 of the whole cake is eaten. What fraction remains? Keep the denominator."},"hint":{"th":"ลบตัวเศษและคงตัวส่วนเดิม","en":"Subtract the numerators and keep the denominator."},"solution":{"th":"(6 − 2)/9 = 4/9","en":"(6 − 2)/9 = 4/9"},"options":[{"id":"6/9","label":"6/9"},{"id":"4/9","label":"4/9"},{"id":"3/9","label":"3/9"},{"id":"5/9","label":"5/9"}],"answer":"4/9","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"subtract","a":6,"b":2,"d":9}},{"id":"th-p3-frac-032","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"same-denominator subtraction","difficulty":"intermediate","format":"mcq","stem":{"th":"มีเค้ก 7/10 ของก้อน กินไป 3/10 ของก้อน เหลือเท่าไร (คงตัวส่วนเดิม)?","en":"There is 7/10 of a cake. 3/10 of the whole cake is eaten. What fraction remains? Keep the denominator."},"hint":{"th":"ลบตัวเศษและคงตัวส่วนเดิม","en":"Subtract the numerators and keep the denominator."},"solution":{"th":"(7 − 3)/10 = 4/10","en":"(7 − 3)/10 = 4/10"},"options":[{"id":"4/10","label":"4/10"},{"id":"3/10","label":"3/10"},{"id":"5/10","label":"5/10"},{"id":"6/10","label":"6/10"}],"answer":"4/10","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"subtract","a":7,"b":3,"d":10}},{"id":"th-p3-frac-033","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"same-denominator subtraction","difficulty":"intermediate","format":"mcq","stem":{"th":"มีเค้ก 8/11 ของก้อน กินไป 2/11 ของก้อน เหลือเท่าไร (คงตัวส่วนเดิม)?","en":"There is 8/11 of a cake. 2/11 of the whole cake is eaten. What fraction remains? Keep the denominator."},"hint":{"th":"ลบตัวเศษและคงตัวส่วนเดิม","en":"Subtract the numerators and keep the denominator."},"solution":{"th":"(8 − 2)/11 = 6/11","en":"(8 − 2)/11 = 6/11"},"options":[{"id":"5/11","label":"5/11"},{"id":"7/11","label":"7/11"},{"id":"8/11","label":"8/11"},{"id":"6/11","label":"6/11"}],"answer":"6/11","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"subtract","a":8,"b":2,"d":11}},{"id":"th-p3-frac-034","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"same-denominator subtraction","difficulty":"intermediate","format":"mcq","stem":{"th":"มีเค้ก 6/12 ของก้อน กินไป 3/12 ของก้อน เหลือเท่าไร (คงตัวส่วนเดิม)?","en":"There is 6/12 of a cake. 3/12 of the whole cake is eaten. What fraction remains? Keep the denominator."},"hint":{"th":"ลบตัวเศษและคงตัวส่วนเดิม","en":"Subtract the numerators and keep the denominator."},"solution":{"th":"(6 − 3)/12 = 3/12","en":"(6 − 3)/12 = 3/12"},"options":[{"id":"4/12","label":"4/12"},{"id":"5/12","label":"5/12"},{"id":"3/12","label":"3/12"},{"id":"2/12","label":"2/12"}],"answer":"3/12","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"subtract","a":6,"b":3,"d":12}},{"id":"th-p3-frac-035","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"same-denominator subtraction","difficulty":"intermediate","format":"mcq","stem":{"th":"มีเค้ก 7/13 ของก้อน กินไป 2/13 ของก้อน เหลือเท่าไร (คงตัวส่วนเดิม)?","en":"There is 7/13 of a cake. 2/13 of the whole cake is eaten. What fraction remains? Keep the denominator."},"hint":{"th":"ลบตัวเศษและคงตัวส่วนเดิม","en":"Subtract the numerators and keep the denominator."},"solution":{"th":"(7 − 2)/13 = 5/13","en":"(7 − 2)/13 = 5/13"},"options":[{"id":"7/13","label":"7/13"},{"id":"5/13","label":"5/13"},{"id":"4/13","label":"4/13"},{"id":"6/13","label":"6/13"}],"answer":"5/13","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"subtract","a":7,"b":2,"d":13}},{"id":"th-p3-frac-036","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"number patterns","difficulty":"intermediate","format":"mcq","stem":{"th":"เติมจำนวนถัดไป: 100, 103, 106, 109, ___","en":"Find the next number: 100, 103, 106, 109, ___"},"hint":{"th":"หาผลต่างระหว่างจำนวนที่อยู่ติดกัน","en":"Find the difference between consecutive numbers."},"solution":{"th":"เพิ่มครั้งละ 3 ดังนั้น 109 + 3 = 112","en":"Increase by 3 each time: 109 + 3 = 112"},"options":[{"id":"112","label":"112"},{"id":"109","label":"109"},{"id":"115","label":"115"},{"id":"118","label":"118"}],"answer":"112","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"pattern","a":100,"step":3}},{"id":"th-p3-frac-037","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"number patterns","difficulty":"intermediate","format":"mcq","stem":{"th":"เติมจำนวนถัดไป: 120, 125, 130, 135, ___","en":"Find the next number: 120, 125, 130, 135, ___"},"hint":{"th":"หาผลต่างระหว่างจำนวนที่อยู่ติดกัน","en":"Find the difference between consecutive numbers."},"solution":{"th":"เพิ่มครั้งละ 5 ดังนั้น 135 + 5 = 140","en":"Increase by 5 each time: 135 + 5 = 140"},"options":[{"id":"135","label":"135"},{"id":"145","label":"145"},{"id":"150","label":"150"},{"id":"140","label":"140"}],"answer":"140","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"pattern","a":120,"step":5}},{"id":"th-p3-frac-038","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"number patterns","difficulty":"intermediate","format":"mcq","stem":{"th":"เติมจำนวนถัดไป: 140, 150, 160, 170, ___","en":"Find the next number: 140, 150, 160, 170, ___"},"hint":{"th":"หาผลต่างระหว่างจำนวนที่อยู่ติดกัน","en":"Find the difference between consecutive numbers."},"solution":{"th":"เพิ่มครั้งละ 10 ดังนั้น 170 + 10 = 180","en":"Increase by 10 each time: 170 + 10 = 180"},"options":[{"id":"190","label":"190"},{"id":"200","label":"200"},{"id":"180","label":"180"},{"id":"170","label":"170"}],"answer":"180","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"pattern","a":140,"step":10}},{"id":"th-p3-frac-039","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"number patterns","difficulty":"intermediate","format":"mcq","stem":{"th":"เติมจำนวนถัดไป: 160, 185, 210, 235, ___","en":"Find the next number: 160, 185, 210, 235, ___"},"hint":{"th":"หาผลต่างระหว่างจำนวนที่อยู่ติดกัน","en":"Find the difference between consecutive numbers."},"solution":{"th":"เพิ่มครั้งละ 25 ดังนั้น 235 + 25 = 260","en":"Increase by 25 each time: 235 + 25 = 260"},"options":[{"id":"310","label":"310"},{"id":"260","label":"260"},{"id":"235","label":"235"},{"id":"285","label":"285"}],"answer":"260","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"pattern","a":160,"step":25}},{"id":"th-p3-frac-040","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"number patterns","difficulty":"intermediate","format":"mcq","stem":{"th":"เติมจำนวนถัดไป: 180, 230, 280, 330, ___","en":"Find the next number: 180, 230, 280, 330, ___"},"hint":{"th":"หาผลต่างระหว่างจำนวนที่อยู่ติดกัน","en":"Find the difference between consecutive numbers."},"solution":{"th":"เพิ่มครั้งละ 50 ดังนั้น 330 + 50 = 380","en":"Increase by 50 each time: 330 + 50 = 380"},"options":[{"id":"380","label":"380"},{"id":"330","label":"330"},{"id":"430","label":"430"},{"id":"480","label":"480"}],"answer":"380","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"pattern","a":180,"step":50}},{"id":"th-p3-frac-041","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"number patterns","difficulty":"intermediate","format":"mcq","stem":{"th":"เติมจำนวนถัดไป: 950, 947, 944, 941, ___","en":"Find the next number: 950, 947, 944, 941, ___"},"hint":{"th":"หาผลต่างระหว่างจำนวนที่อยู่ติดกัน","en":"Find the difference between consecutive numbers."},"solution":{"th":"ลดครั้งละ 3 ดังนั้น 941 − 3 = 938","en":"Decrease by 3 each time: 941 − 3 = 938"},"options":[{"id":"941","label":"941"},{"id":"935","label":"935"},{"id":"932","label":"932"},{"id":"938","label":"938"}],"answer":"938","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"pattern","a":950,"step":-3}},{"id":"th-p3-frac-042","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"number patterns","difficulty":"intermediate","format":"mcq","stem":{"th":"เติมจำนวนถัดไป: 960, 955, 950, 945, ___","en":"Find the next number: 960, 955, 950, 945, ___"},"hint":{"th":"หาผลต่างระหว่างจำนวนที่อยู่ติดกัน","en":"Find the difference between consecutive numbers."},"solution":{"th":"ลดครั้งละ 5 ดังนั้น 945 − 5 = 940","en":"Decrease by 5 each time: 945 − 5 = 940"},"options":[{"id":"935","label":"935"},{"id":"930","label":"930"},{"id":"940","label":"940"},{"id":"945","label":"945"}],"answer":"940","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"pattern","a":960,"step":-5}},{"id":"th-p3-frac-043","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"number patterns","difficulty":"intermediate","format":"mcq","stem":{"th":"เติมจำนวนถัดไป: 970, 960, 950, 940, ___","en":"Find the next number: 970, 960, 950, 940, ___"},"hint":{"th":"หาผลต่างระหว่างจำนวนที่อยู่ติดกัน","en":"Find the difference between consecutive numbers."},"solution":{"th":"ลดครั้งละ 10 ดังนั้น 940 − 10 = 930","en":"Decrease by 10 each time: 940 − 10 = 930"},"options":[{"id":"910","label":"910"},{"id":"930","label":"930"},{"id":"940","label":"940"},{"id":"920","label":"920"}],"answer":"930","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"pattern","a":970,"step":-10}},{"id":"th-p3-frac-044","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"number patterns","difficulty":"intermediate","format":"mcq","stem":{"th":"เติมจำนวนถัดไป: 980, 955, 930, 905, ___","en":"Find the next number: 980, 955, 930, 905, ___"},"hint":{"th":"หาผลต่างระหว่างจำนวนที่อยู่ติดกัน","en":"Find the difference between consecutive numbers."},"solution":{"th":"ลดครั้งละ 25 ดังนั้น 905 − 25 = 880","en":"Decrease by 25 each time: 905 − 25 = 880"},"options":[{"id":"880","label":"880"},{"id":"905","label":"905"},{"id":"855","label":"855"},{"id":"830","label":"830"}],"answer":"880","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"pattern","a":980,"step":-25}},{"id":"th-p3-frac-045","edition":"th","grade":3,"regime":"2551/2560","category":"fractionsPatterns","subskill":"number patterns","difficulty":"intermediate","format":"mcq","stem":{"th":"เติมจำนวนถัดไป: 990, 940, 890, 840, ___","en":"Find the next number: 990, 940, 890, 840, ___"},"hint":{"th":"หาผลต่างระหว่างจำนวนที่อยู่ติดกัน","en":"Find the difference between consecutive numbers."},"solution":{"th":"ลดครั้งละ 50 ดังนั้น 840 − 50 = 790","en":"Decrease by 50 each time: 840 − 50 = 790"},"options":[{"id":"840","label":"840"},{"id":"740","label":"740"},{"id":"690","label":"690"},{"id":"790","label":"790"}],"answer":"790","qaStatus":"draft","provenance":"Original Pocket LaoShi generated item; independent review pending","calculation":{"op":"pattern","a":990,"step":-50}}]
+[
+  {
+    "id": "th-p3-frac-001",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "fraction representation",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "แบ่งกระดาษเป็น 5 ส่วนเท่า ๆ กัน ระบายสี 2 ส่วน เขียนเศษส่วนของส่วนที่ระบายสี",
+      "en": "A sheet is divided into 5 equal parts. 2 parts are coloured. What fraction is coloured?"
+    },
+    "hint": {
+      "th": "ตัวเศษคือจำนวนส่วนที่ระบายสี ตัวส่วนคือจำนวนส่วนทั้งหมด",
+      "en": "The numerator counts coloured parts; the denominator counts all equal parts."
+    },
+    "solution": {
+      "th": "ระบายสี 2 จาก 5 ส่วน จึงได้ 2/5",
+      "en": "2 of 5 equal parts are coloured, so the fraction is 2/5."
+    },
+    "options": [
+      {
+        "id": "1/5",
+        "label": "1/5"
+      },
+      {
+        "id": "3/5",
+        "label": "3/5"
+      },
+      {
+        "id": "0/5",
+        "label": "0/5"
+      },
+      {
+        "id": "2/5",
+        "label": "2/5"
+      }
+    ],
+    "answer": "2/5",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi visual fraction draft; independent review pending",
+    "calculation": {
+      "op": "represent",
+      "n": 2,
+      "d": 5
+    },
+    "diagram": {
+      "kind": "fractionStrip",
+      "parts": 5,
+      "marked": 2,
+      "alt": {
+        "th": "แถบ 5 ช่องเท่า ๆ กัน มี 2 ช่องระบายสี",
+        "en": "Strip of 5 equal cells, 2 coloured"
+      }
+    }
+  },
+  {
+    "id": "th-p3-frac-002",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "fraction representation",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "แบ่งริบบิ้นเป็น 6 ส่วนเท่า ๆ กัน ทำเครื่องหมาย 3 ส่วน คิดเป็นเศษส่วนเท่าไรของทั้งหมด?",
+      "en": "A ribbon is divided into 6 equal parts. 3 parts are marked. What fraction of the whole is this?"
+    },
+    "hint": {
+      "th": "ตัวเศษคือจำนวนส่วนที่ระบายสี ตัวส่วนคือจำนวนส่วนทั้งหมด",
+      "en": "The numerator counts coloured parts; the denominator counts all equal parts."
+    },
+    "solution": {
+      "th": "ระบายสี 3 จาก 6 ส่วน จึงได้ 3/6",
+      "en": "3 of 6 equal parts are coloured, so the fraction is 3/6."
+    },
+    "options": [
+      {
+        "id": "4/6",
+        "label": "4/6"
+      },
+      {
+        "id": "1/6",
+        "label": "1/6"
+      },
+      {
+        "id": "3/6",
+        "label": "3/6"
+      },
+      {
+        "id": "2/6",
+        "label": "2/6"
+      }
+    ],
+    "answer": "3/6",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi visual fraction draft; independent review pending",
+    "calculation": {
+      "op": "represent",
+      "n": 3,
+      "d": 6
+    },
+    "diagram": {
+      "kind": "fractionStrip",
+      "parts": 6,
+      "marked": 3,
+      "alt": {
+        "th": "แถบ 6 ช่องเท่า ๆ กัน มี 3 ช่องทำเครื่องหมาย",
+        "en": "Strip of 6 equal cells, 3 marked"
+      }
+    }
+  },
+  {
+    "id": "th-p3-frac-003",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "fraction representation",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "แบ่งแผ่นช็อกโกแลตเป็น 7 ส่วนเท่า ๆ กัน กินไป 4 ส่วน คิดเป็นเศษส่วนเท่าไรของทั้งหมด?",
+      "en": "A chocolate bar is divided into 7 equal parts. 4 parts are eaten. What fraction of the whole is this?"
+    },
+    "hint": {
+      "th": "ตัวเศษคือจำนวนส่วนที่ระบายสี ตัวส่วนคือจำนวนส่วนทั้งหมด",
+      "en": "The numerator counts coloured parts; the denominator counts all equal parts."
+    },
+    "solution": {
+      "th": "ระบายสี 4 จาก 7 ส่วน จึงได้ 4/7",
+      "en": "4 of 7 equal parts are coloured, so the fraction is 4/7."
+    },
+    "options": [
+      {
+        "id": "2/7",
+        "label": "2/7"
+      },
+      {
+        "id": "4/7",
+        "label": "4/7"
+      },
+      {
+        "id": "3/7",
+        "label": "3/7"
+      },
+      {
+        "id": "5/7",
+        "label": "5/7"
+      }
+    ],
+    "answer": "4/7",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi visual fraction draft; independent review pending",
+    "calculation": {
+      "op": "represent",
+      "n": 4,
+      "d": 7
+    },
+    "diagram": {
+      "kind": "fractionStrip",
+      "parts": 7,
+      "marked": 4,
+      "alt": {
+        "th": "แถบ 7 ช่องเท่า ๆ กัน มี 4 ช่องกินไป",
+        "en": "Strip of 7 equal cells, 4 eaten"
+      }
+    }
+  },
+  {
+    "id": "th-p3-frac-004",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "fraction representation",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "แบ่งกระดาษเป็น 8 ส่วนเท่า ๆ กัน ระบายสี 2 ส่วน เขียนเศษส่วนของส่วนที่ระบายสี",
+      "en": "A sheet is divided into 8 equal parts. 2 parts are coloured. What fraction is coloured?"
+    },
+    "hint": {
+      "th": "ตัวเศษคือจำนวนส่วนที่ระบายสี ตัวส่วนคือจำนวนส่วนทั้งหมด",
+      "en": "The numerator counts coloured parts; the denominator counts all equal parts."
+    },
+    "solution": {
+      "th": "ระบายสี 2 จาก 8 ส่วน จึงได้ 2/8",
+      "en": "2 of 8 equal parts are coloured, so the fraction is 2/8."
+    },
+    "options": [
+      {
+        "id": "2/8",
+        "label": "2/8"
+      },
+      {
+        "id": "1/8",
+        "label": "1/8"
+      },
+      {
+        "id": "3/8",
+        "label": "3/8"
+      },
+      {
+        "id": "0/8",
+        "label": "0/8"
+      }
+    ],
+    "answer": "2/8",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi visual fraction draft; independent review pending",
+    "calculation": {
+      "op": "represent",
+      "n": 2,
+      "d": 8
+    },
+    "diagram": {
+      "kind": "fractionStrip",
+      "parts": 8,
+      "marked": 2,
+      "alt": {
+        "th": "แถบ 8 ช่องเท่า ๆ กัน มี 2 ช่องระบายสี",
+        "en": "Strip of 8 equal cells, 2 coloured"
+      }
+    }
+  },
+  {
+    "id": "th-p3-frac-005",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "fraction representation",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "แบ่งริบบิ้นเป็น 9 ส่วนเท่า ๆ กัน ทำเครื่องหมาย 3 ส่วน คิดเป็นเศษส่วนเท่าไรของทั้งหมด?",
+      "en": "A ribbon is divided into 9 equal parts. 3 parts are marked. What fraction of the whole is this?"
+    },
+    "hint": {
+      "th": "ตัวเศษคือจำนวนส่วนที่ระบายสี ตัวส่วนคือจำนวนส่วนทั้งหมด",
+      "en": "The numerator counts coloured parts; the denominator counts all equal parts."
+    },
+    "solution": {
+      "th": "ระบายสี 3 จาก 9 ส่วน จึงได้ 3/9",
+      "en": "3 of 9 equal parts are coloured, so the fraction is 3/9."
+    },
+    "options": [
+      {
+        "id": "2/9",
+        "label": "2/9"
+      },
+      {
+        "id": "4/9",
+        "label": "4/9"
+      },
+      {
+        "id": "1/9",
+        "label": "1/9"
+      },
+      {
+        "id": "3/9",
+        "label": "3/9"
+      }
+    ],
+    "answer": "3/9",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi visual fraction draft; independent review pending",
+    "calculation": {
+      "op": "represent",
+      "n": 3,
+      "d": 9
+    },
+    "diagram": {
+      "kind": "fractionStrip",
+      "parts": 9,
+      "marked": 3,
+      "alt": {
+        "th": "แถบ 9 ช่องเท่า ๆ กัน มี 3 ช่องทำเครื่องหมาย",
+        "en": "Strip of 9 equal cells, 3 marked"
+      }
+    }
+  },
+  {
+    "id": "th-p3-frac-006",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "fraction representation",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "แบ่งแผ่นช็อกโกแลตเป็น 10 ส่วนเท่า ๆ กัน กินไป 4 ส่วน คิดเป็นเศษส่วนเท่าไรของทั้งหมด?",
+      "en": "A chocolate bar is divided into 10 equal parts. 4 parts are eaten. What fraction of the whole is this?"
+    },
+    "hint": {
+      "th": "ตัวเศษคือจำนวนส่วนที่ระบายสี ตัวส่วนคือจำนวนส่วนทั้งหมด",
+      "en": "The numerator counts coloured parts; the denominator counts all equal parts."
+    },
+    "solution": {
+      "th": "ระบายสี 4 จาก 10 ส่วน จึงได้ 4/10",
+      "en": "4 of 10 equal parts are coloured, so the fraction is 4/10."
+    },
+    "options": [
+      {
+        "id": "5/10",
+        "label": "5/10"
+      },
+      {
+        "id": "2/10",
+        "label": "2/10"
+      },
+      {
+        "id": "4/10",
+        "label": "4/10"
+      },
+      {
+        "id": "3/10",
+        "label": "3/10"
+      }
+    ],
+    "answer": "4/10",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi visual fraction draft; independent review pending",
+    "calculation": {
+      "op": "represent",
+      "n": 4,
+      "d": 10
+    },
+    "diagram": {
+      "kind": "fractionStrip",
+      "parts": 10,
+      "marked": 4,
+      "alt": {
+        "th": "แถบ 10 ช่องเท่า ๆ กัน มี 4 ช่องกินไป",
+        "en": "Strip of 10 equal cells, 4 eaten"
+      }
+    }
+  },
+  {
+    "id": "th-p3-frac-007",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "fraction representation",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "แบ่งกระดาษเป็น 11 ส่วนเท่า ๆ กัน ระบายสี 2 ส่วน เขียนเศษส่วนของส่วนที่ระบายสี",
+      "en": "A sheet is divided into 11 equal parts. 2 parts are coloured. What fraction is coloured?"
+    },
+    "hint": {
+      "th": "ตัวเศษคือจำนวนส่วนที่ระบายสี ตัวส่วนคือจำนวนส่วนทั้งหมด",
+      "en": "The numerator counts coloured parts; the denominator counts all equal parts."
+    },
+    "solution": {
+      "th": "ระบายสี 2 จาก 11 ส่วน จึงได้ 2/11",
+      "en": "2 of 11 equal parts are coloured, so the fraction is 2/11."
+    },
+    "options": [
+      {
+        "id": "0/11",
+        "label": "0/11"
+      },
+      {
+        "id": "2/11",
+        "label": "2/11"
+      },
+      {
+        "id": "1/11",
+        "label": "1/11"
+      },
+      {
+        "id": "3/11",
+        "label": "3/11"
+      }
+    ],
+    "answer": "2/11",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi visual fraction draft; independent review pending",
+    "calculation": {
+      "op": "represent",
+      "n": 2,
+      "d": 11
+    },
+    "diagram": {
+      "kind": "fractionStrip",
+      "parts": 11,
+      "marked": 2,
+      "alt": {
+        "th": "แถบ 11 ช่องเท่า ๆ กัน มี 2 ช่องระบายสี",
+        "en": "Strip of 11 equal cells, 2 coloured"
+      }
+    }
+  },
+  {
+    "id": "th-p3-frac-008",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "fraction representation",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "แบ่งริบบิ้นเป็น 12 ส่วนเท่า ๆ กัน ทำเครื่องหมาย 3 ส่วน คิดเป็นเศษส่วนเท่าไรของทั้งหมด?",
+      "en": "A ribbon is divided into 12 equal parts. 3 parts are marked. What fraction of the whole is this?"
+    },
+    "hint": {
+      "th": "ตัวเศษคือจำนวนส่วนที่ระบายสี ตัวส่วนคือจำนวนส่วนทั้งหมด",
+      "en": "The numerator counts coloured parts; the denominator counts all equal parts."
+    },
+    "solution": {
+      "th": "ระบายสี 3 จาก 12 ส่วน จึงได้ 3/12",
+      "en": "3 of 12 equal parts are coloured, so the fraction is 3/12."
+    },
+    "options": [
+      {
+        "id": "3/12",
+        "label": "3/12"
+      },
+      {
+        "id": "2/12",
+        "label": "2/12"
+      },
+      {
+        "id": "4/12",
+        "label": "4/12"
+      },
+      {
+        "id": "1/12",
+        "label": "1/12"
+      }
+    ],
+    "answer": "3/12",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi visual fraction draft; independent review pending",
+    "calculation": {
+      "op": "represent",
+      "n": 3,
+      "d": 12
+    },
+    "diagram": {
+      "kind": "fractionStrip",
+      "parts": 12,
+      "marked": 3,
+      "alt": {
+        "th": "แถบ 12 ช่องเท่า ๆ กัน มี 3 ช่องทำเครื่องหมาย",
+        "en": "Strip of 12 equal cells, 3 marked"
+      }
+    }
+  },
+  {
+    "id": "th-p3-frac-009",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "fraction representation",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "แบ่งแผ่นช็อกโกแลตเป็น 13 ส่วนเท่า ๆ กัน กินไป 4 ส่วน คิดเป็นเศษส่วนเท่าไรของทั้งหมด?",
+      "en": "A chocolate bar is divided into 13 equal parts. 4 parts are eaten. What fraction of the whole is this?"
+    },
+    "hint": {
+      "th": "ตัวเศษคือจำนวนส่วนที่ระบายสี ตัวส่วนคือจำนวนส่วนทั้งหมด",
+      "en": "The numerator counts coloured parts; the denominator counts all equal parts."
+    },
+    "solution": {
+      "th": "ระบายสี 4 จาก 13 ส่วน จึงได้ 4/13",
+      "en": "4 of 13 equal parts are coloured, so the fraction is 4/13."
+    },
+    "options": [
+      {
+        "id": "3/13",
+        "label": "3/13"
+      },
+      {
+        "id": "5/13",
+        "label": "5/13"
+      },
+      {
+        "id": "2/13",
+        "label": "2/13"
+      },
+      {
+        "id": "4/13",
+        "label": "4/13"
+      }
+    ],
+    "answer": "4/13",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi visual fraction draft; independent review pending",
+    "calculation": {
+      "op": "represent",
+      "n": 4,
+      "d": 13
+    },
+    "diagram": {
+      "kind": "fractionStrip",
+      "parts": 13,
+      "marked": 4,
+      "alt": {
+        "th": "แถบ 13 ช่องเท่า ๆ กัน มี 4 ช่องกินไป",
+        "en": "Strip of 13 equal cells, 4 eaten"
+      }
+    }
+  },
+  {
+    "id": "th-p3-frac-010",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "fraction representation",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "แบ่งกระดาษเป็น 14 ส่วนเท่า ๆ กัน ระบายสี 2 ส่วน เขียนเศษส่วนของส่วนที่ระบายสี",
+      "en": "A sheet is divided into 14 equal parts. 2 parts are coloured. What fraction is coloured?"
+    },
+    "hint": {
+      "th": "ตัวเศษคือจำนวนส่วนที่ระบายสี ตัวส่วนคือจำนวนส่วนทั้งหมด",
+      "en": "The numerator counts coloured parts; the denominator counts all equal parts."
+    },
+    "solution": {
+      "th": "ระบายสี 2 จาก 14 ส่วน จึงได้ 2/14",
+      "en": "2 of 14 equal parts are coloured, so the fraction is 2/14."
+    },
+    "options": [
+      {
+        "id": "3/14",
+        "label": "3/14"
+      },
+      {
+        "id": "0/14",
+        "label": "0/14"
+      },
+      {
+        "id": "2/14",
+        "label": "2/14"
+      },
+      {
+        "id": "1/14",
+        "label": "1/14"
+      }
+    ],
+    "answer": "2/14",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi visual fraction draft; independent review pending",
+    "calculation": {
+      "op": "represent",
+      "n": 2,
+      "d": 14
+    },
+    "diagram": {
+      "kind": "fractionStrip",
+      "parts": 14,
+      "marked": 2,
+      "alt": {
+        "th": "แถบ 14 ช่องเท่า ๆ กัน มี 2 ช่องระบายสี",
+        "en": "Strip of 14 equal cells, 2 coloured"
+      }
+    }
+  },
+  {
+    "id": "th-p3-frac-011",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "same-denominator comparison",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "เด็กสี่คนระบายสีแถบกระดาษขนาดเท่ากันเป็นเศษส่วน 1/6, 3/6, 2/6, 4/6 เศษส่วนใดแสดงส่วนที่ระบายสีมากที่สุด?",
+      "en": "Four children colour equal-sized strips of paper: 1/6, 3/6, 2/6, 4/6. Which fraction represents the largest coloured portion?"
+    },
+    "hint": {
+      "th": "เมื่อตัวส่วนเท่ากัน ให้เปรียบเทียบตัวเศษ",
+      "en": "With equal denominators, compare numerators."
+    },
+    "solution": {
+      "th": "4 เป็นตัวเศษที่มากที่สุด ดังนั้น 4/6 มากที่สุด",
+      "en": "4 is the greatest numerator, so 4/6 is greatest."
+    },
+    "options": [
+      {
+        "id": "4/6",
+        "label": "4/6"
+      },
+      {
+        "id": "1/6",
+        "label": "1/6"
+      },
+      {
+        "id": "3/6",
+        "label": "3/6"
+      },
+      {
+        "id": "2/6",
+        "label": "2/6"
+      }
+    ],
+    "answer": "4/6",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "calculation": {
+      "op": "max",
+      "numerators": [
+        1,
+        3,
+        2,
+        4
+      ],
+      "d": 6
+    }
+  },
+  {
+    "id": "th-p3-frac-012",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "same-denominator comparison",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "เศษส่วนใดมากที่สุด: 2/7, 4/7, 3/7, 5/7?",
+      "en": "Which fraction is greatest: 2/7, 4/7, 3/7, 5/7?"
+    },
+    "hint": {
+      "th": "เมื่อตัวส่วนเท่ากัน ให้เปรียบเทียบตัวเศษ",
+      "en": "With equal denominators, compare numerators."
+    },
+    "solution": {
+      "th": "5 เป็นตัวเศษที่มากที่สุด ดังนั้น 5/7 มากที่สุด",
+      "en": "5 is the greatest numerator, so 5/7 is greatest."
+    },
+    "options": [
+      {
+        "id": "2/7",
+        "label": "2/7"
+      },
+      {
+        "id": "4/7",
+        "label": "4/7"
+      },
+      {
+        "id": "3/7",
+        "label": "3/7"
+      },
+      {
+        "id": "5/7",
+        "label": "5/7"
+      }
+    ],
+    "answer": "5/7",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi generated item; independent review pending",
+    "calculation": {
+      "op": "max",
+      "numerators": [
+        2,
+        4,
+        3,
+        5
+      ],
+      "d": 7
+    }
+  },
+  {
+    "id": "th-p3-frac-013",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "same-denominator comparison",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "เด็กสี่คนระบายสีแถบกระดาษขนาดเท่ากันเป็นเศษส่วน 3/8, 5/8, 4/8, 6/8 เศษส่วนใดแสดงส่วนที่ระบายสีมากที่สุด?",
+      "en": "Four children colour equal-sized strips of paper: 3/8, 5/8, 4/8, 6/8. Which fraction represents the largest coloured portion?"
+    },
+    "hint": {
+      "th": "เมื่อตัวส่วนเท่ากัน ให้เปรียบเทียบตัวเศษ",
+      "en": "With equal denominators, compare numerators."
+    },
+    "solution": {
+      "th": "6 เป็นตัวเศษที่มากที่สุด ดังนั้น 6/8 มากที่สุด",
+      "en": "6 is the greatest numerator, so 6/8 is greatest."
+    },
+    "options": [
+      {
+        "id": "5/8",
+        "label": "5/8"
+      },
+      {
+        "id": "4/8",
+        "label": "4/8"
+      },
+      {
+        "id": "6/8",
+        "label": "6/8"
+      },
+      {
+        "id": "3/8",
+        "label": "3/8"
+      }
+    ],
+    "answer": "6/8",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "calculation": {
+      "op": "max",
+      "numerators": [
+        3,
+        5,
+        4,
+        6
+      ],
+      "d": 8
+    }
+  },
+  {
+    "id": "th-p3-frac-014",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "same-denominator comparison",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "เศษส่วนใดมากที่สุด: 1/9, 3/9, 2/9, 4/9?",
+      "en": "Which fraction is greatest: 1/9, 3/9, 2/9, 4/9?"
+    },
+    "hint": {
+      "th": "เมื่อตัวส่วนเท่ากัน ให้เปรียบเทียบตัวเศษ",
+      "en": "With equal denominators, compare numerators."
+    },
+    "solution": {
+      "th": "4 เป็นตัวเศษที่มากที่สุด ดังนั้น 4/9 มากที่สุด",
+      "en": "4 is the greatest numerator, so 4/9 is greatest."
+    },
+    "options": [
+      {
+        "id": "2/9",
+        "label": "2/9"
+      },
+      {
+        "id": "4/9",
+        "label": "4/9"
+      },
+      {
+        "id": "1/9",
+        "label": "1/9"
+      },
+      {
+        "id": "3/9",
+        "label": "3/9"
+      }
+    ],
+    "answer": "4/9",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi generated item; independent review pending",
+    "calculation": {
+      "op": "max",
+      "numerators": [
+        1,
+        3,
+        2,
+        4
+      ],
+      "d": 9
+    }
+  },
+  {
+    "id": "th-p3-frac-015",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "same-denominator comparison",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "เด็กสี่คนระบายสีแถบกระดาษขนาดเท่ากันเป็นเศษส่วน 2/10, 4/10, 3/10, 5/10 เศษส่วนใดแสดงส่วนที่ระบายสีมากที่สุด?",
+      "en": "Four children colour equal-sized strips of paper: 2/10, 4/10, 3/10, 5/10. Which fraction represents the largest coloured portion?"
+    },
+    "hint": {
+      "th": "เมื่อตัวส่วนเท่ากัน ให้เปรียบเทียบตัวเศษ",
+      "en": "With equal denominators, compare numerators."
+    },
+    "solution": {
+      "th": "5 เป็นตัวเศษที่มากที่สุด ดังนั้น 5/10 มากที่สุด",
+      "en": "5 is the greatest numerator, so 5/10 is greatest."
+    },
+    "options": [
+      {
+        "id": "5/10",
+        "label": "5/10"
+      },
+      {
+        "id": "2/10",
+        "label": "2/10"
+      },
+      {
+        "id": "4/10",
+        "label": "4/10"
+      },
+      {
+        "id": "3/10",
+        "label": "3/10"
+      }
+    ],
+    "answer": "5/10",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "calculation": {
+      "op": "max",
+      "numerators": [
+        2,
+        4,
+        3,
+        5
+      ],
+      "d": 10
+    }
+  },
+  {
+    "id": "th-p3-frac-016",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "same-denominator comparison",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "เศษส่วนใดมากที่สุด: 3/11, 5/11, 4/11, 6/11?",
+      "en": "Which fraction is greatest: 3/11, 5/11, 4/11, 6/11?"
+    },
+    "hint": {
+      "th": "เมื่อตัวส่วนเท่ากัน ให้เปรียบเทียบตัวเศษ",
+      "en": "With equal denominators, compare numerators."
+    },
+    "solution": {
+      "th": "6 เป็นตัวเศษที่มากที่สุด ดังนั้น 6/11 มากที่สุด",
+      "en": "6 is the greatest numerator, so 6/11 is greatest."
+    },
+    "options": [
+      {
+        "id": "3/11",
+        "label": "3/11"
+      },
+      {
+        "id": "5/11",
+        "label": "5/11"
+      },
+      {
+        "id": "4/11",
+        "label": "4/11"
+      },
+      {
+        "id": "6/11",
+        "label": "6/11"
+      }
+    ],
+    "answer": "6/11",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi generated item; independent review pending",
+    "calculation": {
+      "op": "max",
+      "numerators": [
+        3,
+        5,
+        4,
+        6
+      ],
+      "d": 11
+    }
+  },
+  {
+    "id": "th-p3-frac-017",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "same-denominator comparison",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "เด็กสี่คนระบายสีแถบกระดาษขนาดเท่ากันเป็นเศษส่วน 1/12, 3/12, 2/12, 4/12 เศษส่วนใดแสดงส่วนที่ระบายสีมากที่สุด?",
+      "en": "Four children colour equal-sized strips of paper: 1/12, 3/12, 2/12, 4/12. Which fraction represents the largest coloured portion?"
+    },
+    "hint": {
+      "th": "เมื่อตัวส่วนเท่ากัน ให้เปรียบเทียบตัวเศษ",
+      "en": "With equal denominators, compare numerators."
+    },
+    "solution": {
+      "th": "4 เป็นตัวเศษที่มากที่สุด ดังนั้น 4/12 มากที่สุด",
+      "en": "4 is the greatest numerator, so 4/12 is greatest."
+    },
+    "options": [
+      {
+        "id": "3/12",
+        "label": "3/12"
+      },
+      {
+        "id": "2/12",
+        "label": "2/12"
+      },
+      {
+        "id": "4/12",
+        "label": "4/12"
+      },
+      {
+        "id": "1/12",
+        "label": "1/12"
+      }
+    ],
+    "answer": "4/12",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "calculation": {
+      "op": "max",
+      "numerators": [
+        1,
+        3,
+        2,
+        4
+      ],
+      "d": 12
+    }
+  },
+  {
+    "id": "th-p3-frac-018",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "same-denominator comparison",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "เศษส่วนใดมากที่สุด: 2/13, 4/13, 3/13, 5/13?",
+      "en": "Which fraction is greatest: 2/13, 4/13, 3/13, 5/13?"
+    },
+    "hint": {
+      "th": "เมื่อตัวส่วนเท่ากัน ให้เปรียบเทียบตัวเศษ",
+      "en": "With equal denominators, compare numerators."
+    },
+    "solution": {
+      "th": "5 เป็นตัวเศษที่มากที่สุด ดังนั้น 5/13 มากที่สุด",
+      "en": "5 is the greatest numerator, so 5/13 is greatest."
+    },
+    "options": [
+      {
+        "id": "3/13",
+        "label": "3/13"
+      },
+      {
+        "id": "5/13",
+        "label": "5/13"
+      },
+      {
+        "id": "2/13",
+        "label": "2/13"
+      },
+      {
+        "id": "4/13",
+        "label": "4/13"
+      }
+    ],
+    "answer": "5/13",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi generated item; independent review pending",
+    "calculation": {
+      "op": "max",
+      "numerators": [
+        2,
+        4,
+        3,
+        5
+      ],
+      "d": 13
+    }
+  },
+  {
+    "id": "th-p3-frac-019",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "same-denominator comparison",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "เด็กสี่คนระบายสีแถบกระดาษขนาดเท่ากันเป็นเศษส่วน 3/14, 5/14, 4/14, 6/14 เศษส่วนใดแสดงส่วนที่ระบายสีมากที่สุด?",
+      "en": "Four children colour equal-sized strips of paper: 3/14, 5/14, 4/14, 6/14. Which fraction represents the largest coloured portion?"
+    },
+    "hint": {
+      "th": "เมื่อตัวส่วนเท่ากัน ให้เปรียบเทียบตัวเศษ",
+      "en": "With equal denominators, compare numerators."
+    },
+    "solution": {
+      "th": "6 เป็นตัวเศษที่มากที่สุด ดังนั้น 6/14 มากที่สุด",
+      "en": "6 is the greatest numerator, so 6/14 is greatest."
+    },
+    "options": [
+      {
+        "id": "6/14",
+        "label": "6/14"
+      },
+      {
+        "id": "3/14",
+        "label": "3/14"
+      },
+      {
+        "id": "5/14",
+        "label": "5/14"
+      },
+      {
+        "id": "4/14",
+        "label": "4/14"
+      }
+    ],
+    "answer": "6/14",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "calculation": {
+      "op": "max",
+      "numerators": [
+        3,
+        5,
+        4,
+        6
+      ],
+      "d": 14
+    }
+  },
+  {
+    "id": "th-p3-frac-020",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "same-denominator comparison",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "เศษส่วนใดมากที่สุด: 1/15, 3/15, 2/15, 4/15?",
+      "en": "Which fraction is greatest: 1/15, 3/15, 2/15, 4/15?"
+    },
+    "hint": {
+      "th": "เมื่อตัวส่วนเท่ากัน ให้เปรียบเทียบตัวเศษ",
+      "en": "With equal denominators, compare numerators."
+    },
+    "solution": {
+      "th": "4 เป็นตัวเศษที่มากที่สุด ดังนั้น 4/15 มากที่สุด",
+      "en": "4 is the greatest numerator, so 4/15 is greatest."
+    },
+    "options": [
+      {
+        "id": "1/15",
+        "label": "1/15"
+      },
+      {
+        "id": "3/15",
+        "label": "3/15"
+      },
+      {
+        "id": "2/15",
+        "label": "2/15"
+      },
+      {
+        "id": "4/15",
+        "label": "4/15"
+      }
+    ],
+    "answer": "4/15",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi generated item; independent review pending",
+    "calculation": {
+      "op": "max",
+      "numerators": [
+        1,
+        3,
+        2,
+        4
+      ],
+      "d": 15
+    }
+  },
+  {
+    "id": "th-p3-frac-021",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "same-denominator addition",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "ระบายสี 2/8 ของแถบกระดาษในครั้งแรก และอีก 2/8 ในครั้งที่สอง รวมเป็นเศษส่วนเท่าไรของทั้งหมด? (คงตัวส่วนเดิม)",
+      "en": "First, 2/8 of a paper strip is coloured, then another 2/8. What fraction of the whole is coloured altogether? Keep the original denominator."
+    },
+    "hint": {
+      "th": "บวกตัวเศษและคงตัวส่วนเดิม",
+      "en": "Add the numerators and keep the denominator."
+    },
+    "solution": {
+      "th": "(2 + 2)/8 = 4/8",
+      "en": "(2 + 2)/8 = 4/8"
+    },
+    "options": [
+      {
+        "id": "3/8",
+        "label": "3/8"
+      },
+      {
+        "id": "5/8",
+        "label": "5/8"
+      },
+      {
+        "id": "2/8",
+        "label": "2/8"
+      },
+      {
+        "id": "4/8",
+        "label": "4/8"
+      }
+    ],
+    "answer": "4/8",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "calculation": {
+      "op": "add",
+      "a": 2,
+      "b": 2,
+      "d": 8
+    }
+  },
+  {
+    "id": "th-p3-frac-022",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "same-denominator addition",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "จงหาผลบวก 3/9 + 3/9 (ตอบโดยคงตัวส่วนเดิม)",
+      "en": "Find 3/9 + 3/9. Keep the original denominator."
+    },
+    "hint": {
+      "th": "บวกตัวเศษและคงตัวส่วนเดิม",
+      "en": "Add the numerators and keep the denominator."
+    },
+    "solution": {
+      "th": "(3 + 3)/9 = 6/9",
+      "en": "(3 + 3)/9 = 6/9"
+    },
+    "options": [
+      {
+        "id": "7/9",
+        "label": "7/9"
+      },
+      {
+        "id": "4/9",
+        "label": "4/9"
+      },
+      {
+        "id": "6/9",
+        "label": "6/9"
+      },
+      {
+        "id": "5/9",
+        "label": "5/9"
+      }
+    ],
+    "answer": "6/9",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi generated item; independent review pending",
+    "calculation": {
+      "op": "add",
+      "a": 3,
+      "b": 3,
+      "d": 9
+    }
+  },
+  {
+    "id": "th-p3-frac-023",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "same-denominator addition",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "ระบายสี 4/10 ของแถบกระดาษในครั้งแรก และอีก 2/10 ในครั้งที่สอง รวมเป็นเศษส่วนเท่าไรของทั้งหมด? (คงตัวส่วนเดิม)",
+      "en": "First, 4/10 of a paper strip is coloured, then another 2/10. What fraction of the whole is coloured altogether? Keep the original denominator."
+    },
+    "hint": {
+      "th": "บวกตัวเศษและคงตัวส่วนเดิม",
+      "en": "Add the numerators and keep the denominator."
+    },
+    "solution": {
+      "th": "(4 + 2)/10 = 6/10",
+      "en": "(4 + 2)/10 = 6/10"
+    },
+    "options": [
+      {
+        "id": "4/10",
+        "label": "4/10"
+      },
+      {
+        "id": "6/10",
+        "label": "6/10"
+      },
+      {
+        "id": "5/10",
+        "label": "5/10"
+      },
+      {
+        "id": "7/10",
+        "label": "7/10"
+      }
+    ],
+    "answer": "6/10",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "calculation": {
+      "op": "add",
+      "a": 4,
+      "b": 2,
+      "d": 10
+    }
+  },
+  {
+    "id": "th-p3-frac-024",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "same-denominator addition",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "กิน 2/11 ของเค้กก้อนเดียวกันในครั้งแรก และอีก 3/11 ในครั้งที่สอง รวมเป็นเศษส่วนเท่าไรของทั้งหมด? (คงตัวส่วนเดิม)",
+      "en": "First, 2/11 of the same cake is eaten, then another 3/11. What fraction of the whole is eaten altogether? Keep the original denominator."
+    },
+    "hint": {
+      "th": "บวกตัวเศษและคงตัวส่วนเดิม",
+      "en": "Add the numerators and keep the denominator."
+    },
+    "solution": {
+      "th": "(2 + 3)/11 = 5/11",
+      "en": "(2 + 3)/11 = 5/11"
+    },
+    "options": [
+      {
+        "id": "5/11",
+        "label": "5/11"
+      },
+      {
+        "id": "4/11",
+        "label": "4/11"
+      },
+      {
+        "id": "6/11",
+        "label": "6/11"
+      },
+      {
+        "id": "3/11",
+        "label": "3/11"
+      }
+    ],
+    "answer": "5/11",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "calculation": {
+      "op": "add",
+      "a": 2,
+      "b": 3,
+      "d": 11
+    }
+  },
+  {
+    "id": "th-p3-frac-025",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "same-denominator addition",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "จงหาผลบวก 3/12 + 2/12 (ตอบโดยคงตัวส่วนเดิม)",
+      "en": "Find 3/12 + 2/12. Keep the original denominator."
+    },
+    "hint": {
+      "th": "บวกตัวเศษและคงตัวส่วนเดิม",
+      "en": "Add the numerators and keep the denominator."
+    },
+    "solution": {
+      "th": "(3 + 2)/12 = 5/12",
+      "en": "(3 + 2)/12 = 5/12"
+    },
+    "options": [
+      {
+        "id": "4/12",
+        "label": "4/12"
+      },
+      {
+        "id": "6/12",
+        "label": "6/12"
+      },
+      {
+        "id": "3/12",
+        "label": "3/12"
+      },
+      {
+        "id": "5/12",
+        "label": "5/12"
+      }
+    ],
+    "answer": "5/12",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi generated item; independent review pending",
+    "calculation": {
+      "op": "add",
+      "a": 3,
+      "b": 2,
+      "d": 12
+    }
+  },
+  {
+    "id": "th-p3-frac-026",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "same-denominator addition",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "กิน 4/13 ของเค้กก้อนเดียวกันในครั้งแรก และอีก 3/13 ในครั้งที่สอง รวมเป็นเศษส่วนเท่าไรของทั้งหมด? (คงตัวส่วนเดิม)",
+      "en": "First, 4/13 of the same cake is eaten, then another 3/13. What fraction of the whole is eaten altogether? Keep the original denominator."
+    },
+    "hint": {
+      "th": "บวกตัวเศษและคงตัวส่วนเดิม",
+      "en": "Add the numerators and keep the denominator."
+    },
+    "solution": {
+      "th": "(4 + 3)/13 = 7/13",
+      "en": "(4 + 3)/13 = 7/13"
+    },
+    "options": [
+      {
+        "id": "8/13",
+        "label": "8/13"
+      },
+      {
+        "id": "5/13",
+        "label": "5/13"
+      },
+      {
+        "id": "7/13",
+        "label": "7/13"
+      },
+      {
+        "id": "6/13",
+        "label": "6/13"
+      }
+    ],
+    "answer": "7/13",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "calculation": {
+      "op": "add",
+      "a": 4,
+      "b": 3,
+      "d": 13
+    }
+  },
+  {
+    "id": "th-p3-frac-027",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "same-denominator addition",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "ระบายสี 2/14 ของแถบกระดาษในครั้งแรก และอีก 2/14 ในครั้งที่สอง รวมเป็นเศษส่วนเท่าไรของทั้งหมด? (คงตัวส่วนเดิม)",
+      "en": "First, 2/14 of a paper strip is coloured, then another 2/14. What fraction of the whole is coloured altogether? Keep the original denominator."
+    },
+    "hint": {
+      "th": "บวกตัวเศษและคงตัวส่วนเดิม",
+      "en": "Add the numerators and keep the denominator."
+    },
+    "solution": {
+      "th": "(2 + 2)/14 = 4/14",
+      "en": "(2 + 2)/14 = 4/14"
+    },
+    "options": [
+      {
+        "id": "2/14",
+        "label": "2/14"
+      },
+      {
+        "id": "4/14",
+        "label": "4/14"
+      },
+      {
+        "id": "3/14",
+        "label": "3/14"
+      },
+      {
+        "id": "5/14",
+        "label": "5/14"
+      }
+    ],
+    "answer": "4/14",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "calculation": {
+      "op": "add",
+      "a": 2,
+      "b": 2,
+      "d": 14
+    }
+  },
+  {
+    "id": "th-p3-frac-028",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "same-denominator addition",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "จงหาผลบวก 3/15 + 3/15 (ตอบโดยคงตัวส่วนเดิม)",
+      "en": "Find 3/15 + 3/15. Keep the original denominator."
+    },
+    "hint": {
+      "th": "บวกตัวเศษและคงตัวส่วนเดิม",
+      "en": "Add the numerators and keep the denominator."
+    },
+    "solution": {
+      "th": "(3 + 3)/15 = 6/15",
+      "en": "(3 + 3)/15 = 6/15"
+    },
+    "options": [
+      {
+        "id": "6/15",
+        "label": "6/15"
+      },
+      {
+        "id": "5/15",
+        "label": "5/15"
+      },
+      {
+        "id": "7/15",
+        "label": "7/15"
+      },
+      {
+        "id": "4/15",
+        "label": "4/15"
+      }
+    ],
+    "answer": "6/15",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi generated item; independent review pending",
+    "calculation": {
+      "op": "add",
+      "a": 3,
+      "b": 3,
+      "d": 15
+    }
+  },
+  {
+    "id": "th-p3-frac-029",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "same-denominator addition",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "ระบายสี 4/16 ของแถบกระดาษในครั้งแรก และอีก 2/16 ในครั้งที่สอง รวมเป็นเศษส่วนเท่าไรของทั้งหมด? (คงตัวส่วนเดิม)",
+      "en": "First, 4/16 of a paper strip is coloured, then another 2/16. What fraction of the whole is coloured altogether? Keep the original denominator."
+    },
+    "hint": {
+      "th": "บวกตัวเศษและคงตัวส่วนเดิม",
+      "en": "Add the numerators and keep the denominator."
+    },
+    "solution": {
+      "th": "(4 + 2)/16 = 6/16",
+      "en": "(4 + 2)/16 = 6/16"
+    },
+    "options": [
+      {
+        "id": "5/16",
+        "label": "5/16"
+      },
+      {
+        "id": "7/16",
+        "label": "7/16"
+      },
+      {
+        "id": "4/16",
+        "label": "4/16"
+      },
+      {
+        "id": "6/16",
+        "label": "6/16"
+      }
+    ],
+    "answer": "6/16",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "calculation": {
+      "op": "add",
+      "a": 4,
+      "b": 2,
+      "d": 16
+    }
+  },
+  {
+    "id": "th-p3-frac-030",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "same-denominator addition",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "กิน 2/17 ของเค้กก้อนเดียวกันในครั้งแรก และอีก 3/17 ในครั้งที่สอง รวมเป็นเศษส่วนเท่าไรของทั้งหมด? (คงตัวส่วนเดิม)",
+      "en": "First, 2/17 of the same cake is eaten, then another 3/17. What fraction of the whole is eaten altogether? Keep the original denominator."
+    },
+    "hint": {
+      "th": "บวกตัวเศษและคงตัวส่วนเดิม",
+      "en": "Add the numerators and keep the denominator."
+    },
+    "solution": {
+      "th": "(2 + 3)/17 = 5/17",
+      "en": "(2 + 3)/17 = 5/17"
+    },
+    "options": [
+      {
+        "id": "6/17",
+        "label": "6/17"
+      },
+      {
+        "id": "3/17",
+        "label": "3/17"
+      },
+      {
+        "id": "5/17",
+        "label": "5/17"
+      },
+      {
+        "id": "4/17",
+        "label": "4/17"
+      }
+    ],
+    "answer": "5/17",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "calculation": {
+      "op": "add",
+      "a": 2,
+      "b": 3,
+      "d": 17
+    }
+  },
+  {
+    "id": "th-p3-frac-031",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "same-denominator subtraction",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "ริบบิ้นเหลือ 6/9 ของความยาวเดิม ตัดออกอีก 2/9 ของความยาวเดิม เหลือเศษส่วนเท่าไร? (คงตัวส่วนเดิม)",
+      "en": "A ribbon has 6/9 of its original length left. Another 2/9 of the original length is cut off. What fraction remains? Keep the denominator."
+    },
+    "hint": {
+      "th": "ลบตัวเศษและคงตัวส่วนเดิม",
+      "en": "Subtract the numerators and keep the denominator."
+    },
+    "solution": {
+      "th": "(6 − 2)/9 = 4/9",
+      "en": "(6 − 2)/9 = 4/9"
+    },
+    "options": [
+      {
+        "id": "6/9",
+        "label": "6/9"
+      },
+      {
+        "id": "4/9",
+        "label": "4/9"
+      },
+      {
+        "id": "3/9",
+        "label": "3/9"
+      },
+      {
+        "id": "5/9",
+        "label": "5/9"
+      }
+    ],
+    "answer": "4/9",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "calculation": {
+      "op": "subtract",
+      "a": 6,
+      "b": 2,
+      "d": 9
+    }
+  },
+  {
+    "id": "th-p3-frac-032",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "same-denominator subtraction",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "มีเค้ก 7/10 ของก้อน กินไป 3/10 ของก้อน เหลือเท่าไร (คงตัวส่วนเดิม)?",
+      "en": "There is 7/10 of a cake. 3/10 of the whole cake is eaten. What fraction remains? Keep the denominator."
+    },
+    "hint": {
+      "th": "ลบตัวเศษและคงตัวส่วนเดิม",
+      "en": "Subtract the numerators and keep the denominator."
+    },
+    "solution": {
+      "th": "(7 − 3)/10 = 4/10",
+      "en": "(7 − 3)/10 = 4/10"
+    },
+    "options": [
+      {
+        "id": "4/10",
+        "label": "4/10"
+      },
+      {
+        "id": "3/10",
+        "label": "3/10"
+      },
+      {
+        "id": "5/10",
+        "label": "5/10"
+      },
+      {
+        "id": "6/10",
+        "label": "6/10"
+      }
+    ],
+    "answer": "4/10",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi generated item; independent review pending",
+    "calculation": {
+      "op": "subtract",
+      "a": 7,
+      "b": 3,
+      "d": 10
+    }
+  },
+  {
+    "id": "th-p3-frac-033",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "same-denominator subtraction",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "ริบบิ้นเหลือ 8/11 ของความยาวเดิม ตัดออกอีก 2/11 ของความยาวเดิม เหลือเศษส่วนเท่าไร? (คงตัวส่วนเดิม)",
+      "en": "A ribbon has 8/11 of its original length left. Another 2/11 of the original length is cut off. What fraction remains? Keep the denominator."
+    },
+    "hint": {
+      "th": "ลบตัวเศษและคงตัวส่วนเดิม",
+      "en": "Subtract the numerators and keep the denominator."
+    },
+    "solution": {
+      "th": "(8 − 2)/11 = 6/11",
+      "en": "(8 − 2)/11 = 6/11"
+    },
+    "options": [
+      {
+        "id": "5/11",
+        "label": "5/11"
+      },
+      {
+        "id": "7/11",
+        "label": "7/11"
+      },
+      {
+        "id": "8/11",
+        "label": "8/11"
+      },
+      {
+        "id": "6/11",
+        "label": "6/11"
+      }
+    ],
+    "answer": "6/11",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "calculation": {
+      "op": "subtract",
+      "a": 8,
+      "b": 2,
+      "d": 11
+    }
+  },
+  {
+    "id": "th-p3-frac-034",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "same-denominator subtraction",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "มีเค้ก 6/12 ของก้อน กินไป 3/12 ของก้อน เหลือเท่าไร (คงตัวส่วนเดิม)?",
+      "en": "There is 6/12 of a cake. 3/12 of the whole cake is eaten. What fraction remains? Keep the denominator."
+    },
+    "hint": {
+      "th": "ลบตัวเศษและคงตัวส่วนเดิม",
+      "en": "Subtract the numerators and keep the denominator."
+    },
+    "solution": {
+      "th": "(6 − 3)/12 = 3/12",
+      "en": "(6 − 3)/12 = 3/12"
+    },
+    "options": [
+      {
+        "id": "4/12",
+        "label": "4/12"
+      },
+      {
+        "id": "5/12",
+        "label": "5/12"
+      },
+      {
+        "id": "3/12",
+        "label": "3/12"
+      },
+      {
+        "id": "2/12",
+        "label": "2/12"
+      }
+    ],
+    "answer": "3/12",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi generated item; independent review pending",
+    "calculation": {
+      "op": "subtract",
+      "a": 6,
+      "b": 3,
+      "d": 12
+    }
+  },
+  {
+    "id": "th-p3-frac-035",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "same-denominator subtraction",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "ริบบิ้นเหลือ 7/13 ของความยาวเดิม ตัดออกอีก 2/13 ของความยาวเดิม เหลือเศษส่วนเท่าไร? (คงตัวส่วนเดิม)",
+      "en": "A ribbon has 7/13 of its original length left. Another 2/13 of the original length is cut off. What fraction remains? Keep the denominator."
+    },
+    "hint": {
+      "th": "ลบตัวเศษและคงตัวส่วนเดิม",
+      "en": "Subtract the numerators and keep the denominator."
+    },
+    "solution": {
+      "th": "(7 − 2)/13 = 5/13",
+      "en": "(7 − 2)/13 = 5/13"
+    },
+    "options": [
+      {
+        "id": "7/13",
+        "label": "7/13"
+      },
+      {
+        "id": "5/13",
+        "label": "5/13"
+      },
+      {
+        "id": "4/13",
+        "label": "4/13"
+      },
+      {
+        "id": "6/13",
+        "label": "6/13"
+      }
+    ],
+    "answer": "5/13",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "calculation": {
+      "op": "subtract",
+      "a": 7,
+      "b": 2,
+      "d": 13
+    }
+  },
+  {
+    "id": "th-p3-frac-036",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "number patterns",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "เติมจำนวนถัดไป: 100, 103, 106, 109, ___",
+      "en": "Find the next number: 100, 103, 106, 109, ___"
+    },
+    "hint": {
+      "th": "หาผลต่างระหว่างจำนวนที่อยู่ติดกัน",
+      "en": "Find the difference between consecutive numbers."
+    },
+    "solution": {
+      "th": "เพิ่มครั้งละ 3 ดังนั้น 109 + 3 = 112",
+      "en": "Increase by 3 each time: 109 + 3 = 112"
+    },
+    "options": [
+      {
+        "id": "112",
+        "label": "112"
+      },
+      {
+        "id": "109",
+        "label": "109"
+      },
+      {
+        "id": "115",
+        "label": "115"
+      },
+      {
+        "id": "118",
+        "label": "118"
+      }
+    ],
+    "answer": "112",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi generated item; independent review pending",
+    "calculation": {
+      "op": "pattern",
+      "a": 100,
+      "step": 3
+    }
+  },
+  {
+    "id": "th-p3-frac-037",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "number patterns",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "บัตรจำนวนเรียงตามแบบรูป 120, 125, 130, 135, ___ ถ้าผลต่างระหว่างจำนวนที่ติดกันคงที่ บัตรใบถัดไปเป็นจำนวนใด?",
+      "en": "Number cards follow the pattern 120, 125, 130, 135, ___. The difference between consecutive numbers is constant. What is the next card?"
+    },
+    "hint": {
+      "th": "หาผลต่างระหว่างจำนวนที่อยู่ติดกัน",
+      "en": "Find the difference between consecutive numbers."
+    },
+    "solution": {
+      "th": "เพิ่มครั้งละ 5 ดังนั้น 135 + 5 = 140",
+      "en": "Increase by 5 each time: 135 + 5 = 140"
+    },
+    "options": [
+      {
+        "id": "135",
+        "label": "135"
+      },
+      {
+        "id": "145",
+        "label": "145"
+      },
+      {
+        "id": "150",
+        "label": "150"
+      },
+      {
+        "id": "140",
+        "label": "140"
+      }
+    ],
+    "answer": "140",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "calculation": {
+      "op": "pattern",
+      "a": 120,
+      "step": 5
+    }
+  },
+  {
+    "id": "th-p3-frac-038",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "number patterns",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "เติมจำนวนถัดไป: 140, 150, 160, 170, ___",
+      "en": "Find the next number: 140, 150, 160, 170, ___"
+    },
+    "hint": {
+      "th": "หาผลต่างระหว่างจำนวนที่อยู่ติดกัน",
+      "en": "Find the difference between consecutive numbers."
+    },
+    "solution": {
+      "th": "เพิ่มครั้งละ 10 ดังนั้น 170 + 10 = 180",
+      "en": "Increase by 10 each time: 170 + 10 = 180"
+    },
+    "options": [
+      {
+        "id": "190",
+        "label": "190"
+      },
+      {
+        "id": "200",
+        "label": "200"
+      },
+      {
+        "id": "180",
+        "label": "180"
+      },
+      {
+        "id": "170",
+        "label": "170"
+      }
+    ],
+    "answer": "180",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi generated item; independent review pending",
+    "calculation": {
+      "op": "pattern",
+      "a": 140,
+      "step": 10
+    }
+  },
+  {
+    "id": "th-p3-frac-039",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "number patterns",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "บัตรจำนวนเรียงตามแบบรูป 160, 185, 210, 235, ___ ถ้าผลต่างระหว่างจำนวนที่ติดกันคงที่ บัตรใบถัดไปเป็นจำนวนใด?",
+      "en": "Number cards follow the pattern 160, 185, 210, 235, ___. The difference between consecutive numbers is constant. What is the next card?"
+    },
+    "hint": {
+      "th": "หาผลต่างระหว่างจำนวนที่อยู่ติดกัน",
+      "en": "Find the difference between consecutive numbers."
+    },
+    "solution": {
+      "th": "เพิ่มครั้งละ 25 ดังนั้น 235 + 25 = 260",
+      "en": "Increase by 25 each time: 235 + 25 = 260"
+    },
+    "options": [
+      {
+        "id": "310",
+        "label": "310"
+      },
+      {
+        "id": "260",
+        "label": "260"
+      },
+      {
+        "id": "235",
+        "label": "235"
+      },
+      {
+        "id": "285",
+        "label": "285"
+      }
+    ],
+    "answer": "260",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "calculation": {
+      "op": "pattern",
+      "a": 160,
+      "step": 25
+    }
+  },
+  {
+    "id": "th-p3-frac-040",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "number patterns",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "เติมจำนวนถัดไป: 180, 230, 280, 330, ___",
+      "en": "Find the next number: 180, 230, 280, 330, ___"
+    },
+    "hint": {
+      "th": "หาผลต่างระหว่างจำนวนที่อยู่ติดกัน",
+      "en": "Find the difference between consecutive numbers."
+    },
+    "solution": {
+      "th": "เพิ่มครั้งละ 50 ดังนั้น 330 + 50 = 380",
+      "en": "Increase by 50 each time: 330 + 50 = 380"
+    },
+    "options": [
+      {
+        "id": "380",
+        "label": "380"
+      },
+      {
+        "id": "330",
+        "label": "330"
+      },
+      {
+        "id": "430",
+        "label": "430"
+      },
+      {
+        "id": "480",
+        "label": "480"
+      }
+    ],
+    "answer": "380",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi generated item; independent review pending",
+    "calculation": {
+      "op": "pattern",
+      "a": 180,
+      "step": 50
+    }
+  },
+  {
+    "id": "th-p3-frac-041",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "number patterns",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "บัตรจำนวนเรียงตามแบบรูป 950, 947, 944, 941, ___ ถ้าผลต่างระหว่างจำนวนที่ติดกันคงที่ บัตรใบถัดไปเป็นจำนวนใด?",
+      "en": "Number cards follow the pattern 950, 947, 944, 941, ___. The difference between consecutive numbers is constant. What is the next card?"
+    },
+    "hint": {
+      "th": "หาผลต่างระหว่างจำนวนที่อยู่ติดกัน",
+      "en": "Find the difference between consecutive numbers."
+    },
+    "solution": {
+      "th": "ลดครั้งละ 3 ดังนั้น 941 − 3 = 938",
+      "en": "Decrease by 3 each time: 941 − 3 = 938"
+    },
+    "options": [
+      {
+        "id": "941",
+        "label": "941"
+      },
+      {
+        "id": "935",
+        "label": "935"
+      },
+      {
+        "id": "932",
+        "label": "932"
+      },
+      {
+        "id": "938",
+        "label": "938"
+      }
+    ],
+    "answer": "938",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "calculation": {
+      "op": "pattern",
+      "a": 950,
+      "step": -3
+    }
+  },
+  {
+    "id": "th-p3-frac-042",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "number patterns",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "เติมจำนวนถัดไป: 960, 955, 950, 945, ___",
+      "en": "Find the next number: 960, 955, 950, 945, ___"
+    },
+    "hint": {
+      "th": "หาผลต่างระหว่างจำนวนที่อยู่ติดกัน",
+      "en": "Find the difference between consecutive numbers."
+    },
+    "solution": {
+      "th": "ลดครั้งละ 5 ดังนั้น 945 − 5 = 940",
+      "en": "Decrease by 5 each time: 945 − 5 = 940"
+    },
+    "options": [
+      {
+        "id": "935",
+        "label": "935"
+      },
+      {
+        "id": "930",
+        "label": "930"
+      },
+      {
+        "id": "940",
+        "label": "940"
+      },
+      {
+        "id": "945",
+        "label": "945"
+      }
+    ],
+    "answer": "940",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi generated item; independent review pending",
+    "calculation": {
+      "op": "pattern",
+      "a": 960,
+      "step": -5
+    }
+  },
+  {
+    "id": "th-p3-frac-043",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "number patterns",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "บัตรจำนวนเรียงตามแบบรูป 970, 960, 950, 940, ___ ถ้าผลต่างระหว่างจำนวนที่ติดกันคงที่ บัตรใบถัดไปเป็นจำนวนใด?",
+      "en": "Number cards follow the pattern 970, 960, 950, 940, ___. The difference between consecutive numbers is constant. What is the next card?"
+    },
+    "hint": {
+      "th": "หาผลต่างระหว่างจำนวนที่อยู่ติดกัน",
+      "en": "Find the difference between consecutive numbers."
+    },
+    "solution": {
+      "th": "ลดครั้งละ 10 ดังนั้น 940 − 10 = 930",
+      "en": "Decrease by 10 each time: 940 − 10 = 930"
+    },
+    "options": [
+      {
+        "id": "910",
+        "label": "910"
+      },
+      {
+        "id": "930",
+        "label": "930"
+      },
+      {
+        "id": "940",
+        "label": "940"
+      },
+      {
+        "id": "920",
+        "label": "920"
+      }
+    ],
+    "answer": "930",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "calculation": {
+      "op": "pattern",
+      "a": 970,
+      "step": -10
+    }
+  },
+  {
+    "id": "th-p3-frac-044",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "number patterns",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "เติมจำนวนถัดไป: 980, 955, 930, 905, ___",
+      "en": "Find the next number: 980, 955, 930, 905, ___"
+    },
+    "hint": {
+      "th": "หาผลต่างระหว่างจำนวนที่อยู่ติดกัน",
+      "en": "Find the difference between consecutive numbers."
+    },
+    "solution": {
+      "th": "ลดครั้งละ 25 ดังนั้น 905 − 25 = 880",
+      "en": "Decrease by 25 each time: 905 − 25 = 880"
+    },
+    "options": [
+      {
+        "id": "880",
+        "label": "880"
+      },
+      {
+        "id": "905",
+        "label": "905"
+      },
+      {
+        "id": "855",
+        "label": "855"
+      },
+      {
+        "id": "830",
+        "label": "830"
+      }
+    ],
+    "answer": "880",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi generated item; independent review pending",
+    "calculation": {
+      "op": "pattern",
+      "a": 980,
+      "step": -25
+    }
+  },
+  {
+    "id": "th-p3-frac-045",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "number patterns",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "บัตรจำนวนเรียงตามแบบรูป 990, 940, 890, 840, ___ ถ้าผลต่างระหว่างจำนวนที่ติดกันคงที่ บัตรใบถัดไปเป็นจำนวนใด?",
+      "en": "Number cards follow the pattern 990, 940, 890, 840, ___. The difference between consecutive numbers is constant. What is the next card?"
+    },
+    "hint": {
+      "th": "หาผลต่างระหว่างจำนวนที่อยู่ติดกัน",
+      "en": "Find the difference between consecutive numbers."
+    },
+    "solution": {
+      "th": "ลดครั้งละ 50 ดังนั้น 840 − 50 = 790",
+      "en": "Decrease by 50 each time: 840 − 50 = 790"
+    },
+    "options": [
+      {
+        "id": "840",
+        "label": "840"
+      },
+      {
+        "id": "740",
+        "label": "740"
+      },
+      {
+        "id": "690",
+        "label": "690"
+      },
+      {
+        "id": "790",
+        "label": "790"
+      }
+    ],
+    "answer": "790",
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "calculation": {
+      "op": "pattern",
+      "a": 990,
+      "step": -50
+    }
+  }
+]

@@ -3,7 +3,7 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: ['dev/v0.2-foundation']
+    branches: ['dev/v0.2-foundation', 'dev/v0.2-remediation']
 permissions:
   contents: read
 jobs:
@@ -22,4 +22,9 @@ jobs:
       - run: node --check shared/thai-practice.mjs
       - run: node --check th/preview/nt.mjs
       - run: node --check shared/thai-nt.mjs
+      - run: node --check th/preview/sw.js
+      - run: node --check th/preview/pwa.mjs
+      - run: node --check shared/thai-nt-session.mjs
+      - run: node --check shared/thai-nt-rubric.mjs
+      - run: node --check shared/thai-diagram.mjs
       - run: node --test tests/*.test.mjs
