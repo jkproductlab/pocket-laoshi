@@ -1,0 +1,5 @@
+import {NT_MINUTES} from './thai-nt.mjs';
+export const SESSION_KEY='pocket-laoshi-th-v2-nt-session';
+export const signature=paper=>JSON.stringify(paper.map(q=>[q.id,q.format,q.marks,q.stem,q.answer,q.options??null,q.diagram??null,q.unit??null,q.solution]));
+export function createSession(paper,now=Date.now()){return {version:1,paper:signature(paper),started:now,deadline:now+NT_MINUTES*60000,index:0,responses:{}}}
+export function restoreSession(raw,paper,now=Date.now()){try{const s=JSON.parse(raw);if(!s||s.version!==1||s.paper!==signature(paper)||!Number.isSafeInteger(s.started)||s.started<0||s.started>now||s.deadline!==s.started+NT_MINUTES*60000||!Number.isInteger(s.index)||s.index<0||s.index>=paper.length||!s.responses||typeof s.responses!=='object'||Array.isArray(s.responses))return null;const responses={};for(const q of paper){const v=s.responses[q.id];if(typeof v!=='string'||v.length>10000)continue;if(q.format==='mcq'&&!q.options.some(o=>o.id===v))continue;responses[q.id]=v}return {...s,responses}}catch{return null}}
