@@ -1,0 +1,1506 @@
+[
+  {
+    "id": "sg-p6-stat-001",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Average",
+    "subskill": "average of a set of data",
+    "objectiveRef": "PL-001 average of a set of data",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "Four pupils read 12, 18, 24 and 26 pages respectively. Find the average number of pages read.",
+    "answer": 20,
+    "steps": [
+      "Total = 12 + 18 + 24 + 26 = 80.",
+      "Average = 80 ÷ 4 = 20."
+    ],
+    "hint": "Add all the values, then divide by how many there are.",
+    "calculation": {
+      "op": "mean",
+      "values": [
+        12,
+        18,
+        24,
+        26
+      ]
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-002",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Average",
+    "subskill": "average of a set of data",
+    "objectiveRef": "PL-001 average of a set of data",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "A stall sold 24, 31, 35 and 42 drinks on four mornings. Find the average number sold per morning.",
+    "answer": 33,
+    "steps": [
+      "Total = 24 + 31 + 35 + 42 = 132.",
+      "Average = 132 ÷ 4 = 33."
+    ],
+    "hint": "Add all the values, then divide by how many there are.",
+    "calculation": {
+      "op": "mean",
+      "values": [
+        24,
+        31,
+        35,
+        42
+      ]
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-003",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Average",
+    "subskill": "average of a set of data",
+    "objectiveRef": "PL-001 average of a set of data",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "Five parcels have masses of 8, 14, 17, 21 and 25 kg. Find their average mass in kg.",
+    "answer": 17,
+    "steps": [
+      "Total = 8 + 14 + 17 + 21 + 25 = 85.",
+      "Average = 85 ÷ 5 = 17."
+    ],
+    "hint": "Add all the values, then divide by how many there are.",
+    "calculation": {
+      "op": "mean",
+      "values": [
+        8,
+        14,
+        17,
+        21,
+        25
+      ]
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-004",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Average",
+    "subskill": "average of a set of data",
+    "objectiveRef": "PL-001 average of a set of data",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "A runner records training durations of 16, 23, 28 and 33 minutes. Find the average duration in minutes.",
+    "answer": 25,
+    "steps": [
+      "Total = 16 + 23 + 28 + 33 = 100.",
+      "Average = 100 ÷ 4 = 25."
+    ],
+    "hint": "Add all the values, then divide by how many there are.",
+    "calculation": {
+      "op": "mean",
+      "values": [
+        16,
+        23,
+        28,
+        33
+      ]
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-005",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Average",
+    "subskill": "average of a set of data",
+    "objectiveRef": "PL-001 average of a set of data",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "Five baskets contain 45, 52, 63, 68 and 72 oranges. Find the average number per basket.",
+    "answer": 60,
+    "steps": [
+      "Total = 45 + 52 + 63 + 68 + 72 = 300.",
+      "Average = 300 ÷ 5 = 60."
+    ],
+    "hint": "Add all the values, then divide by how many there are.",
+    "calculation": {
+      "op": "mean",
+      "values": [
+        45,
+        52,
+        63,
+        68,
+        72
+      ]
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-006",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Average",
+    "subskill": "find total from average",
+    "objectiveRef": "PL-001 find total from average",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "A baker makes an average of 36 buns per tray. There are 7 trays. How many buns are there altogether?",
+    "answer": 252,
+    "steps": [
+      "Total = average × number of values.",
+      "36 × 7 = 252."
+    ],
+    "hint": "Multiply the average by the number of values.",
+    "calculation": {
+      "op": "total",
+      "mean": 36,
+      "count": 7
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-007",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Average",
+    "subskill": "find total from average",
+    "objectiveRef": "PL-001 find total from average",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "Six pupils save an average of $14 each. Find their total savings in dollars.",
+    "answer": 84,
+    "steps": [
+      "Total = average × number of values.",
+      "14 × 6 = 84."
+    ],
+    "hint": "Multiply the average by the number of values.",
+    "calculation": {
+      "op": "total",
+      "mean": 14,
+      "count": 6
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-008",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Average",
+    "subskill": "find total from average",
+    "objectiveRef": "PL-001 find total from average",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "A gardener collects an average of 23 mangoes from each of 8 trees. Find the total number of mangoes.",
+    "answer": 184,
+    "steps": [
+      "Total = average × number of values.",
+      "23 × 8 = 184."
+    ],
+    "hint": "Multiply the average by the number of values.",
+    "calculation": {
+      "op": "total",
+      "mean": 23,
+      "count": 8
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-009",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Average",
+    "subskill": "find total from average",
+    "objectiveRef": "PL-001 find total from average",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "A club receives an average of 42 visitors per day over 5 days. How many visitors does it receive in total?",
+    "answer": 210,
+    "steps": [
+      "Total = average × number of values.",
+      "42 × 5 = 210."
+    ],
+    "hint": "Multiply the average by the number of values.",
+    "calculation": {
+      "op": "total",
+      "mean": 42,
+      "count": 5
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-010",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Average",
+    "subskill": "find total from average",
+    "objectiveRef": "PL-001 find total from average",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "Nine boxes have an average mass of 12 kg. Find their total mass in kg.",
+    "answer": 108,
+    "steps": [
+      "Total = average × number of values.",
+      "12 × 9 = 108."
+    ],
+    "hint": "Multiply the average by the number of values.",
+    "calculation": {
+      "op": "total",
+      "mean": 12,
+      "count": 9
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-011",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Average",
+    "subskill": "find missing value from average",
+    "objectiveRef": "PL-001 find missing value from average",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "Five pupils scored an average of 78 marks. Four scored 72, 81, 76 and 85 marks. Find the fifth pupil's score.",
+    "answer": 76,
+    "steps": [
+      "Total = 78 × 5 = 390.",
+      "Known total = 314.",
+      "Missing value = 390 − 314 = 76."
+    ],
+    "hint": "Find the total of all values before subtracting the known values.",
+    "calculation": {
+      "op": "missing",
+      "mean": 78,
+      "count": 5,
+      "known": [
+        72,
+        81,
+        76,
+        85
+      ]
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-012",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Average",
+    "subskill": "find missing value from average",
+    "objectiveRef": "PL-001 find missing value from average",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A shop sold an average of 32 notebooks per day over four days. It sold 24, 35 and 29 on the first three days. How many did it sell on the fourth day?",
+    "answer": 40,
+    "steps": [
+      "Total = 32 × 4 = 128.",
+      "Known total = 88.",
+      "Missing value = 128 − 88 = 40."
+    ],
+    "hint": "Find the total of all values before subtracting the known values.",
+    "calculation": {
+      "op": "missing",
+      "mean": 32,
+      "count": 4,
+      "known": [
+        24,
+        35,
+        29
+      ]
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-013",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Average",
+    "subskill": "find missing value from average",
+    "objectiveRef": "PL-001 find missing value from average",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A team collected an average of 45 cans per class from six classes. Five classes collected 38, 42, 50, 47 and 44 cans. Find the sixth class's collection.",
+    "answer": 49,
+    "steps": [
+      "Total = 45 × 6 = 270.",
+      "Known total = 221.",
+      "Missing value = 270 − 221 = 49."
+    ],
+    "hint": "Find the total of all values before subtracting the known values.",
+    "calculation": {
+      "op": "missing",
+      "mean": 45,
+      "count": 6,
+      "known": [
+        38,
+        42,
+        50,
+        47,
+        44
+      ]
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-014",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Average",
+    "subskill": "combined average of unequal groups",
+    "objectiveRef": "PL-001 combined average of unequal groups",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "Four pupils in Group A read an average of 18 books. Six pupils in Group B read an average of 23 books. Find the average number of books read per pupil across both groups.",
+    "answer": 21,
+    "steps": [
+      "Group A total = 4 × 18 = 72.",
+      "Group B total = 6 × 23 = 138.",
+      "Combined average = 210 ÷ 10 = 21."
+    ],
+    "hint": "Combine totals, not the two averages.",
+    "calculation": {
+      "op": "combined",
+      "n1": 4,
+      "m1": 18,
+      "n2": 6,
+      "m2": 23
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-015",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Average",
+    "subskill": "combined average of unequal groups",
+    "objectiveRef": "PL-001 combined average of unequal groups",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "Three bags have an average mass of 8 kg. Five other bags have an average mass of 16 kg. Find the average mass of all eight bags in kg.",
+    "answer": 13,
+    "steps": [
+      "Group A total = 3 × 8 = 24.",
+      "Group B total = 5 × 16 = 80.",
+      "Combined average = 104 ÷ 8 = 13."
+    ],
+    "hint": "Combine totals, not the two averages.",
+    "calculation": {
+      "op": "combined",
+      "n1": 3,
+      "m1": 8,
+      "n2": 5,
+      "m2": 16
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-016",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Data interpretation",
+    "subskill": "table interpretation",
+    "objectiveRef": "PL-001 table interpretation",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "The table shows the number of books borrowed on four days. How many books were borrowed on Tuesday?",
+    "answer": 35,
+    "steps": [
+      "Read the Tuesday row: 35 books."
+    ],
+    "hint": "Locate Tuesday in the table.",
+    "calculation": {
+      "op": "read",
+      "values": [
+        24,
+        35,
+        28,
+        41
+      ],
+      "index": 1
+    },
+    "diagram": {
+      "kind": "table",
+      "title": "Library loans",
+      "labels": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu"
+      ],
+      "values": [
+        24,
+        35,
+        28,
+        41
+      ],
+      "unit": "books",
+      "alt": "Library loans. Mon: 24 books; Tue: 35 books; Wed: 28 books; Thu: 41 books."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-017",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Data interpretation",
+    "subskill": "table interpretation",
+    "objectiveRef": "PL-001 table interpretation",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "The table shows the number of cans collected by four classes. How many cans were collected altogether?",
+    "answer": 240,
+    "steps": [
+      "48 + 62 + 56 + 74 = 240 cans."
+    ],
+    "hint": "Add the four entries.",
+    "calculation": {
+      "op": "sum",
+      "values": [
+        48,
+        62,
+        56,
+        74
+      ]
+    },
+    "diagram": {
+      "kind": "table",
+      "title": "Recycling collection",
+      "labels": [
+        "P6A",
+        "P6B",
+        "P6C",
+        "P6D"
+      ],
+      "values": [
+        48,
+        62,
+        56,
+        74
+      ],
+      "unit": "cans",
+      "alt": "Recycling collection. P6A: 48 cans; P6B: 62 cans; P6C: 56 cans; P6D: 74 cans."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-018",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Data interpretation",
+    "subskill": "table interpretation",
+    "objectiveRef": "PL-001 table interpretation",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "The table shows art supplies. How many more pencils than brushes are there?",
+    "answer": 35,
+    "steps": [
+      "63 − 28 = 35 items."
+    ],
+    "hint": "Subtract the brush count from the pencil count.",
+    "calculation": {
+      "op": "difference",
+      "values": [
+        45,
+        28,
+        63,
+        36
+      ],
+      "a": 2,
+      "b": 1
+    },
+    "diagram": {
+      "kind": "table",
+      "title": "Art supplies",
+      "labels": [
+        "Pens",
+        "Brushes",
+        "Pencils",
+        "Erasers"
+      ],
+      "values": [
+        45,
+        28,
+        63,
+        36
+      ],
+      "unit": "items",
+      "alt": "Art supplies. Pens: 45 items; Brushes: 28 items; Pencils: 63 items; Erasers: 36 items."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-019",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Data interpretation",
+    "subskill": "table interpretation",
+    "objectiveRef": "PL-001 table interpretation",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "The table shows plates sold by a stall. What percentage of all plates sold were noodles?",
+    "answer": 40,
+    "steps": [
+      "Total = 54 + 72 + 36 + 18 = 180.",
+      "72 ÷ 180 × 100 = 40%."
+    ],
+    "hint": "Find the total first.",
+    "calculation": {
+      "op": "percentage",
+      "values": [
+        54,
+        72,
+        36,
+        18
+      ],
+      "index": 1
+    },
+    "diagram": {
+      "kind": "table",
+      "title": "Food stall sales",
+      "labels": [
+        "Rice",
+        "Noodles",
+        "Soup",
+        "Salad"
+      ],
+      "values": [
+        54,
+        72,
+        36,
+        18
+      ],
+      "unit": "plates",
+      "alt": "Food stall sales. Rice: 54 plates; Noodles: 72 plates; Soup: 36 plates; Salad: 18 plates."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-020",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Data interpretation",
+    "subskill": "bar graph interpretation",
+    "objectiveRef": "PL-001 bar graph interpretation",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "The bar graph shows plants in four plots. How many plants are in Plot D?",
+    "answer": 40,
+    "steps": [
+      "Plot D represents 40 plants."
+    ],
+    "hint": "Read the height of the bar for Plot D.",
+    "calculation": {
+      "op": "read",
+      "values": [
+        20,
+        35,
+        25,
+        40
+      ],
+      "index": 3
+    },
+    "diagram": {
+      "kind": "bar",
+      "title": "School garden plants",
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "values": [
+        20,
+        35,
+        25,
+        40
+      ],
+      "unit": "plants",
+      "alt": "School garden plants. A: 20 plants; B: 35 plants; C: 25 plants; D: 40 plants."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-021",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Data interpretation",
+    "subskill": "bar graph interpretation",
+    "objectiveRef": "PL-001 bar graph interpretation",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "The bar graph shows books read by four pupils. How many more books did Devi read than Ali?",
+    "answer": 9,
+    "steps": [
+      "21 − 12 = 9 books."
+    ],
+    "hint": "Compare the two bars.",
+    "calculation": {
+      "op": "difference",
+      "values": [
+        12,
+        18,
+        15,
+        21
+      ],
+      "a": 3,
+      "b": 0
+    },
+    "diagram": {
+      "kind": "bar",
+      "title": "Books read in June",
+      "labels": [
+        "Ali",
+        "Ben",
+        "Chloe",
+        "Devi"
+      ],
+      "values": [
+        12,
+        18,
+        15,
+        21
+      ],
+      "unit": "books",
+      "alt": "Books read in June. Ali: 12 books; Ben: 18 books; Chloe: 15 books; Devi: 21 books."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-022",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Data interpretation",
+    "subskill": "bar graph interpretation",
+    "objectiveRef": "PL-001 bar graph interpretation",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "The bar graph shows fruit sold. What percentage of the total were oranges?",
+    "answer": 40,
+    "steps": [
+      "Total = 150 fruit.",
+      "60 ÷ 150 × 100 = 40%."
+    ],
+    "hint": "Add all four bar values first.",
+    "calculation": {
+      "op": "percentage",
+      "values": [
+        30,
+        45,
+        60,
+        15
+      ],
+      "index": 2
+    },
+    "diagram": {
+      "kind": "bar",
+      "title": "Fruit sold",
+      "labels": [
+        "Apples",
+        "Pears",
+        "Oranges",
+        "Bananas"
+      ],
+      "values": [
+        30,
+        45,
+        60,
+        15
+      ],
+      "unit": "fruit",
+      "alt": "Fruit sold. Apples: 30 fruit; Pears: 45 fruit; Oranges: 60 fruit; Bananas: 15 fruit."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-023",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Data interpretation",
+    "subskill": "bar graph interpretation",
+    "objectiveRef": "PL-001 bar graph interpretation",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "The bar graph shows club attendance. What was the average daily attendance over the four days?",
+    "answer": 40,
+    "steps": [
+      "28 + 36 + 44 + 52 = 160.",
+      "160 ÷ 4 = 40 pupils."
+    ],
+    "hint": "Find the sum, then divide by four.",
+    "calculation": {
+      "op": "mean",
+      "values": [
+        28,
+        36,
+        44,
+        52
+      ]
+    },
+    "diagram": {
+      "kind": "bar",
+      "title": "Club attendance",
+      "labels": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu"
+      ],
+      "values": [
+        28,
+        36,
+        44,
+        52
+      ],
+      "unit": "pupils",
+      "alt": "Club attendance. Mon: 28 pupils; Tue: 36 pupils; Wed: 44 pupils; Thu: 52 pupils."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-024",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Data interpretation",
+    "subskill": "line graph interpretation",
+    "objectiveRef": "PL-001 line graph interpretation",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "The line graph shows the water level. By how many centimetres did the level rise from 9 am to 12 pm?",
+    "answer": 16,
+    "steps": [
+      "36 − 20 = 16 cm."
+    ],
+    "hint": "Compare the starting and ending values.",
+    "calculation": {
+      "op": "difference",
+      "values": [
+        20,
+        28,
+        24,
+        36
+      ],
+      "a": 3,
+      "b": 0
+    },
+    "diagram": {
+      "kind": "line",
+      "title": "Water level in a tank",
+      "labels": [
+        "9 am",
+        "10 am",
+        "11 am",
+        "12 pm"
+      ],
+      "values": [
+        20,
+        28,
+        24,
+        36
+      ],
+      "unit": "cm",
+      "alt": "Water level in a tank. 9 am: 20 cm; 10 am: 28 cm; 11 am: 24 cm; 12 pm: 36 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-025",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Data interpretation",
+    "subskill": "line graph interpretation",
+    "objectiveRef": "PL-001 line graph interpretation",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "The line graph shows a plant's height. By how many centimetres did its height increase from Week 2 to Week 4?",
+    "answer": 9,
+    "steps": [
+      "20 − 11 = 9 cm."
+    ],
+    "hint": "Read Week 2 and Week 4.",
+    "calculation": {
+      "op": "difference",
+      "values": [
+        8,
+        11,
+        15,
+        20
+      ],
+      "a": 3,
+      "b": 1
+    },
+    "diagram": {
+      "kind": "line",
+      "title": "Plants measured each week",
+      "labels": [
+        "W1",
+        "W2",
+        "W3",
+        "W4"
+      ],
+      "values": [
+        8,
+        11,
+        15,
+        20
+      ],
+      "unit": "cm",
+      "alt": "Plants measured each week. W1: 8 cm; W2: 11 cm; W3: 15 cm; W4: 20 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-026",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Data interpretation",
+    "subskill": "line graph interpretation",
+    "objectiveRef": "PL-001 line graph interpretation",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "The line graph shows noon temperatures. Find the average temperature in degrees Celsius over the four days.",
+    "answer": 30,
+    "steps": [
+      "28 + 30 + 32 + 30 = 120.",
+      "120 ÷ 4 = 30°C."
+    ],
+    "hint": "Use all four readings.",
+    "calculation": {
+      "op": "mean",
+      "values": [
+        28,
+        30,
+        32,
+        30
+      ]
+    },
+    "diagram": {
+      "kind": "line",
+      "title": "Daily temperature at noon",
+      "labels": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu"
+      ],
+      "values": [
+        28,
+        30,
+        32,
+        30
+      ],
+      "unit": "°C",
+      "alt": "Daily temperature at noon. Mon: 28 °C; Tue: 30 °C; Wed: 32 °C; Thu: 30 °C."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-027",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Data interpretation",
+    "subskill": "line graph interpretation",
+    "objectiveRef": "PL-001 line graph interpretation",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "The line graph shows cumulative savings. By what percentage did the savings increase from January to April?",
+    "answer": 150,
+    "steps": [
+      "Increase = 100 − 40 = 60 dollars.",
+      "60 ÷ 40 × 100 = 150%."
+    ],
+    "hint": "Use January's value as the base.",
+    "calculation": {
+      "op": "increase",
+      "values": [
+        40,
+        60,
+        75,
+        100
+      ],
+      "a": 3,
+      "b": 0
+    },
+    "diagram": {
+      "kind": "line",
+      "title": "Savings at month end",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr"
+      ],
+      "values": [
+        40,
+        60,
+        75,
+        100
+      ],
+      "unit": "dollars",
+      "alt": "Savings at month end. Jan: 40 dollars; Feb: 60 dollars; Mar: 75 dollars; Apr: 100 dollars."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-028",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Data interpretation",
+    "subskill": "pie chart interpretation",
+    "objectiveRef": "PL-001 pie chart interpretation",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "The pie chart shows favourite activities of 200 pupils. How many chose sports?",
+    "answer": 80,
+    "steps": [
+      "40% of 200 = 80 pupils."
+    ],
+    "hint": "Multiply the total by the sports share.",
+    "calculation": {
+      "op": "pieCount",
+      "values": [
+        25,
+        40,
+        20,
+        15
+      ],
+      "index": 1,
+      "total": 200
+    },
+    "diagram": {
+      "kind": "pie",
+      "title": "Favourite activities",
+      "labels": [
+        "Reading",
+        "Sports",
+        "Music",
+        "Art"
+      ],
+      "values": [
+        25,
+        40,
+        20,
+        15
+      ],
+      "unit": "%",
+      "alt": "Favourite activities. Reading: 25 %; Sports: 40 %; Music: 20 %; Art: 15 %."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-029",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Data interpretation",
+    "subskill": "pie chart interpretation",
+    "objectiveRef": "PL-001 pie chart interpretation",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "The pie chart shows how $480 was spent at a school fair. How many dollars more were spent on food than on games?",
+    "answer": 48,
+    "steps": [
+      "Difference = 35% − 25% = 10%.",
+      "10% × 480 = $48."
+    ],
+    "hint": "Find the difference between the percentage shares.",
+    "calculation": {
+      "op": "pieDiff",
+      "values": [
+        35,
+        25,
+        30,
+        10
+      ],
+      "a": 0,
+      "b": 1,
+      "total": 480
+    },
+    "diagram": {
+      "kind": "pie",
+      "title": "School fair spending",
+      "labels": [
+        "Food",
+        "Games",
+        "Crafts",
+        "Other"
+      ],
+      "values": [
+        35,
+        25,
+        30,
+        10
+      ],
+      "unit": "%",
+      "alt": "School fair spending. Food: 35 %; Games: 25 %; Crafts: 30 %; Other: 10 %."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-stat-030",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "statistics",
+    "topic": "Data interpretation",
+    "subskill": "pie chart interpretation",
+    "objectiveRef": "PL-001 pie chart interpretation",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "The pie chart shows how pupils travel to school. If 36 pupils travel by train, how many travel by bus?",
+    "answer": 96,
+    "steps": [
+      "15% represents 36 pupils.",
+      "100% represents 36 ÷ 15 × 100 = 240 pupils.",
+      "40% of 240 = 96 pupils."
+    ],
+    "hint": "Find the total number of pupils before calculating the bus share.",
+    "calculation": {
+      "op": "pieReverse",
+      "values": [
+        40,
+        25,
+        20,
+        15
+      ],
+      "knownIndex": 3,
+      "known": 36,
+      "index": 0
+    },
+    "diagram": {
+      "kind": "pie",
+      "title": "Transport to school",
+      "labels": [
+        "Bus",
+        "Walk",
+        "Car",
+        "Train"
+      ],
+      "values": [
+        40,
+        25,
+        20,
+        15
+      ],
+      "unit": "%",
+      "alt": "Transport to school. Bus: 40 %; Walk: 25 %; Car: 20 %; Train: 15 %."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  }
+]
