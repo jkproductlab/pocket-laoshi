@@ -1,5 +1,5 @@
 // Versioned, isolated preview cache. Bump revision on every app or bank update.
-const CACHE='laoshi-preview-th-v2-20261216-r2';
+const CACHE='laoshi-preview-th-v2-20261216-r3';
 const PREFIX='laoshi-preview-th-v2-';
 const paths=['./','./index.html','./nt.html','./preview.mjs','./nt.mjs','./pwa.mjs','./manifest.json','./icon.svg','../../shared/thai-profile.mjs','../../shared/thai-practice.mjs','../../shared/thai-nt.mjs','../../shared/thai-nt-session.mjs','../../shared/thai-nt-rubric.mjs','../drafts/numbers-operations.json','../drafts/fractions-patterns.json','../drafts/measurement.json','../drafts/geometry-symmetry.json','../drafts/pictograms-tables.json'];
 const urls=()=>paths.map(p=>new URL(p,self.registration.scope).href);
