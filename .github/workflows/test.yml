@@ -18,4 +18,6 @@ jobs:
       - run: node --check th/app.js
       - run: node --check sw.js
       - run: node --check th/sw.js
+      - run: node --check th/preview/preview.mjs
+      - run: node --check shared/thai-practice.mjs
       - run: node --test tests/*.test.mjs
