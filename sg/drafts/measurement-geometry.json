@@ -146,22 +146,22 @@
     "marks": 2,
     "ao": "AO1",
     "difficulty": "basic",
-    "stem": "A circle has diameter 14 cm. Find its circumference in cm. Use π = 22/7.",
-    "answer": 44,
+    "stem": "A circle has diameter 56 cm. Find its circumference in cm. Use π = 22/7.",
+    "answer": 176,
     "steps": [
       "Circumference = π × diameter",
-      "22/7 × 14 = 44 cm"
+      "22/7 × 56 = 176 cm"
     ],
     "hint": "Multiply the diameter by π.",
     "calculation": {
       "op": "circ",
-      "r": 7
+      "r": 28
     },
     "diagram": {
       "kind": "circle",
-      "radius": 7,
+      "radius": 28,
       "label": "diameter",
-      "alt": "Circle with diameter 14 cm."
+      "alt": "Circle with diameter 56 cm."
     },
     "provenance": "Original Pocket LaoShi draft; independent review pending",
     "revision": "1",
@@ -188,22 +188,22 @@
     "marks": 2,
     "ao": "AO1",
     "difficulty": "basic",
-    "stem": "A circle has radius 14 cm. Find its area in cm². Use π = 22/7.",
-    "answer": 616,
+    "stem": "A circle has radius 35 cm. Find its area in cm². Use π = 22/7.",
+    "answer": 3850,
     "steps": [
       "Area = π × radius × radius",
-      "22/7 × 14 × 14 = 616 cm²"
+      "22/7 × 35 × 35 = 3850 cm²"
     ],
     "hint": "Multiply π by the square of the radius.",
     "calculation": {
       "op": "circleArea",
-      "r": 14
+      "r": 35
     },
     "diagram": {
       "kind": "circle",
-      "radius": 14,
+      "radius": 35,
       "label": "radius",
-      "alt": "Circle with radius 14 cm."
+      "alt": "Circle with radius 35 cm."
     },
     "provenance": "Original Pocket LaoShi draft; independent review pending",
     "revision": "1",
@@ -230,22 +230,22 @@
     "marks": 2,
     "ao": "AO1",
     "difficulty": "basic",
-    "stem": "A circle has diameter 42 cm. Find its circumference in cm. Use π = 22/7.",
-    "answer": 132,
+    "stem": "A circle has diameter 84 cm. Find its circumference in cm. Use π = 22/7.",
+    "answer": 264,
     "steps": [
       "Circumference = π × diameter",
-      "22/7 × 42 = 132 cm"
+      "22/7 × 84 = 264 cm"
     ],
     "hint": "Multiply the diameter by π.",
     "calculation": {
       "op": "circ",
-      "r": 21
+      "r": 42
     },
     "diagram": {
       "kind": "circle",
-      "radius": 21,
+      "radius": 42,
       "label": "diameter",
-      "alt": "Circle with diameter 42 cm."
+      "alt": "Circle with diameter 84 cm."
     },
     "provenance": "Original Pocket LaoShi draft; independent review pending",
     "revision": "1",
@@ -272,22 +272,22 @@
     "marks": 2,
     "ao": "AO1",
     "difficulty": "basic",
-    "stem": "A circle has radius 7 cm. Find its area in cm². Use π = 22/7.",
-    "answer": 154,
+    "stem": "A circle has radius 49 cm. Find its area in cm². Use π = 22/7.",
+    "answer": 7546,
     "steps": [
       "Area = π × radius × radius",
-      "22/7 × 7 × 7 = 154 cm²"
+      "22/7 × 49 × 49 = 7546 cm²"
     ],
     "hint": "Multiply π by the square of the radius.",
     "calculation": {
       "op": "circleArea",
-      "r": 7
+      "r": 49
     },
     "diagram": {
       "kind": "circle",
-      "radius": 7,
+      "radius": 49,
       "label": "radius",
-      "alt": "Circle with radius 7 cm."
+      "alt": "Circle with radius 49 cm."
     },
     "provenance": "Original Pocket LaoShi draft; independent review pending",
     "revision": "1",
@@ -314,22 +314,22 @@
     "marks": 2,
     "ao": "AO1",
     "difficulty": "basic",
-    "stem": "A circle has diameter 28 cm. Find its circumference in cm. Use π = 22/7.",
-    "answer": 88,
+    "stem": "A circle has diameter 112 cm. Find its circumference in cm. Use π = 22/7.",
+    "answer": 352,
     "steps": [
       "Circumference = π × diameter",
-      "22/7 × 28 = 88 cm"
+      "22/7 × 112 = 352 cm"
     ],
     "hint": "Multiply the diameter by π.",
     "calculation": {
       "op": "circ",
-      "r": 14
+      "r": 56
     },
     "diagram": {
       "kind": "circle",
-      "radius": 14,
+      "radius": 56,
       "label": "diameter",
-      "alt": "Circle with diameter 28 cm."
+      "alt": "Circle with diameter 112 cm."
     },
     "provenance": "Original Pocket LaoShi draft; independent review pending",
     "revision": "1",
@@ -356,22 +356,22 @@
     "marks": 2,
     "ao": "AO1",
     "difficulty": "basic",
-    "stem": "A circle has radius 21 cm. Find its area in cm². Use π = 22/7.",
-    "answer": 1386,
+    "stem": "A circle has radius 63 cm. Find its area in cm². Use π = 22/7.",
+    "answer": 12474,
     "steps": [
       "Area = π × radius × radius",
-      "22/7 × 21 × 21 = 1386 cm²"
+      "22/7 × 63 × 63 = 12474 cm²"
     ],
     "hint": "Multiply π by the square of the radius.",
     "calculation": {
       "op": "circleArea",
-      "r": 21
+      "r": 63
     },
     "diagram": {
       "kind": "circle",
-      "radius": 21,
+      "radius": 63,
       "label": "radius",
-      "alt": "Circle with radius 21 cm."
+      "alt": "Circle with radius 63 cm."
     },
     "provenance": "Original Pocket LaoShi draft; independent review pending",
     "revision": "1",
@@ -530,24 +530,24 @@
     "marks": 2,
     "ao": "AO2",
     "difficulty": "intermediate",
-    "stem": "A quarter circle has radius 7 cm. Find its entire perimeter in cm, including the straight edges. Use π = 22/7.",
-    "answer": 25,
+    "stem": "A quarter circle has radius 28 cm. Find its entire perimeter in cm, including the straight edges. Use π = 22/7.",
+    "answer": 100,
     "steps": [
-      "Curved edge = 2 × 22/7 × 7 ÷ 4 = 11 cm",
-      "Straight edges total 14 cm",
-      "Perimeter = 25 cm"
+      "Curved edge = 2 × 22/7 × 28 ÷ 4 = 44 cm",
+      "Straight edges total 56 cm",
+      "Perimeter = 100 cm"
     ],
     "hint": "Include both the curved edge and the straight boundary.",
     "calculation": {
       "op": "sectorPerim",
-      "r": 7,
+      "r": 28,
       "part": 4
     },
     "diagram": {
       "kind": "sector",
-      "radius": 7,
+      "radius": 28,
       "divisor": 4,
-      "alt": "Quarter circle of radius 7 cm."
+      "alt": "Quarter circle of radius 28 cm."
     },
     "provenance": "Original Pocket LaoShi draft; independent review pending",
     "revision": "1",
@@ -574,24 +574,24 @@
     "marks": 2,
     "ao": "AO2",
     "difficulty": "intermediate",
-    "stem": "A semicircle has radius 14 cm. Find its entire perimeter in cm, including the straight edges. Use π = 22/7.",
-    "answer": 72,
+    "stem": "A semicircle has radius 35 cm. Find its entire perimeter in cm, including the straight edges. Use π = 22/7.",
+    "answer": 180,
     "steps": [
-      "Curved edge = 2 × 22/7 × 14 ÷ 2 = 44 cm",
-      "Straight edges total 28 cm",
-      "Perimeter = 72 cm"
+      "Curved edge = 2 × 22/7 × 35 ÷ 2 = 110 cm",
+      "Straight edges total 70 cm",
+      "Perimeter = 180 cm"
     ],
     "hint": "Include both the curved edge and the straight boundary.",
     "calculation": {
       "op": "sectorPerim",
-      "r": 14,
+      "r": 35,
       "part": 2
     },
     "diagram": {
       "kind": "sector",
-      "radius": 14,
+      "radius": 35,
       "divisor": 2,
-      "alt": "Semicircle of radius 14 cm."
+      "alt": "Semicircle of radius 35 cm."
     },
     "provenance": "Original Pocket LaoShi draft; independent review pending",
     "revision": "1",
@@ -618,24 +618,24 @@
     "marks": 2,
     "ao": "AO2",
     "difficulty": "intermediate",
-    "stem": "A quarter circle has radius 21 cm. Find its entire perimeter in cm, including the straight edges. Use π = 22/7.",
-    "answer": 75,
+    "stem": "A quarter circle has radius 42 cm. Find its entire perimeter in cm, including the straight edges. Use π = 22/7.",
+    "answer": 150,
     "steps": [
-      "Curved edge = 2 × 22/7 × 21 ÷ 4 = 33 cm",
-      "Straight edges total 42 cm",
-      "Perimeter = 75 cm"
+      "Curved edge = 2 × 22/7 × 42 ÷ 4 = 66 cm",
+      "Straight edges total 84 cm",
+      "Perimeter = 150 cm"
     ],
     "hint": "Include both the curved edge and the straight boundary.",
     "calculation": {
       "op": "sectorPerim",
-      "r": 21,
+      "r": 42,
       "part": 4
     },
     "diagram": {
       "kind": "sector",
-      "radius": 21,
+      "radius": 42,
       "divisor": 4,
-      "alt": "Quarter circle of radius 21 cm."
+      "alt": "Quarter circle of radius 42 cm."
     },
     "provenance": "Original Pocket LaoShi draft; independent review pending",
     "revision": "1",
@@ -662,24 +662,24 @@
     "marks": 2,
     "ao": "AO2",
     "difficulty": "intermediate",
-    "stem": "A semicircle has radius 7 cm. Find its entire perimeter in cm, including the straight edges. Use π = 22/7.",
-    "answer": 36,
+    "stem": "A semicircle has radius 49 cm. Find its entire perimeter in cm, including the straight edges. Use π = 22/7.",
+    "answer": 252,
     "steps": [
-      "Curved edge = 2 × 22/7 × 7 ÷ 2 = 22 cm",
-      "Straight edges total 14 cm",
-      "Perimeter = 36 cm"
+      "Curved edge = 2 × 22/7 × 49 ÷ 2 = 154 cm",
+      "Straight edges total 98 cm",
+      "Perimeter = 252 cm"
     ],
     "hint": "Include both the curved edge and the straight boundary.",
     "calculation": {
       "op": "sectorPerim",
-      "r": 7,
+      "r": 49,
       "part": 2
     },
     "diagram": {
       "kind": "sector",
-      "radius": 7,
+      "radius": 49,
       "divisor": 2,
-      "alt": "Semicircle of radius 7 cm."
+      "alt": "Semicircle of radius 49 cm."
     },
     "provenance": "Original Pocket LaoShi draft; independent review pending",
     "revision": "1",
@@ -706,24 +706,24 @@
     "marks": 2,
     "ao": "AO2",
     "difficulty": "intermediate",
-    "stem": "A quarter circle has radius 14 cm. Find its entire perimeter in cm, including the straight edges. Use π = 22/7.",
-    "answer": 50,
+    "stem": "A quarter circle has radius 56 cm. Find its entire perimeter in cm, including the straight edges. Use π = 22/7.",
+    "answer": 200,
     "steps": [
-      "Curved edge = 2 × 22/7 × 14 ÷ 4 = 22 cm",
-      "Straight edges total 28 cm",
-      "Perimeter = 50 cm"
+      "Curved edge = 2 × 22/7 × 56 ÷ 4 = 88 cm",
+      "Straight edges total 112 cm",
+      "Perimeter = 200 cm"
     ],
     "hint": "Include both the curved edge and the straight boundary.",
     "calculation": {
       "op": "sectorPerim",
-      "r": 14,
+      "r": 56,
       "part": 4
     },
     "diagram": {
       "kind": "sector",
-      "radius": 14,
+      "radius": 56,
       "divisor": 4,
-      "alt": "Quarter circle of radius 14 cm."
+      "alt": "Quarter circle of radius 56 cm."
     },
     "provenance": "Original Pocket LaoShi draft; independent review pending",
     "revision": "1",
@@ -750,24 +750,24 @@
     "marks": 2,
     "ao": "AO2",
     "difficulty": "intermediate",
-    "stem": "A semicircle has radius 21 cm. Find its entire perimeter in cm, including the straight edges. Use π = 22/7.",
-    "answer": 108,
+    "stem": "A semicircle has radius 63 cm. Find its entire perimeter in cm, including the straight edges. Use π = 22/7.",
+    "answer": 324,
     "steps": [
-      "Curved edge = 2 × 22/7 × 21 ÷ 2 = 66 cm",
-      "Straight edges total 42 cm",
-      "Perimeter = 108 cm"
+      "Curved edge = 2 × 22/7 × 63 ÷ 2 = 198 cm",
+      "Straight edges total 126 cm",
+      "Perimeter = 324 cm"
     ],
     "hint": "Include both the curved edge and the straight boundary.",
     "calculation": {
       "op": "sectorPerim",
-      "r": 21,
+      "r": 63,
       "part": 2
     },
     "diagram": {
       "kind": "sector",
-      "radius": 21,
+      "radius": 63,
       "divisor": 2,
-      "alt": "Semicircle of radius 21 cm."
+      "alt": "Semicircle of radius 63 cm."
     },
     "provenance": "Original Pocket LaoShi draft; independent review pending",
     "revision": "1",
