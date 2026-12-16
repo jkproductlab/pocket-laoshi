@@ -40,11 +40,20 @@
     ],
     "answer": "2/5",
     "qaStatus": "draft",
-    "provenance": "Original Pocket LaoShi generated item; independent review pending",
+    "provenance": "Original Pocket LaoShi visual fraction draft; independent review pending",
     "calculation": {
       "op": "represent",
       "n": 2,
       "d": 5
+    },
+    "diagram": {
+      "kind": "fractionStrip",
+      "parts": 5,
+      "marked": 2,
+      "alt": {
+        "th": "แถบ 5 ช่องเท่า ๆ กัน มี 2 ช่องระบายสี",
+        "en": "Strip of 5 equal cells, 2 coloured"
+      }
     }
   },
   {
@@ -88,11 +97,20 @@
     ],
     "answer": "3/6",
     "qaStatus": "draft",
-    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "provenance": "Original Pocket LaoShi visual fraction draft; independent review pending",
     "calculation": {
       "op": "represent",
       "n": 3,
       "d": 6
+    },
+    "diagram": {
+      "kind": "fractionStrip",
+      "parts": 6,
+      "marked": 3,
+      "alt": {
+        "th": "แถบ 6 ช่องเท่า ๆ กัน มี 3 ช่องทำเครื่องหมาย",
+        "en": "Strip of 6 equal cells, 3 marked"
+      }
     }
   },
   {
@@ -136,11 +154,20 @@
     ],
     "answer": "4/7",
     "qaStatus": "draft",
-    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "provenance": "Original Pocket LaoShi visual fraction draft; independent review pending",
     "calculation": {
       "op": "represent",
       "n": 4,
       "d": 7
+    },
+    "diagram": {
+      "kind": "fractionStrip",
+      "parts": 7,
+      "marked": 4,
+      "alt": {
+        "th": "แถบ 7 ช่องเท่า ๆ กัน มี 4 ช่องกินไป",
+        "en": "Strip of 7 equal cells, 4 eaten"
+      }
     }
   },
   {
@@ -184,11 +211,20 @@
     ],
     "answer": "2/8",
     "qaStatus": "draft",
-    "provenance": "Original Pocket LaoShi generated item; independent review pending",
+    "provenance": "Original Pocket LaoShi visual fraction draft; independent review pending",
     "calculation": {
       "op": "represent",
       "n": 2,
       "d": 8
+    },
+    "diagram": {
+      "kind": "fractionStrip",
+      "parts": 8,
+      "marked": 2,
+      "alt": {
+        "th": "แถบ 8 ช่องเท่า ๆ กัน มี 2 ช่องระบายสี",
+        "en": "Strip of 8 equal cells, 2 coloured"
+      }
     }
   },
   {
@@ -232,11 +268,20 @@
     ],
     "answer": "3/9",
     "qaStatus": "draft",
-    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "provenance": "Original Pocket LaoShi visual fraction draft; independent review pending",
     "calculation": {
       "op": "represent",
       "n": 3,
       "d": 9
+    },
+    "diagram": {
+      "kind": "fractionStrip",
+      "parts": 9,
+      "marked": 3,
+      "alt": {
+        "th": "แถบ 9 ช่องเท่า ๆ กัน มี 3 ช่องทำเครื่องหมาย",
+        "en": "Strip of 9 equal cells, 3 marked"
+      }
     }
   },
   {
@@ -280,11 +325,20 @@
     ],
     "answer": "4/10",
     "qaStatus": "draft",
-    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "provenance": "Original Pocket LaoShi visual fraction draft; independent review pending",
     "calculation": {
       "op": "represent",
       "n": 4,
       "d": 10
+    },
+    "diagram": {
+      "kind": "fractionStrip",
+      "parts": 10,
+      "marked": 4,
+      "alt": {
+        "th": "แถบ 10 ช่องเท่า ๆ กัน มี 4 ช่องกินไป",
+        "en": "Strip of 10 equal cells, 4 eaten"
+      }
     }
   },
   {
@@ -328,11 +382,20 @@
     ],
     "answer": "2/11",
     "qaStatus": "draft",
-    "provenance": "Original Pocket LaoShi generated item; independent review pending",
+    "provenance": "Original Pocket LaoShi visual fraction draft; independent review pending",
     "calculation": {
       "op": "represent",
       "n": 2,
       "d": 11
+    },
+    "diagram": {
+      "kind": "fractionStrip",
+      "parts": 11,
+      "marked": 2,
+      "alt": {
+        "th": "แถบ 11 ช่องเท่า ๆ กัน มี 2 ช่องระบายสี",
+        "en": "Strip of 11 equal cells, 2 coloured"
+      }
     }
   },
   {
@@ -376,11 +439,20 @@
     ],
     "answer": "3/12",
     "qaStatus": "draft",
-    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "provenance": "Original Pocket LaoShi visual fraction draft; independent review pending",
     "calculation": {
       "op": "represent",
       "n": 3,
       "d": 12
+    },
+    "diagram": {
+      "kind": "fractionStrip",
+      "parts": 12,
+      "marked": 3,
+      "alt": {
+        "th": "แถบ 12 ช่องเท่า ๆ กัน มี 3 ช่องทำเครื่องหมาย",
+        "en": "Strip of 12 equal cells, 3 marked"
+      }
     }
   },
   {
@@ -424,11 +496,20 @@
     ],
     "answer": "4/13",
     "qaStatus": "draft",
-    "provenance": "Original Pocket LaoShi revised contextual item; independent review pending",
+    "provenance": "Original Pocket LaoShi visual fraction draft; independent review pending",
     "calculation": {
       "op": "represent",
       "n": 4,
       "d": 13
+    },
+    "diagram": {
+      "kind": "fractionStrip",
+      "parts": 13,
+      "marked": 4,
+      "alt": {
+        "th": "แถบ 13 ช่องเท่า ๆ กัน มี 4 ช่องกินไป",
+        "en": "Strip of 13 equal cells, 4 eaten"
+      }
     }
   },
   {
@@ -472,11 +553,20 @@
     ],
     "answer": "2/14",
     "qaStatus": "draft",
-    "provenance": "Original Pocket LaoShi generated item; independent review pending",
+    "provenance": "Original Pocket LaoShi visual fraction draft; independent review pending",
     "calculation": {
       "op": "represent",
       "n": 2,
       "d": 14
+    },
+    "diagram": {
+      "kind": "fractionStrip",
+      "parts": 14,
+      "marked": 2,
+      "alt": {
+        "th": "แถบ 14 ช่องเท่า ๆ กัน มี 2 ช่องระบายสี",
+        "en": "Strip of 14 equal cells, 2 coloured"
+      }
     }
   },
   {
