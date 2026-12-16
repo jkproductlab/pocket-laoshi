@@ -3,3 +3,6 @@ export function loadHistory(raw){try{const obj=JSON.parse(raw);if(!obj||typeof o
 export function selectSession(bank,history,category='all',mode='practice',limit=10,rng=Math.random){const pool=bank.filter(q=>(category==='all'||q.category===category)&&(mode!=='revision'||history[q.id]?.correct===false));const arr=[...pool];for(let i=arr.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[arr[i],arr[j]]=[arr[j],arr[i]]}return arr.slice(0,limit)}
 export function markAttempt(history,q,selected){if(!q.options.some(o=>o.id===selected))throw Error('Invalid answer');return {...history,[q.id]:{attempts:(history[q.id]?.attempts??0)+1,correct:selected===q.answer}}}
 export function progress(bank,history,category='all'){const pool=bank.filter(q=>category==='all'||q.category===category);const attempted=pool.filter(q=>history[q.id]);return {total:pool.length,attempted:attempted.length,correct:attempted.filter(q=>history[q.id].correct).length,mistakes:attempted.filter(q=>!history[q.id].correct).length}}
+
+// Pending method marks remain explicitly ungraded; do not label them wrong.
+export function applyNTRevision(history,detail){const next={...history};for(const r of detail){if(!/^th-p3-[a-z]+-[0-9]+$/.test(r.id)||!['correct','incorrect','blank'].includes(r.state))continue;next[r.id]={attempts:(next[r.id]?.attempts??0)+1,correct:r.state==='correct'}}return next}
