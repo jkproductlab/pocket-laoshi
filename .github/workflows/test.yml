@@ -24,4 +24,5 @@ jobs:
       - run: node --check shared/thai-nt.mjs
       - run: node --check shared/sg-profile.mjs
       - run: node --check shared/sg-diagram.mjs
+      - run: node --check shared/sg-formats.mjs
       - run: node --test tests/*.test.mjs
