@@ -26,4 +26,6 @@ jobs:
       - run: node --check shared/sg-diagram.mjs
       - run: node --check shared/sg-formats.mjs
       - run: node --check shared/sg-papers.mjs
+      - run: node --check shared/sg-session.mjs
+      - run: node --check sg/preview/preview.mjs
       - run: node --test tests/*.test.mjs
