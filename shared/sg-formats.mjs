@@ -54,7 +54,19 @@ case 'combined':criteria=[['Calculate first group total',1],['Calculate second g
 case 'increase':criteria=[['Read initial and final values',1],['Calculate increase',1],['Use initial value as denominator',1],['Calculate percentage increase',1]];break;
 case 'pieReverse':criteria=[['Identify given percentage and number',1],['Determine total population',1],['Identify required percentage share',1],['Calculate required number',1]];break;
 default:return null}
-const rubric=criteria.map(([criterion,marks],i)=>({id:'r'+(i+1),criterion,marks}));
-return {...q,id:q.id+'-structured',sourceId:q.id,format:'structured',marks:4,paperEligibility:['p2'],rubric,qaStatus:'draft',provenance:q.provenance+'; provisional human marking only'};}
+// One mark per distinct mathematical achievement; accept equivalent valid methods.
+const evidence={
+ reverseRemainder:[`Identify ${c.e-c.l}/${c.e} of the first remainder as ${c.left}`,`Recover first remainder: ${c.left*c.e/(c.e-c.l)}`,`Recognise first remainder is ${c.d-c.k}/${c.d} of original`,`Recover original total: ${q.answer}`],
+ reversePercent:[`Recognise final amount is ${100+c.q}% of reduced price`,`Recover reduced price: ${Number((c.end*100/(100+c.q)).toFixed(2))}`,`Recognise reduced price is ${100-c.p}% of original`,`Recover original price: ${q.answer}`],
+ ratioAdd:[`Relate difference of ${c.b-c.a} units to ${c.delta}`,`Find one unit: ${c.delta/(c.b-c.a)}`,`Find original combined amount: ${(c.a+c.b)*c.delta/(c.b-c.a)}`,`Include both additions of ${c.k}; final total ${q.answer}`],
+ rectSemiPerim:[`Find radius: ${c.w/2}`,`Calculate semicircle arc: ${22/7*c.w/2}`,`Identify exposed straight length: ${c.w+2*c.h}`,`Combine arc and straight lengths: ${q.answer}`],
+ waterRise:[`Calculate base area: ${c.l*c.w} cm²`,`Use added volume ${c.vol} cm³ (1 ml = 1 cm³)`,`Calculate depth increase: ${c.vol/(c.l*c.w)} cm`,`Add initial depth ${c.start} cm to obtain ${q.answer} cm`],
+ exterior:[`Establish remaining interior angle sum: ${180-c.apex}°`,`Use equal base angles to obtain ${(180-c.apex)/2}°`,`Relate exterior and adjacent interior angles to 180°`,`Find exterior angle: ${q.answer}°`],
+ combined:[`Recover first group total: ${c.n1*c.m1}`,`Recover second group total: ${c.n2*c.m2}`,`Combine totals and group sizes: ${c.n1*c.m1+c.n2*c.m2} and ${c.n1+c.n2}`,`Divide combined total by combined count: ${q.answer}`],
+ increase:[`Identify initial ${c.values[c.b]} and final ${c.values[c.a]} values`,`Calculate increase: ${c.values[c.a]-c.values[c.b]}`,`Divide increase by initial value ${c.values[c.b]}`,`Express result as percentage: ${q.answer}%`],
+ pieReverse:[`Relate ${c.values[c.knownIndex]}% to ${c.known}`,`Recover total: ${c.known*100/c.values[c.knownIndex]}`,`Use target share ${c.values[c.index]}% of total`,`Calculate requested count: ${q.answer}`]
+};
+const rubric=criteria.map(([criterion,marks],i)=>({id:'r'+(i+1),criterion:evidence[c.op][i],marks}));
+return {...q,id:q.id+'-structured',sourceId:q.id,format:'structured',marks:4,paperEligibility:['p2'],rubric,reviewGuidance:'Provisional only. Award one mark per distinct demonstrated mathematical achievement. Accept equivalent methods; allow consistent follow-through after an earlier arithmetic error for subsequent method achievements, but the final accuracy mark requires the correct answer. Do not award the same achievement twice. A correct final answer without evidence earns the final accuracy mark only.',qaStatus:'draft',provenance:q.provenance+'; provisional human marking only'};}
 export function formatVariants(bank){return {mcq:bank.map(q=>makeMCQ(q,q.ao==='AO1'?1:2)).filter(Boolean),structured:bank.map(makeStructured).filter(Boolean)}}
 export function reviewStructured(q,selected){if(q.format!=='structured'||!Array.isArray(selected)||new Set(selected).size!==selected.length)throw Error('Invalid review');const map=new Map(q.rubric.map(r=>[r.id,r.marks]));if(selected.some(id=>!map.has(id)))throw Error('Unknown criterion');return selected.reduce((n,id)=>n+map.get(id),0)}
