@@ -1,0 +1,60 @@
+// Draft format variants; preserve original numeric practice items and stable source IDs.
+const sum=v=>v.reduce((s,n)=>s+n,0);
+const clean=n=>Number.isFinite(n)?Number(n.toFixed(8)):NaN;
+export function misconceptionOptions(q){
+ const c=q.calculation,v=c.values??[],n=q.answer;
+ const rules={
+ addProduct:()=>[[ (c.x+c.y)*c.z,'Add before multiplying'],[c.x+c.y+c.z,'Add all three numbers'],[c.y*c.z,'Omit the first term']],
+ sumDivide:()=>[[c.a+c.b/c.c,'Ignore brackets'],[c.a+c.b,'Omit division'],[c.a/c.c,'Omit second term']],
+ convert:()=>[[c.a*10,'Multiply by 10 instead of 100'],[c.a/100,'Reverse conversion'],[c.a*1000,'Multiply by 1000']],
+ linear:()=>[[c.c/c.a,'Ignore constant'],[c.c-c.b,'Omit division by coefficient'],[(c.c+c.b)/c.a,'Add instead of subtract']],
+ product:()=>[[c.a/c.b,'Divide by denominator'],[c.a+c.b,'Add operands'],[c.b,'Count only one whole']],
+ divide:()=>[[c.a*c.b,'Multiply instead of divide'],[c.a-c.b,'Subtract instead of divide'],[c.a,'Use dividend alone']],
+ multiply:()=>[[c.a+c.b,'Add rather than multiply'],[c.a,'Use first factor only'],[c.b,'Use second factor only']],
+ fractionRemaining:()=>[[c.n*c.k/c.d,'Find used amount'],[c.n/c.d,'Find one unit only'],[c.n-c.k,'Subtract numerator directly']],
+ whole:()=>[[c.n/c.k,'Find only one part'],[c.n*c.k/c.d,'Find fraction of given part'],[c.n*c.d,'Forget to divide by numerator']],
+ percent:()=>[[c.n-c.n*c.p/100,'Find complementary percentage'],[c.n/100,'Find 1% only'],[c.p,'Use percentage alone']],
+ percentWhole:()=>[[c.part*c.p/100,'Multiply part by percentage'],[c.part/c.p,'Find 1% only'],[c.part,'Use given part as whole']],
+ percentChange:()=>[[c.n*(100-c.p)/100,'Reverse direction of change'],[Math.abs(c.n*c.p/100),'Find change only'],[c.n,'Ignore change']],
+ ratioMissing:()=>[[c.known/c.a,'Find one unit'],[c.known*c.a/c.b,'Reverse ratio'],[c.known+c.b-c.a,'Treat ratio as additive']],
+ ratioShare:()=>[[c.n/(c.a+c.b+c.c),'Find one unit'],[c.n*c.a/(c.a+c.b+c.c),'Choose first class'],[c.n*c.c/(c.a+c.b+c.c),'Choose third class'],[c.n/3,'Assume equal shares']],
+ circleArea:()=>[[44*c.r/7,'Use circumference'],[22*(2*c.r)**2/7,'Use diameter as radius'],[11*c.r*c.r/7,'Halve circle area']],
+ circ:()=>[[22*c.r/7,'Use radius as diameter'],[22*c.r*c.r/7,'Use area formula'],[88*c.r/7,'Double circumference']],
+ sectorPerim:()=>[[44*c.r/7/c.part,'Omit straight edges'],[44*c.r/7/c.part+c.r,'Include one radius only'],[44*c.r/7+2*c.r,'Use full circular arc']],
+ rectSemi:()=>[[c.w*c.h,'Omit semicircle'],[c.w*c.h+22*(c.w/2)**2/7,'Use full circle'],[11*(c.w/2)**2/7,'Omit rectangle']],
+ cutout:()=>[[c.w*c.h,'Ignore cut-out'],[c.x*c.y,'Give removed area'],[c.w*c.h+c.x*c.y,'Add removed area']],
+ height:()=>[[c.vol/c.l,'Divide by one base side'],[c.vol/c.w,'Divide by other base side'],[c.l*c.w,'Give base area']],
+ water:()=>[[c.l*c.w,'Omit depth'],[c.l*c.w*c.h/1000,'Convert to litres despite requested ml'],[c.l+c.w+c.h,'Add dimensions']],
+ supplement:()=>[[90-c.x,'Use right-angle sum'],[360-c.x,'Use full-turn sum'],[c.x,'Assume angles equal']],
+ isosceles:()=>[[180-c.apex,'Omit division by two'],[c.apex,'Assume all angles equal'],[90-c.apex,'Subtract full apex from 90']],
+ mean:()=>[[sum(v),'Give total'],[sum(v)/(v.length-1),'Divide by one fewer value'],[sum(v)/(v.length+1),'Divide by one extra value'],[(Math.min(...v)+Math.max(...v))/2,'Average only extremes']],
+ total:()=>[[c.mean+c.count,'Add instead of multiply'],[c.mean/c.count,'Divide instead of multiply'],[c.mean,'Give average only']],
+ missing:()=>[[c.mean*c.count,'Give full total'],[sum(c.known),'Give known total'],[c.mean,'Assume missing value equals mean']],
+ read:()=>v.map((x,i)=>[x,'Read '+(q.diagram?.labels[i]??'another entry')]),
+ sum:()=>[[sum(v)/v.length,'Find average'],[Math.max(...v),'Use largest entry'],[sum(v)-v[0],'Omit first entry']],
+ difference:()=>[[v[c.a]+v[c.b],'Add instead of subtract'],[v[c.a],'Use larger value'],[v[c.b],'Use smaller value']],
+ percentage:()=>[[v[c.index],'Give count instead of percentage'],[100-v[c.index]/sum(v)*100,'Use complementary share'],[v[c.index]/sum(v),'Omit multiplication by 100']],
+ pieCount:()=>[[c.values[c.index],'Use percentage as count'],[c.total-c.total*c.values[c.index]/100,'Find other groups'],[c.total/4,'Assume equal shares']],
+ pieDiff:()=>[[c.total*c.values[c.a]/100,'Give first share only'],[c.total*c.values[c.b]/100,'Give second share only'],[c.values[c.a]-c.values[c.b],'Give percentage point difference']]
+ };
+ if(!rules[c.op])return [];
+ const seen=new Set([clean(n)]),out=[];
+ for(const [value,reason] of rules[c.op]()){const x=clean(value);if(!Number.isFinite(x)||x<0||seen.has(x))continue;seen.add(x);out.push({value:x,reason})}
+ return out;
+}
+export function makeMCQ(q,marks=1){if(q.format!=='numeric'||!['AO1','AO2'].includes(q.ao)||![1,2].includes(marks))return null;const distractors=misconceptionOptions(q).slice(0,3);if(distractors.length!==3)return null;const rows=[{value:clean(q.answer),reason:'Correct answer'},...distractors];const offset=Number(q.id.slice(-3))%4;const ordered=rows.slice(4-offset).concat(rows.slice(0,4-offset));const options=ordered.map((r,i)=>({id:'ABCD'[i],label:String(r.value),reason:r.reason}));return {...q,id:q.id+'-mcq',sourceId:q.id,format:'mcq',marks,answer:options[ordered.findIndex(r=>r.reason==='Correct answer')].id,numericAnswer:q.answer,options,paperEligibility:['p1'],qaStatus:'draft',provenance:q.provenance+'; generated misconception options, review pending'}}
+export function makeStructured(q){if(q.format!=='numeric'||q.ao!=='AO3')return null;const c=q.calculation;let criteria;switch(c.op){
+case 'reverseRemainder':criteria=[['Recognise fraction remaining after second donation',1],['Calculate first remainder',1],['Recognise fraction remaining after first donation',1],['Recover original total',1]];break;
+case 'reversePercent':criteria=[['Identify final price as percentage of reduced price',1],['Calculate reduced price',1],['Reverse original discount',1],['Correct original price',1]];break;
+case 'ratioAdd':criteria=[['Find difference in ratio units',1],['Calculate one unit',1],['Calculate original total',1],['Add both additional amounts and state final total',1]];break;
+case 'rectSemiPerim':criteria=[['Find semicircle radius',1],['Calculate semicircular arc',1],['Identify external straight sides only',1],['Calculate total perimeter',1]];break;
+case 'waterRise':criteria=[['Calculate base area',1],['Convert added ml to cubic centimetres',1],['Calculate increase in depth',1],['Calculate new depth',1]];break;
+case 'exterior':criteria=[['Use triangle angle sum',1],['Use equality of base angles to calculate interior angle',1],['Use straight-line angle sum',1],['Calculate exterior angle',1]];break;
+case 'combined':criteria=[['Calculate first group total',1],['Calculate second group total',1],['Combine totals and counts',1],['Calculate combined average',1]];break;
+case 'increase':criteria=[['Read initial and final values',1],['Calculate increase',1],['Use initial value as denominator',1],['Calculate percentage increase',1]];break;
+case 'pieReverse':criteria=[['Identify given percentage and number',1],['Determine total population',1],['Identify required percentage share',1],['Calculate required number',1]];break;
+default:return null}
+const rubric=criteria.map(([criterion,marks],i)=>({id:'r'+(i+1),criterion,marks}));
+return {...q,id:q.id+'-structured',sourceId:q.id,format:'structured',marks:4,paperEligibility:['p2'],rubric,qaStatus:'draft',provenance:q.provenance+'; provisional human marking only'};}
+export function formatVariants(bank){return {mcq:bank.map(q=>makeMCQ(q,q.ao==='AO1'?1:2)).filter(Boolean),structured:bank.map(makeStructured).filter(Boolean)}}
+export function reviewStructured(q,selected){if(q.format!=='structured'||!Array.isArray(selected)||new Set(selected).size!==selected.length)throw Error('Invalid review');const map=new Map(q.rubric.map(r=>[r.id,r.marks]));if(selected.some(id=>!map.has(id)))throw Error('Unknown criterion');return selected.reduce((n,id)=>n+map.get(id),0)}
