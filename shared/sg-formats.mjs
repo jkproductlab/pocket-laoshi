@@ -1,6 +1,6 @@
 // Draft format variants; preserve original numeric practice items and stable source IDs.
 const sum=v=>v.reduce((s,n)=>s+n,0);
-const clean=n=>Number.isFinite(n)?Number(n.toFixed(8)):NaN;
+const clean=n=>Number.isFinite(n)?Number(n.toFixed(2)):NaN;
 export function misconceptionOptions(q){
  const c=q.calculation,v=c.values??[],n=q.answer;
  const rules={
@@ -25,8 +25,8 @@ export function misconceptionOptions(q){
  cutout:()=>[[c.w*c.h,'Ignore cut-out'],[c.x*c.y,'Give removed area'],[c.w*c.h+c.x*c.y,'Add removed area']],
  height:()=>[[c.vol/c.l,'Divide by one base side'],[c.vol/c.w,'Divide by other base side'],[c.l*c.w,'Give base area']],
  water:()=>[[c.l*c.w,'Omit depth'],[c.l*c.w*c.h/1000,'Convert to litres despite requested ml'],[c.l+c.w+c.h,'Add dimensions']],
- supplement:()=>[[90-c.x,'Use right-angle sum'],[360-c.x,'Use full-turn sum'],[c.x,'Assume angles equal']],
- isosceles:()=>[[180-c.apex,'Omit division by two'],[c.apex,'Assume all angles equal'],[90-c.apex,'Subtract full apex from 90']],
+ supplement:()=>[[c.x,'Assume angles equal'],[180-c.x/2,'Halve the given angle before subtracting'],[90+c.x/2,'Add half the given angle to 90°'],[Math.abs(90-c.x),'Use the difference from 90°']],
+ isosceles:()=>[[c.apex,'Use the vertex angle'],[90-c.apex,'Subtract the full apex from 90°'],[c.apex/2,'Halve the vertex angle'],[(180-c.apex)/3,'Divide remaining angles by three'],[90,'Assume a right angle']],
  mean:()=>[[sum(v),'Give total'],[sum(v)/(v.length-1),'Divide by one fewer value'],[sum(v)/(v.length+1),'Divide by one extra value'],[(Math.min(...v)+Math.max(...v))/2,'Average only extremes']],
  total:()=>[[c.mean+c.count,'Add instead of multiply'],[c.mean/c.count,'Divide instead of multiply'],[c.mean,'Give average only']],
  missing:()=>[[c.mean*c.count,'Give full total'],[sum(c.known),'Give known total'],[c.mean,'Assume missing value equals mean']],
@@ -38,11 +38,11 @@ export function misconceptionOptions(q){
  pieDiff:()=>[[c.total*c.values[c.a]/100,'Give first share only'],[c.total*c.values[c.b]/100,'Give second share only'],[c.values[c.a]-c.values[c.b],'Give percentage point difference']]
  };
  if(!rules[c.op])return [];
- const seen=new Set([clean(n)]),out=[];
- for(const [value,reason] of rules[c.op]()){const x=clean(value);if(!Number.isFinite(x)||x<0||seen.has(x))continue;seen.add(x);out.push({value:x,reason})}
+ const seen=new Set([clean(n)]),out=[];const angle=['supplement','isosceles'].includes(c.op);const count=/how many (?:bottles|stickers|pupils|notebooks|cans|books|beads|litres|dollars)/i.test(q.stem)&&!/(?:litres|dollars)/i.test(q.stem);const valid=x=>Number.isFinite(x)&&x>=0&&(!angle||(x>0&&x<180))&&(!count||Number.isInteger(x));
+ for(const [value,reason] of rules[c.op]()){const x=clean(value);if(!valid(x)||seen.has(x))continue;seen.add(x);out.push({value:x,reason})}
  return out;
 }
-export function makeMCQ(q,marks=1){if(q.format!=='numeric'||!['AO1','AO2'].includes(q.ao)||![1,2].includes(marks))return null;const distractors=misconceptionOptions(q).slice(0,3);if(distractors.length!==3)return null;const rows=[{value:clean(q.answer),reason:'Correct answer'},...distractors];const offset=Number(q.id.slice(-3))%4;const ordered=rows.slice(4-offset).concat(rows.slice(0,4-offset));const options=ordered.map((r,i)=>({id:'ABCD'[i],label:String(r.value),reason:r.reason}));return {...q,id:q.id+'-mcq',sourceId:q.id,format:'mcq',marks,answer:options[ordered.findIndex(r=>r.reason==='Correct answer')].id,numericAnswer:q.answer,options,paperEligibility:['p1'],qaStatus:'draft',provenance:q.provenance+'; generated misconception options, review pending'}}
+export function makeMCQ(q,marks=1){if(q.format!=='numeric'||!['AO1','AO2'].includes(q.ao)||![1,2].includes(marks))return null;const distractors=misconceptionOptions(q).slice(0,3);if(distractors.length!==3)return null;if(clean(q.answer)!==q.answer)return null;const rows=[{value:q.answer,reason:'Correct answer'},...distractors];let seed=2166136261;for(const ch of q.id)seed=Math.imul(seed^ch.charCodeAt(0),16777619)>>>0;const ordered=[...rows];for(let i=ordered.length-1;i>0;i--){seed=(Math.imul(seed,1664525)+1013904223)>>>0;const j=Math.floor(seed/4294967296*(i+1));[ordered[i],ordered[j]]=[ordered[j],ordered[i]]}const options=ordered.map((r,i)=>({id:'ABCD'[i],label:String(r.value),reason:r.reason}));return {...q,id:q.id+'-mcq',sourceId:q.id,format:'mcq',marks,answer:options[ordered.findIndex(r=>r.reason==='Correct answer')].id,numericAnswer:q.answer,options,paperEligibility:['p1'],qaStatus:'draft',provenance:q.provenance+'; generated misconception options, review pending'}}
 export function makeStructured(q){if(q.format!=='numeric'||q.ao!=='AO3')return null;const c=q.calculation;let criteria;switch(c.op){
 case 'reverseRemainder':criteria=[['Recognise fraction remaining after second donation',1],['Calculate first remainder',1],['Recognise fraction remaining after first donation',1],['Recover original total',1]];break;
 case 'reversePercent':criteria=[['Identify final price as percentage of reduced price',1],['Calculate reduced price',1],['Reverse original discount',1],['Correct original price',1]];break;
