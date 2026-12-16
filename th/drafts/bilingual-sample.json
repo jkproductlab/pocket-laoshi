@@ -1,0 +1,48 @@
+[
+  {
+    "id": "th-p3-measurement-001",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "measurement",
+    "subskill": "weight conversion and subtraction",
+    "format": "mcq",
+    "stem": {
+      "th": "แม่ซื้อข้าวสาร 5 กิโลกรัม ใช้ไป 1,500 กรัม เหลือข้าวสารกี่กรัม?",
+      "en": "Mother buys 5 kilograms of rice and uses 1,500 grams. How many grams remain?"
+    },
+    "hint": {
+      "th": "เปลี่ยนกิโลกรัมเป็นกรัมก่อน แล้วจึงลบ",
+      "en": "Convert kilograms to grams before subtracting."
+    },
+    "solution": {
+      "th": "5 กิโลกรัม = 5,000 กรัม ดังนั้น 5,000 − 1,500 = 3,500 กรัม",
+      "en": "5 kg = 5,000 g. Therefore 5,000 − 1,500 = 3,500 g."
+    },
+    "options": [
+      {
+        "id": "2500",
+        "label": "2500"
+      },
+      {
+        "id": "3000",
+        "label": "3000"
+      },
+      {
+        "id": "3500",
+        "label": "3500"
+      },
+      {
+        "id": "4500",
+        "label": "4500"
+      }
+    ],
+    "answer": "3500",
+    "unit": {
+      "th": "กรัม",
+      "en": "g"
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi item"
+  }
+]
