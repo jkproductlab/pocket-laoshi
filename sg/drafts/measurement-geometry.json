@@ -1,0 +1,4615 @@
+[
+  {
+    "id": "sg-p6-geo-001",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "circle area and circumference",
+    "objectiveRef": "PL-001 P5/P6 circle area and circumference",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "A circle has radius 7 cm. Find its area in cm². Use π = 22/7.",
+    "answer": 154,
+    "steps": [
+      "Area = π × radius × radius",
+      "22/7 × 7 × 7 = 154 cm²"
+    ],
+    "hint": "Multiply π by the square of the radius.",
+    "calculation": {
+      "op": "circleArea",
+      "r": 7
+    },
+    "diagram": {
+      "kind": "circle",
+      "radius": 7,
+      "label": "radius",
+      "alt": "Circle with radius 7 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-002",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "circle area and circumference",
+    "objectiveRef": "PL-001 P5/P6 circle area and circumference",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "A circle has diameter 28 cm. Find its circumference in cm. Use π = 22/7.",
+    "answer": 88,
+    "steps": [
+      "Circumference = π × diameter",
+      "22/7 × 28 = 88 cm"
+    ],
+    "hint": "Multiply the diameter by π.",
+    "calculation": {
+      "op": "circ",
+      "r": 14
+    },
+    "diagram": {
+      "kind": "circle",
+      "radius": 14,
+      "label": "diameter",
+      "alt": "Circle with diameter 28 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-003",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "circle area and circumference",
+    "objectiveRef": "PL-001 P5/P6 circle area and circumference",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "A circle has radius 21 cm. Find its area in cm². Use π = 22/7.",
+    "answer": 1386,
+    "steps": [
+      "Area = π × radius × radius",
+      "22/7 × 21 × 21 = 1386 cm²"
+    ],
+    "hint": "Multiply π by the square of the radius.",
+    "calculation": {
+      "op": "circleArea",
+      "r": 21
+    },
+    "diagram": {
+      "kind": "circle",
+      "radius": 21,
+      "label": "radius",
+      "alt": "Circle with radius 21 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-004",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "circle area and circumference",
+    "objectiveRef": "PL-001 P5/P6 circle area and circumference",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "A circle has diameter 14 cm. Find its circumference in cm. Use π = 22/7.",
+    "answer": 44,
+    "steps": [
+      "Circumference = π × diameter",
+      "22/7 × 14 = 44 cm"
+    ],
+    "hint": "Multiply the diameter by π.",
+    "calculation": {
+      "op": "circ",
+      "r": 7
+    },
+    "diagram": {
+      "kind": "circle",
+      "radius": 7,
+      "label": "diameter",
+      "alt": "Circle with diameter 14 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-005",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "circle area and circumference",
+    "objectiveRef": "PL-001 P5/P6 circle area and circumference",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "A circle has radius 14 cm. Find its area in cm². Use π = 22/7.",
+    "answer": 616,
+    "steps": [
+      "Area = π × radius × radius",
+      "22/7 × 14 × 14 = 616 cm²"
+    ],
+    "hint": "Multiply π by the square of the radius.",
+    "calculation": {
+      "op": "circleArea",
+      "r": 14
+    },
+    "diagram": {
+      "kind": "circle",
+      "radius": 14,
+      "label": "radius",
+      "alt": "Circle with radius 14 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-006",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "circle area and circumference",
+    "objectiveRef": "PL-001 P5/P6 circle area and circumference",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "A circle has diameter 42 cm. Find its circumference in cm. Use π = 22/7.",
+    "answer": 132,
+    "steps": [
+      "Circumference = π × diameter",
+      "22/7 × 42 = 132 cm"
+    ],
+    "hint": "Multiply the diameter by π.",
+    "calculation": {
+      "op": "circ",
+      "r": 21
+    },
+    "diagram": {
+      "kind": "circle",
+      "radius": 21,
+      "label": "diameter",
+      "alt": "Circle with diameter 42 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-007",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "circle area and circumference",
+    "objectiveRef": "PL-001 P5/P6 circle area and circumference",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "A circle has radius 7 cm. Find its area in cm². Use π = 22/7.",
+    "answer": 154,
+    "steps": [
+      "Area = π × radius × radius",
+      "22/7 × 7 × 7 = 154 cm²"
+    ],
+    "hint": "Multiply π by the square of the radius.",
+    "calculation": {
+      "op": "circleArea",
+      "r": 7
+    },
+    "diagram": {
+      "kind": "circle",
+      "radius": 7,
+      "label": "radius",
+      "alt": "Circle with radius 7 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-008",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "circle area and circumference",
+    "objectiveRef": "PL-001 P5/P6 circle area and circumference",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "A circle has diameter 28 cm. Find its circumference in cm. Use π = 22/7.",
+    "answer": 88,
+    "steps": [
+      "Circumference = π × diameter",
+      "22/7 × 28 = 88 cm"
+    ],
+    "hint": "Multiply the diameter by π.",
+    "calculation": {
+      "op": "circ",
+      "r": 14
+    },
+    "diagram": {
+      "kind": "circle",
+      "radius": 14,
+      "label": "diameter",
+      "alt": "Circle with diameter 28 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-009",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "circle area and circumference",
+    "objectiveRef": "PL-001 P5/P6 circle area and circumference",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "A circle has radius 21 cm. Find its area in cm². Use π = 22/7.",
+    "answer": 1386,
+    "steps": [
+      "Area = π × radius × radius",
+      "22/7 × 21 × 21 = 1386 cm²"
+    ],
+    "hint": "Multiply π by the square of the radius.",
+    "calculation": {
+      "op": "circleArea",
+      "r": 21
+    },
+    "diagram": {
+      "kind": "circle",
+      "radius": 21,
+      "label": "radius",
+      "alt": "Circle with radius 21 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-010",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "semicircle and quarter circle perimeter",
+    "objectiveRef": "PL-001 P5/P6 semicircle and quarter circle perimeter",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A semicircle has radius 7 cm. Find its entire perimeter in cm, including the straight edges. Use π = 22/7.",
+    "answer": 36,
+    "steps": [
+      "Curved edge = 2 × 22/7 × 7 ÷ 2 = 22 cm",
+      "Straight edges total 14 cm",
+      "Perimeter = 36 cm"
+    ],
+    "hint": "Include both the curved edge and the straight boundary.",
+    "calculation": {
+      "op": "sectorPerim",
+      "r": 7,
+      "part": 2
+    },
+    "diagram": {
+      "kind": "sector",
+      "radius": 7,
+      "divisor": 2,
+      "alt": "Semicircle of radius 7 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-011",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "semicircle and quarter circle perimeter",
+    "objectiveRef": "PL-001 P5/P6 semicircle and quarter circle perimeter",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A quarter circle has radius 14 cm. Find its entire perimeter in cm, including the straight edges. Use π = 22/7.",
+    "answer": 50,
+    "steps": [
+      "Curved edge = 2 × 22/7 × 14 ÷ 4 = 22 cm",
+      "Straight edges total 28 cm",
+      "Perimeter = 50 cm"
+    ],
+    "hint": "Include both the curved edge and the straight boundary.",
+    "calculation": {
+      "op": "sectorPerim",
+      "r": 14,
+      "part": 4
+    },
+    "diagram": {
+      "kind": "sector",
+      "radius": 14,
+      "divisor": 4,
+      "alt": "Quarter circle of radius 14 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-012",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "semicircle and quarter circle perimeter",
+    "objectiveRef": "PL-001 P5/P6 semicircle and quarter circle perimeter",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A semicircle has radius 21 cm. Find its entire perimeter in cm, including the straight edges. Use π = 22/7.",
+    "answer": 108,
+    "steps": [
+      "Curved edge = 2 × 22/7 × 21 ÷ 2 = 66 cm",
+      "Straight edges total 42 cm",
+      "Perimeter = 108 cm"
+    ],
+    "hint": "Include both the curved edge and the straight boundary.",
+    "calculation": {
+      "op": "sectorPerim",
+      "r": 21,
+      "part": 2
+    },
+    "diagram": {
+      "kind": "sector",
+      "radius": 21,
+      "divisor": 2,
+      "alt": "Semicircle of radius 21 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-013",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "semicircle and quarter circle perimeter",
+    "objectiveRef": "PL-001 P5/P6 semicircle and quarter circle perimeter",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A quarter circle has radius 7 cm. Find its entire perimeter in cm, including the straight edges. Use π = 22/7.",
+    "answer": 25,
+    "steps": [
+      "Curved edge = 2 × 22/7 × 7 ÷ 4 = 11 cm",
+      "Straight edges total 14 cm",
+      "Perimeter = 25 cm"
+    ],
+    "hint": "Include both the curved edge and the straight boundary.",
+    "calculation": {
+      "op": "sectorPerim",
+      "r": 7,
+      "part": 4
+    },
+    "diagram": {
+      "kind": "sector",
+      "radius": 7,
+      "divisor": 4,
+      "alt": "Quarter circle of radius 7 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-014",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "semicircle and quarter circle perimeter",
+    "objectiveRef": "PL-001 P5/P6 semicircle and quarter circle perimeter",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A semicircle has radius 14 cm. Find its entire perimeter in cm, including the straight edges. Use π = 22/7.",
+    "answer": 72,
+    "steps": [
+      "Curved edge = 2 × 22/7 × 14 ÷ 2 = 44 cm",
+      "Straight edges total 28 cm",
+      "Perimeter = 72 cm"
+    ],
+    "hint": "Include both the curved edge and the straight boundary.",
+    "calculation": {
+      "op": "sectorPerim",
+      "r": 14,
+      "part": 2
+    },
+    "diagram": {
+      "kind": "sector",
+      "radius": 14,
+      "divisor": 2,
+      "alt": "Semicircle of radius 14 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-015",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "semicircle and quarter circle perimeter",
+    "objectiveRef": "PL-001 P5/P6 semicircle and quarter circle perimeter",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A quarter circle has radius 21 cm. Find its entire perimeter in cm, including the straight edges. Use π = 22/7.",
+    "answer": 75,
+    "steps": [
+      "Curved edge = 2 × 22/7 × 21 ÷ 4 = 33 cm",
+      "Straight edges total 42 cm",
+      "Perimeter = 75 cm"
+    ],
+    "hint": "Include both the curved edge and the straight boundary.",
+    "calculation": {
+      "op": "sectorPerim",
+      "r": 21,
+      "part": 4
+    },
+    "diagram": {
+      "kind": "sector",
+      "radius": 21,
+      "divisor": 4,
+      "alt": "Quarter circle of radius 21 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-016",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "semicircle and quarter circle perimeter",
+    "objectiveRef": "PL-001 P5/P6 semicircle and quarter circle perimeter",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A semicircle has radius 7 cm. Find its entire perimeter in cm, including the straight edges. Use π = 22/7.",
+    "answer": 36,
+    "steps": [
+      "Curved edge = 2 × 22/7 × 7 ÷ 2 = 22 cm",
+      "Straight edges total 14 cm",
+      "Perimeter = 36 cm"
+    ],
+    "hint": "Include both the curved edge and the straight boundary.",
+    "calculation": {
+      "op": "sectorPerim",
+      "r": 7,
+      "part": 2
+    },
+    "diagram": {
+      "kind": "sector",
+      "radius": 7,
+      "divisor": 2,
+      "alt": "Semicircle of radius 7 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-017",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "semicircle and quarter circle perimeter",
+    "objectiveRef": "PL-001 P5/P6 semicircle and quarter circle perimeter",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A quarter circle has radius 14 cm. Find its entire perimeter in cm, including the straight edges. Use π = 22/7.",
+    "answer": 50,
+    "steps": [
+      "Curved edge = 2 × 22/7 × 14 ÷ 4 = 22 cm",
+      "Straight edges total 28 cm",
+      "Perimeter = 50 cm"
+    ],
+    "hint": "Include both the curved edge and the straight boundary.",
+    "calculation": {
+      "op": "sectorPerim",
+      "r": 14,
+      "part": 4
+    },
+    "diagram": {
+      "kind": "sector",
+      "radius": 14,
+      "divisor": 4,
+      "alt": "Quarter circle of radius 14 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-018",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "semicircle and quarter circle perimeter",
+    "objectiveRef": "PL-001 P5/P6 semicircle and quarter circle perimeter",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A semicircle has radius 21 cm. Find its entire perimeter in cm, including the straight edges. Use π = 22/7.",
+    "answer": 108,
+    "steps": [
+      "Curved edge = 2 × 22/7 × 21 ÷ 2 = 66 cm",
+      "Straight edges total 42 cm",
+      "Perimeter = 108 cm"
+    ],
+    "hint": "Include both the curved edge and the straight boundary.",
+    "calculation": {
+      "op": "sectorPerim",
+      "r": 21,
+      "part": 2
+    },
+    "diagram": {
+      "kind": "sector",
+      "radius": 21,
+      "divisor": 2,
+      "alt": "Semicircle of radius 21 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-019",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "rectangle with semicircle composite area",
+    "objectiveRef": "PL-001 P5/P6 rectangle with semicircle composite area",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A garden consists of a 14 m by 10 m rectangle and a semicircle attached along one 14 m side, without overlap. Find the total area in m². Use π = 22/7.",
+    "answer": 217,
+    "steps": [
+      "Radius = 14 ÷ 2 = 7 m",
+      "Rectangle area = 140 m²",
+      "Semicircle area = 22/7 × 7 × 7 ÷ 2 = 77 m²",
+      "Total = 217 m²"
+    ],
+    "hint": "The shared side is the semicircle's diameter.",
+    "calculation": {
+      "op": "rectSemi",
+      "w": 14,
+      "h": 10
+    },
+    "diagram": {
+      "kind": "rectSemicircle",
+      "width": 14,
+      "height": 10,
+      "alt": "Rectangle 14 m by 10 m with semicircle attached to its 14 m side."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-020",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "rectangle with semicircle composite area",
+    "objectiveRef": "PL-001 P5/P6 rectangle with semicircle composite area",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A garden consists of a 28 m by 12 m rectangle and a semicircle attached along one 28 m side, without overlap. Find the total area in m². Use π = 22/7.",
+    "answer": 644,
+    "steps": [
+      "Radius = 28 ÷ 2 = 14 m",
+      "Rectangle area = 336 m²",
+      "Semicircle area = 22/7 × 14 × 14 ÷ 2 = 308 m²",
+      "Total = 644 m²"
+    ],
+    "hint": "The shared side is the semicircle's diameter.",
+    "calculation": {
+      "op": "rectSemi",
+      "w": 28,
+      "h": 12
+    },
+    "diagram": {
+      "kind": "rectSemicircle",
+      "width": 28,
+      "height": 12,
+      "alt": "Rectangle 28 m by 12 m with semicircle attached to its 28 m side."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-021",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "rectangle with semicircle composite area",
+    "objectiveRef": "PL-001 P5/P6 rectangle with semicircle composite area",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A garden consists of a 42 m by 14 m rectangle and a semicircle attached along one 42 m side, without overlap. Find the total area in m². Use π = 22/7.",
+    "answer": 1281,
+    "steps": [
+      "Radius = 42 ÷ 2 = 21 m",
+      "Rectangle area = 588 m²",
+      "Semicircle area = 22/7 × 21 × 21 ÷ 2 = 693 m²",
+      "Total = 1281 m²"
+    ],
+    "hint": "The shared side is the semicircle's diameter.",
+    "calculation": {
+      "op": "rectSemi",
+      "w": 42,
+      "h": 14
+    },
+    "diagram": {
+      "kind": "rectSemicircle",
+      "width": 42,
+      "height": 14,
+      "alt": "Rectangle 42 m by 14 m with semicircle attached to its 42 m side."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-022",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "rectangle with semicircle composite area",
+    "objectiveRef": "PL-001 P5/P6 rectangle with semicircle composite area",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A garden consists of a 56 m by 16 m rectangle and a semicircle attached along one 56 m side, without overlap. Find the total area in m². Use π = 22/7.",
+    "answer": 2128,
+    "steps": [
+      "Radius = 56 ÷ 2 = 28 m",
+      "Rectangle area = 896 m²",
+      "Semicircle area = 22/7 × 28 × 28 ÷ 2 = 1232 m²",
+      "Total = 2128 m²"
+    ],
+    "hint": "The shared side is the semicircle's diameter.",
+    "calculation": {
+      "op": "rectSemi",
+      "w": 56,
+      "h": 16
+    },
+    "diagram": {
+      "kind": "rectSemicircle",
+      "width": 56,
+      "height": 16,
+      "alt": "Rectangle 56 m by 16 m with semicircle attached to its 56 m side."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-023",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "rectangle with semicircle composite area",
+    "objectiveRef": "PL-001 P5/P6 rectangle with semicircle composite area",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A garden consists of a 70 m by 18 m rectangle and a semicircle attached along one 70 m side, without overlap. Find the total area in m². Use π = 22/7.",
+    "answer": 3185,
+    "steps": [
+      "Radius = 70 ÷ 2 = 35 m",
+      "Rectangle area = 1260 m²",
+      "Semicircle area = 22/7 × 35 × 35 ÷ 2 = 1925 m²",
+      "Total = 3185 m²"
+    ],
+    "hint": "The shared side is the semicircle's diameter.",
+    "calculation": {
+      "op": "rectSemi",
+      "w": 70,
+      "h": 18
+    },
+    "diagram": {
+      "kind": "rectSemicircle",
+      "width": 70,
+      "height": 18,
+      "alt": "Rectangle 70 m by 18 m with semicircle attached to its 70 m side."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-024",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "rectangle with semicircle composite area",
+    "objectiveRef": "PL-001 P5/P6 rectangle with semicircle composite area",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A garden consists of a 84 m by 20 m rectangle and a semicircle attached along one 84 m side, without overlap. Find the total area in m². Use π = 22/7.",
+    "answer": 4452,
+    "steps": [
+      "Radius = 84 ÷ 2 = 42 m",
+      "Rectangle area = 1680 m²",
+      "Semicircle area = 22/7 × 42 × 42 ÷ 2 = 2772 m²",
+      "Total = 4452 m²"
+    ],
+    "hint": "The shared side is the semicircle's diameter.",
+    "calculation": {
+      "op": "rectSemi",
+      "w": 84,
+      "h": 20
+    },
+    "diagram": {
+      "kind": "rectSemicircle",
+      "width": 84,
+      "height": 20,
+      "alt": "Rectangle 84 m by 20 m with semicircle attached to its 84 m side."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-025",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "rectangle with semicircle composite area",
+    "objectiveRef": "PL-001 P5/P6 rectangle with semicircle composite area",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A garden consists of a 98 m by 22 m rectangle and a semicircle attached along one 98 m side, without overlap. Find the total area in m². Use π = 22/7.",
+    "answer": 5929,
+    "steps": [
+      "Radius = 98 ÷ 2 = 49 m",
+      "Rectangle area = 2156 m²",
+      "Semicircle area = 22/7 × 49 × 49 ÷ 2 = 3773 m²",
+      "Total = 5929 m²"
+    ],
+    "hint": "The shared side is the semicircle's diameter.",
+    "calculation": {
+      "op": "rectSemi",
+      "w": 98,
+      "h": 22
+    },
+    "diagram": {
+      "kind": "rectSemicircle",
+      "width": 98,
+      "height": 22,
+      "alt": "Rectangle 98 m by 22 m with semicircle attached to its 98 m side."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-026",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "rectangle with semicircle composite area",
+    "objectiveRef": "PL-001 P5/P6 rectangle with semicircle composite area",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A garden consists of a 112 m by 24 m rectangle and a semicircle attached along one 112 m side, without overlap. Find the total area in m². Use π = 22/7.",
+    "answer": 7616,
+    "steps": [
+      "Radius = 112 ÷ 2 = 56 m",
+      "Rectangle area = 2688 m²",
+      "Semicircle area = 22/7 × 56 × 56 ÷ 2 = 4928 m²",
+      "Total = 7616 m²"
+    ],
+    "hint": "The shared side is the semicircle's diameter.",
+    "calculation": {
+      "op": "rectSemi",
+      "w": 112,
+      "h": 24
+    },
+    "diagram": {
+      "kind": "rectSemicircle",
+      "width": 112,
+      "height": 24,
+      "alt": "Rectangle 112 m by 24 m with semicircle attached to its 112 m side."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-027",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "rectangle with semicircle composite area",
+    "objectiveRef": "PL-001 P5/P6 rectangle with semicircle composite area",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A garden consists of a 126 m by 26 m rectangle and a semicircle attached along one 126 m side, without overlap. Find the total area in m². Use π = 22/7.",
+    "answer": 9513,
+    "steps": [
+      "Radius = 126 ÷ 2 = 63 m",
+      "Rectangle area = 3276 m²",
+      "Semicircle area = 22/7 × 63 × 63 ÷ 2 = 6237 m²",
+      "Total = 9513 m²"
+    ],
+    "hint": "The shared side is the semicircle's diameter.",
+    "calculation": {
+      "op": "rectSemi",
+      "w": 126,
+      "h": 26
+    },
+    "diagram": {
+      "kind": "rectSemicircle",
+      "width": 126,
+      "height": 26,
+      "alt": "Rectangle 126 m by 26 m with semicircle attached to its 126 m side."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-028",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "L-shaped composite area",
+    "objectiveRef": "PL-001 P5/P6 L-shaped composite area",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A 24 cm by 18 cm rectangular sheet has a 6 cm by 4 cm rectangle cut out of its top-right corner. Find the remaining area in cm².",
+    "answer": 408,
+    "steps": [
+      "Original area = 24 × 18 = 432 cm²",
+      "Cut-out area = 6 × 4 = 24 cm²",
+      "Remaining area = 408 cm²"
+    ],
+    "hint": "Subtract the missing rectangle.",
+    "calculation": {
+      "op": "cutout",
+      "w": 24,
+      "h": 18,
+      "x": 6,
+      "y": 4
+    },
+    "diagram": {
+      "kind": "lShape",
+      "width": 24,
+      "height": 18,
+      "cutWidth": 6,
+      "cutHeight": 4,
+      "alt": "Rectangle 24 by 18 cm with 6 by 4 cm corner removed."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-029",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "L-shaped composite area",
+    "objectiveRef": "PL-001 P5/P6 L-shaped composite area",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A 28 cm by 20 cm rectangular sheet has a 8 cm by 5 cm rectangle cut out of its top-right corner. Find the remaining area in cm².",
+    "answer": 520,
+    "steps": [
+      "Original area = 28 × 20 = 560 cm²",
+      "Cut-out area = 8 × 5 = 40 cm²",
+      "Remaining area = 520 cm²"
+    ],
+    "hint": "Subtract the missing rectangle.",
+    "calculation": {
+      "op": "cutout",
+      "w": 28,
+      "h": 20,
+      "x": 8,
+      "y": 5
+    },
+    "diagram": {
+      "kind": "lShape",
+      "width": 28,
+      "height": 20,
+      "cutWidth": 8,
+      "cutHeight": 5,
+      "alt": "Rectangle 28 by 20 cm with 8 by 5 cm corner removed."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-030",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "L-shaped composite area",
+    "objectiveRef": "PL-001 P5/P6 L-shaped composite area",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A 32 cm by 22 cm rectangular sheet has a 10 cm by 6 cm rectangle cut out of its top-right corner. Find the remaining area in cm².",
+    "answer": 644,
+    "steps": [
+      "Original area = 32 × 22 = 704 cm²",
+      "Cut-out area = 10 × 6 = 60 cm²",
+      "Remaining area = 644 cm²"
+    ],
+    "hint": "Subtract the missing rectangle.",
+    "calculation": {
+      "op": "cutout",
+      "w": 32,
+      "h": 22,
+      "x": 10,
+      "y": 6
+    },
+    "diagram": {
+      "kind": "lShape",
+      "width": 32,
+      "height": 22,
+      "cutWidth": 10,
+      "cutHeight": 6,
+      "alt": "Rectangle 32 by 22 cm with 10 by 6 cm corner removed."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-031",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "L-shaped composite area",
+    "objectiveRef": "PL-001 P5/P6 L-shaped composite area",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A 36 cm by 24 cm rectangular sheet has a 12 cm by 7 cm rectangle cut out of its top-right corner. Find the remaining area in cm².",
+    "answer": 780,
+    "steps": [
+      "Original area = 36 × 24 = 864 cm²",
+      "Cut-out area = 12 × 7 = 84 cm²",
+      "Remaining area = 780 cm²"
+    ],
+    "hint": "Subtract the missing rectangle.",
+    "calculation": {
+      "op": "cutout",
+      "w": 36,
+      "h": 24,
+      "x": 12,
+      "y": 7
+    },
+    "diagram": {
+      "kind": "lShape",
+      "width": 36,
+      "height": 24,
+      "cutWidth": 12,
+      "cutHeight": 7,
+      "alt": "Rectangle 36 by 24 cm with 12 by 7 cm corner removed."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-032",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "L-shaped composite area",
+    "objectiveRef": "PL-001 P5/P6 L-shaped composite area",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A 40 cm by 26 cm rectangular sheet has a 14 cm by 8 cm rectangle cut out of its top-right corner. Find the remaining area in cm².",
+    "answer": 928,
+    "steps": [
+      "Original area = 40 × 26 = 1040 cm²",
+      "Cut-out area = 14 × 8 = 112 cm²",
+      "Remaining area = 928 cm²"
+    ],
+    "hint": "Subtract the missing rectangle.",
+    "calculation": {
+      "op": "cutout",
+      "w": 40,
+      "h": 26,
+      "x": 14,
+      "y": 8
+    },
+    "diagram": {
+      "kind": "lShape",
+      "width": 40,
+      "height": 26,
+      "cutWidth": 14,
+      "cutHeight": 8,
+      "alt": "Rectangle 40 by 26 cm with 14 by 8 cm corner removed."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-033",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "L-shaped composite area",
+    "objectiveRef": "PL-001 P5/P6 L-shaped composite area",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A 44 cm by 28 cm rectangular sheet has a 16 cm by 9 cm rectangle cut out of its top-right corner. Find the remaining area in cm².",
+    "answer": 1088,
+    "steps": [
+      "Original area = 44 × 28 = 1232 cm²",
+      "Cut-out area = 16 × 9 = 144 cm²",
+      "Remaining area = 1088 cm²"
+    ],
+    "hint": "Subtract the missing rectangle.",
+    "calculation": {
+      "op": "cutout",
+      "w": 44,
+      "h": 28,
+      "x": 16,
+      "y": 9
+    },
+    "diagram": {
+      "kind": "lShape",
+      "width": 44,
+      "height": 28,
+      "cutWidth": 16,
+      "cutHeight": 9,
+      "alt": "Rectangle 44 by 28 cm with 16 by 9 cm corner removed."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-034",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "L-shaped composite area",
+    "objectiveRef": "PL-001 P5/P6 L-shaped composite area",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A 48 cm by 30 cm rectangular sheet has a 18 cm by 10 cm rectangle cut out of its top-right corner. Find the remaining area in cm².",
+    "answer": 1260,
+    "steps": [
+      "Original area = 48 × 30 = 1440 cm²",
+      "Cut-out area = 18 × 10 = 180 cm²",
+      "Remaining area = 1260 cm²"
+    ],
+    "hint": "Subtract the missing rectangle.",
+    "calculation": {
+      "op": "cutout",
+      "w": 48,
+      "h": 30,
+      "x": 18,
+      "y": 10
+    },
+    "diagram": {
+      "kind": "lShape",
+      "width": 48,
+      "height": 30,
+      "cutWidth": 18,
+      "cutHeight": 10,
+      "alt": "Rectangle 48 by 30 cm with 18 by 10 cm corner removed."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-035",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "L-shaped composite area",
+    "objectiveRef": "PL-001 P5/P6 L-shaped composite area",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A 52 cm by 32 cm rectangular sheet has a 20 cm by 11 cm rectangle cut out of its top-right corner. Find the remaining area in cm².",
+    "answer": 1444,
+    "steps": [
+      "Original area = 52 × 32 = 1664 cm²",
+      "Cut-out area = 20 × 11 = 220 cm²",
+      "Remaining area = 1444 cm²"
+    ],
+    "hint": "Subtract the missing rectangle.",
+    "calculation": {
+      "op": "cutout",
+      "w": 52,
+      "h": 32,
+      "x": 20,
+      "y": 11
+    },
+    "diagram": {
+      "kind": "lShape",
+      "width": 52,
+      "height": 32,
+      "cutWidth": 20,
+      "cutHeight": 11,
+      "alt": "Rectangle 52 by 32 cm with 20 by 11 cm corner removed."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-036",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "L-shaped composite area",
+    "objectiveRef": "PL-001 P5/P6 L-shaped composite area",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A 56 cm by 34 cm rectangular sheet has a 22 cm by 12 cm rectangle cut out of its top-right corner. Find the remaining area in cm².",
+    "answer": 1640,
+    "steps": [
+      "Original area = 56 × 34 = 1904 cm²",
+      "Cut-out area = 22 × 12 = 264 cm²",
+      "Remaining area = 1640 cm²"
+    ],
+    "hint": "Subtract the missing rectangle.",
+    "calculation": {
+      "op": "cutout",
+      "w": 56,
+      "h": 34,
+      "x": 22,
+      "y": 12
+    },
+    "diagram": {
+      "kind": "lShape",
+      "width": 56,
+      "height": 34,
+      "cutWidth": 22,
+      "cutHeight": 12,
+      "alt": "Rectangle 56 by 34 cm with 22 by 12 cm corner removed."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-037",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "composite external perimeter",
+    "objectiveRef": "PL-001 P5/P6 composite external perimeter",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "A running track outline consists of a 14 m by 8 m rectangle with a semicircle attached to one 14 m edge. Find the outside perimeter in m. Use π = 22/7.",
+    "answer": 52,
+    "steps": [
+      "Radius = 14 ÷ 2 = 7 m",
+      "Semicircular arc = 22/7 × 7 = 22 m",
+      "Exposed straight sides = 14 + 2 × 8 = 30 m",
+      "Outside perimeter = 52 m"
+    ],
+    "hint": "Do not count the shared diameter as an external side.",
+    "calculation": {
+      "op": "rectSemiPerim",
+      "w": 14,
+      "h": 8
+    },
+    "diagram": {
+      "kind": "rectSemicircle",
+      "width": 14,
+      "height": 8,
+      "alt": "Rectangle 14 m by 8 m with a semicircle on one short or long edge of length 14 m; shared edge is internal."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-038",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "composite external perimeter",
+    "objectiveRef": "PL-001 P5/P6 composite external perimeter",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "A running track outline consists of a 28 m by 11 m rectangle with a semicircle attached to one 28 m edge. Find the outside perimeter in m. Use π = 22/7.",
+    "answer": 94,
+    "steps": [
+      "Radius = 28 ÷ 2 = 14 m",
+      "Semicircular arc = 22/7 × 14 = 44 m",
+      "Exposed straight sides = 28 + 2 × 11 = 50 m",
+      "Outside perimeter = 94 m"
+    ],
+    "hint": "Do not count the shared diameter as an external side.",
+    "calculation": {
+      "op": "rectSemiPerim",
+      "w": 28,
+      "h": 11
+    },
+    "diagram": {
+      "kind": "rectSemicircle",
+      "width": 28,
+      "height": 11,
+      "alt": "Rectangle 28 m by 11 m with a semicircle on one short or long edge of length 28 m; shared edge is internal."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-039",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "composite external perimeter",
+    "objectiveRef": "PL-001 P5/P6 composite external perimeter",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "A running track outline consists of a 42 m by 14 m rectangle with a semicircle attached to one 42 m edge. Find the outside perimeter in m. Use π = 22/7.",
+    "answer": 136,
+    "steps": [
+      "Radius = 42 ÷ 2 = 21 m",
+      "Semicircular arc = 22/7 × 21 = 66 m",
+      "Exposed straight sides = 42 + 2 × 14 = 70 m",
+      "Outside perimeter = 136 m"
+    ],
+    "hint": "Do not count the shared diameter as an external side.",
+    "calculation": {
+      "op": "rectSemiPerim",
+      "w": 42,
+      "h": 14
+    },
+    "diagram": {
+      "kind": "rectSemicircle",
+      "width": 42,
+      "height": 14,
+      "alt": "Rectangle 42 m by 14 m with a semicircle on one short or long edge of length 42 m; shared edge is internal."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-040",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "composite external perimeter",
+    "objectiveRef": "PL-001 P5/P6 composite external perimeter",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "A running track outline consists of a 14 m by 17 m rectangle with a semicircle attached to one 14 m edge. Find the outside perimeter in m. Use π = 22/7.",
+    "answer": 70,
+    "steps": [
+      "Radius = 14 ÷ 2 = 7 m",
+      "Semicircular arc = 22/7 × 7 = 22 m",
+      "Exposed straight sides = 14 + 2 × 17 = 48 m",
+      "Outside perimeter = 70 m"
+    ],
+    "hint": "Do not count the shared diameter as an external side.",
+    "calculation": {
+      "op": "rectSemiPerim",
+      "w": 14,
+      "h": 17
+    },
+    "diagram": {
+      "kind": "rectSemicircle",
+      "width": 14,
+      "height": 17,
+      "alt": "Rectangle 14 m by 17 m with a semicircle on one short or long edge of length 14 m; shared edge is internal."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-041",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "composite external perimeter",
+    "objectiveRef": "PL-001 P5/P6 composite external perimeter",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "A running track outline consists of a 28 m by 20 m rectangle with a semicircle attached to one 28 m edge. Find the outside perimeter in m. Use π = 22/7.",
+    "answer": 112,
+    "steps": [
+      "Radius = 28 ÷ 2 = 14 m",
+      "Semicircular arc = 22/7 × 14 = 44 m",
+      "Exposed straight sides = 28 + 2 × 20 = 68 m",
+      "Outside perimeter = 112 m"
+    ],
+    "hint": "Do not count the shared diameter as an external side.",
+    "calculation": {
+      "op": "rectSemiPerim",
+      "w": 28,
+      "h": 20
+    },
+    "diagram": {
+      "kind": "rectSemicircle",
+      "width": 28,
+      "height": 20,
+      "alt": "Rectangle 28 m by 20 m with a semicircle on one short or long edge of length 28 m; shared edge is internal."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-042",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "composite external perimeter",
+    "objectiveRef": "PL-001 P5/P6 composite external perimeter",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "A running track outline consists of a 42 m by 23 m rectangle with a semicircle attached to one 42 m edge. Find the outside perimeter in m. Use π = 22/7.",
+    "answer": 154,
+    "steps": [
+      "Radius = 42 ÷ 2 = 21 m",
+      "Semicircular arc = 22/7 × 21 = 66 m",
+      "Exposed straight sides = 42 + 2 × 23 = 88 m",
+      "Outside perimeter = 154 m"
+    ],
+    "hint": "Do not count the shared diameter as an external side.",
+    "calculation": {
+      "op": "rectSemiPerim",
+      "w": 42,
+      "h": 23
+    },
+    "diagram": {
+      "kind": "rectSemicircle",
+      "width": 42,
+      "height": 23,
+      "alt": "Rectangle 42 m by 23 m with a semicircle on one short or long edge of length 42 m; shared edge is internal."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-043",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "composite external perimeter",
+    "objectiveRef": "PL-001 P5/P6 composite external perimeter",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "A running track outline consists of a 14 m by 26 m rectangle with a semicircle attached to one 14 m edge. Find the outside perimeter in m. Use π = 22/7.",
+    "answer": 88,
+    "steps": [
+      "Radius = 14 ÷ 2 = 7 m",
+      "Semicircular arc = 22/7 × 7 = 22 m",
+      "Exposed straight sides = 14 + 2 × 26 = 66 m",
+      "Outside perimeter = 88 m"
+    ],
+    "hint": "Do not count the shared diameter as an external side.",
+    "calculation": {
+      "op": "rectSemiPerim",
+      "w": 14,
+      "h": 26
+    },
+    "diagram": {
+      "kind": "rectSemicircle",
+      "width": 14,
+      "height": 26,
+      "alt": "Rectangle 14 m by 26 m with a semicircle on one short or long edge of length 14 m; shared edge is internal."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-044",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "composite external perimeter",
+    "objectiveRef": "PL-001 P5/P6 composite external perimeter",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "A running track outline consists of a 28 m by 29 m rectangle with a semicircle attached to one 28 m edge. Find the outside perimeter in m. Use π = 22/7.",
+    "answer": 130,
+    "steps": [
+      "Radius = 28 ÷ 2 = 14 m",
+      "Semicircular arc = 22/7 × 14 = 44 m",
+      "Exposed straight sides = 28 + 2 × 29 = 86 m",
+      "Outside perimeter = 130 m"
+    ],
+    "hint": "Do not count the shared diameter as an external side.",
+    "calculation": {
+      "op": "rectSemiPerim",
+      "w": 28,
+      "h": 29
+    },
+    "diagram": {
+      "kind": "rectSemicircle",
+      "width": 28,
+      "height": 29,
+      "alt": "Rectangle 28 m by 29 m with a semicircle on one short or long edge of length 28 m; shared edge is internal."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-045",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Area perimeter and circles",
+    "subskill": "composite external perimeter",
+    "objectiveRef": "PL-001 P5/P6 composite external perimeter",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "A running track outline consists of a 42 m by 32 m rectangle with a semicircle attached to one 42 m edge. Find the outside perimeter in m. Use π = 22/7.",
+    "answer": 172,
+    "steps": [
+      "Radius = 42 ÷ 2 = 21 m",
+      "Semicircular arc = 22/7 × 21 = 66 m",
+      "Exposed straight sides = 42 + 2 × 32 = 106 m",
+      "Outside perimeter = 172 m"
+    ],
+    "hint": "Do not count the shared diameter as an external side.",
+    "calculation": {
+      "op": "rectSemiPerim",
+      "w": 42,
+      "h": 32
+    },
+    "diagram": {
+      "kind": "rectSemicircle",
+      "width": 42,
+      "height": 32,
+      "alt": "Rectangle 42 m by 32 m with a semicircle on one short or long edge of length 42 m; shared edge is internal."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-046",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Volume",
+    "subskill": "find cuboid dimension from volume",
+    "objectiveRef": "PL-001 P5/P6 find cuboid dimension from volume",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "A cuboid has volume 900 cm³. Its base is 15 cm by 10 cm. Find its height in cm.",
+    "answer": 6,
+    "steps": [
+      "Base area = 15 × 10 = 150 cm²",
+      "Height = 900 ÷ 150 = 6 cm"
+    ],
+    "hint": "Divide volume by base area.",
+    "calculation": {
+      "op": "height",
+      "vol": 900,
+      "l": 15,
+      "w": 10
+    },
+    "diagram": {
+      "kind": "cuboid",
+      "length": 15,
+      "width": 10,
+      "height": null,
+      "alt": "Cuboid base 15 by 10 cm, volume 900 cm³, unknown height."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-047",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Volume",
+    "subskill": "find cuboid dimension from volume",
+    "objectiveRef": "PL-001 P5/P6 find cuboid dimension from volume",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "A cuboid has volume 1680 cm³. Its base is 20 cm by 12 cm. Find its height in cm.",
+    "answer": 7,
+    "steps": [
+      "Base area = 20 × 12 = 240 cm²",
+      "Height = 1680 ÷ 240 = 7 cm"
+    ],
+    "hint": "Divide volume by base area.",
+    "calculation": {
+      "op": "height",
+      "vol": 1680,
+      "l": 20,
+      "w": 12
+    },
+    "diagram": {
+      "kind": "cuboid",
+      "length": 20,
+      "width": 12,
+      "height": null,
+      "alt": "Cuboid base 20 by 12 cm, volume 1680 cm³, unknown height."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-048",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Volume",
+    "subskill": "find cuboid dimension from volume",
+    "objectiveRef": "PL-001 P5/P6 find cuboid dimension from volume",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "A cuboid has volume 2800 cm³. Its base is 25 cm by 14 cm. Find its height in cm.",
+    "answer": 8,
+    "steps": [
+      "Base area = 25 × 14 = 350 cm²",
+      "Height = 2800 ÷ 350 = 8 cm"
+    ],
+    "hint": "Divide volume by base area.",
+    "calculation": {
+      "op": "height",
+      "vol": 2800,
+      "l": 25,
+      "w": 14
+    },
+    "diagram": {
+      "kind": "cuboid",
+      "length": 25,
+      "width": 14,
+      "height": null,
+      "alt": "Cuboid base 25 by 14 cm, volume 2800 cm³, unknown height."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-049",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Volume",
+    "subskill": "find cuboid dimension from volume",
+    "objectiveRef": "PL-001 P5/P6 find cuboid dimension from volume",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "A cuboid has volume 4320 cm³. Its base is 30 cm by 16 cm. Find its height in cm.",
+    "answer": 9,
+    "steps": [
+      "Base area = 30 × 16 = 480 cm²",
+      "Height = 4320 ÷ 480 = 9 cm"
+    ],
+    "hint": "Divide volume by base area.",
+    "calculation": {
+      "op": "height",
+      "vol": 4320,
+      "l": 30,
+      "w": 16
+    },
+    "diagram": {
+      "kind": "cuboid",
+      "length": 30,
+      "width": 16,
+      "height": null,
+      "alt": "Cuboid base 30 by 16 cm, volume 4320 cm³, unknown height."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-050",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Volume",
+    "subskill": "find cuboid dimension from volume",
+    "objectiveRef": "PL-001 P5/P6 find cuboid dimension from volume",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "A cuboid has volume 6300 cm³. Its base is 35 cm by 18 cm. Find its height in cm.",
+    "answer": 10,
+    "steps": [
+      "Base area = 35 × 18 = 630 cm²",
+      "Height = 6300 ÷ 630 = 10 cm"
+    ],
+    "hint": "Divide volume by base area.",
+    "calculation": {
+      "op": "height",
+      "vol": 6300,
+      "l": 35,
+      "w": 18
+    },
+    "diagram": {
+      "kind": "cuboid",
+      "length": 35,
+      "width": 18,
+      "height": null,
+      "alt": "Cuboid base 35 by 18 cm, volume 6300 cm³, unknown height."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-051",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Volume",
+    "subskill": "find cuboid dimension from volume",
+    "objectiveRef": "PL-001 P5/P6 find cuboid dimension from volume",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "A cuboid has volume 8800 cm³. Its base is 40 cm by 20 cm. Find its height in cm.",
+    "answer": 11,
+    "steps": [
+      "Base area = 40 × 20 = 800 cm²",
+      "Height = 8800 ÷ 800 = 11 cm"
+    ],
+    "hint": "Divide volume by base area.",
+    "calculation": {
+      "op": "height",
+      "vol": 8800,
+      "l": 40,
+      "w": 20
+    },
+    "diagram": {
+      "kind": "cuboid",
+      "length": 40,
+      "width": 20,
+      "height": null,
+      "alt": "Cuboid base 40 by 20 cm, volume 8800 cm³, unknown height."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-052",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Volume",
+    "subskill": "find cuboid dimension from volume",
+    "objectiveRef": "PL-001 P5/P6 find cuboid dimension from volume",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "A cuboid has volume 11880 cm³. Its base is 45 cm by 22 cm. Find its height in cm.",
+    "answer": 12,
+    "steps": [
+      "Base area = 45 × 22 = 990 cm²",
+      "Height = 11880 ÷ 990 = 12 cm"
+    ],
+    "hint": "Divide volume by base area.",
+    "calculation": {
+      "op": "height",
+      "vol": 11880,
+      "l": 45,
+      "w": 22
+    },
+    "diagram": {
+      "kind": "cuboid",
+      "length": 45,
+      "width": 22,
+      "height": null,
+      "alt": "Cuboid base 45 by 22 cm, volume 11880 cm³, unknown height."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-053",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Volume",
+    "subskill": "find cuboid dimension from volume",
+    "objectiveRef": "PL-001 P5/P6 find cuboid dimension from volume",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "A cuboid has volume 15600 cm³. Its base is 50 cm by 24 cm. Find its height in cm.",
+    "answer": 13,
+    "steps": [
+      "Base area = 50 × 24 = 1200 cm²",
+      "Height = 15600 ÷ 1200 = 13 cm"
+    ],
+    "hint": "Divide volume by base area.",
+    "calculation": {
+      "op": "height",
+      "vol": 15600,
+      "l": 50,
+      "w": 24
+    },
+    "diagram": {
+      "kind": "cuboid",
+      "length": 50,
+      "width": 24,
+      "height": null,
+      "alt": "Cuboid base 50 by 24 cm, volume 15600 cm³, unknown height."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-054",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Volume",
+    "subskill": "liquid volume and capacity",
+    "objectiveRef": "PL-001 P5/P6 liquid volume and capacity",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A rectangular tank has internal base dimensions 20 cm by 10 cm. Water is 5 cm deep. How much water is in the tank in millilitres?",
+    "answer": 1000,
+    "steps": [
+      "Water volume = 20 × 10 × 5 = 1000 cm³",
+      "1 cm³ = 1 ml, so 1000 ml"
+    ],
+    "hint": "Find the volume of the water, then convert to millilitres.",
+    "calculation": {
+      "op": "water",
+      "l": 20,
+      "w": 10,
+      "h": 5
+    },
+    "diagram": {
+      "kind": "tank",
+      "length": 20,
+      "width": 10,
+      "waterDepth": 5,
+      "alt": "Tank with internal base 20 by 10 cm and water depth 5 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-055",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Volume",
+    "subskill": "liquid volume and capacity",
+    "objectiveRef": "PL-001 P5/P6 liquid volume and capacity",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A rectangular tank has internal base dimensions 25 cm by 12 cm. Water is 6 cm deep. How much water is in the tank in millilitres?",
+    "answer": 1800,
+    "steps": [
+      "Water volume = 25 × 12 × 6 = 1800 cm³",
+      "1 cm³ = 1 ml, so 1800 ml"
+    ],
+    "hint": "Find the volume of the water, then convert to millilitres.",
+    "calculation": {
+      "op": "water",
+      "l": 25,
+      "w": 12,
+      "h": 6
+    },
+    "diagram": {
+      "kind": "tank",
+      "length": 25,
+      "width": 12,
+      "waterDepth": 6,
+      "alt": "Tank with internal base 25 by 12 cm and water depth 6 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-056",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Volume",
+    "subskill": "liquid volume and capacity",
+    "objectiveRef": "PL-001 P5/P6 liquid volume and capacity",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A rectangular tank has internal base dimensions 30 cm by 14 cm. Water is 7 cm deep. How much water is in the tank in millilitres?",
+    "answer": 2940,
+    "steps": [
+      "Water volume = 30 × 14 × 7 = 2940 cm³",
+      "1 cm³ = 1 ml, so 2940 ml"
+    ],
+    "hint": "Find the volume of the water, then convert to millilitres.",
+    "calculation": {
+      "op": "water",
+      "l": 30,
+      "w": 14,
+      "h": 7
+    },
+    "diagram": {
+      "kind": "tank",
+      "length": 30,
+      "width": 14,
+      "waterDepth": 7,
+      "alt": "Tank with internal base 30 by 14 cm and water depth 7 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-057",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Volume",
+    "subskill": "liquid volume and capacity",
+    "objectiveRef": "PL-001 P5/P6 liquid volume and capacity",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A rectangular tank has internal base dimensions 35 cm by 16 cm. Water is 8 cm deep. How much water is in the tank in millilitres?",
+    "answer": 4480,
+    "steps": [
+      "Water volume = 35 × 16 × 8 = 4480 cm³",
+      "1 cm³ = 1 ml, so 4480 ml"
+    ],
+    "hint": "Find the volume of the water, then convert to millilitres.",
+    "calculation": {
+      "op": "water",
+      "l": 35,
+      "w": 16,
+      "h": 8
+    },
+    "diagram": {
+      "kind": "tank",
+      "length": 35,
+      "width": 16,
+      "waterDepth": 8,
+      "alt": "Tank with internal base 35 by 16 cm and water depth 8 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-058",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Volume",
+    "subskill": "liquid volume and capacity",
+    "objectiveRef": "PL-001 P5/P6 liquid volume and capacity",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A rectangular tank has internal base dimensions 40 cm by 18 cm. Water is 9 cm deep. How much water is in the tank in millilitres?",
+    "answer": 6480,
+    "steps": [
+      "Water volume = 40 × 18 × 9 = 6480 cm³",
+      "1 cm³ = 1 ml, so 6480 ml"
+    ],
+    "hint": "Find the volume of the water, then convert to millilitres.",
+    "calculation": {
+      "op": "water",
+      "l": 40,
+      "w": 18,
+      "h": 9
+    },
+    "diagram": {
+      "kind": "tank",
+      "length": 40,
+      "width": 18,
+      "waterDepth": 9,
+      "alt": "Tank with internal base 40 by 18 cm and water depth 9 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-059",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Volume",
+    "subskill": "liquid volume and capacity",
+    "objectiveRef": "PL-001 P5/P6 liquid volume and capacity",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A rectangular tank has internal base dimensions 45 cm by 20 cm. Water is 10 cm deep. How much water is in the tank in millilitres?",
+    "answer": 9000,
+    "steps": [
+      "Water volume = 45 × 20 × 10 = 9000 cm³",
+      "1 cm³ = 1 ml, so 9000 ml"
+    ],
+    "hint": "Find the volume of the water, then convert to millilitres.",
+    "calculation": {
+      "op": "water",
+      "l": 45,
+      "w": 20,
+      "h": 10
+    },
+    "diagram": {
+      "kind": "tank",
+      "length": 45,
+      "width": 20,
+      "waterDepth": 10,
+      "alt": "Tank with internal base 45 by 20 cm and water depth 10 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-060",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Volume",
+    "subskill": "liquid volume and capacity",
+    "objectiveRef": "PL-001 P5/P6 liquid volume and capacity",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A rectangular tank has internal base dimensions 50 cm by 22 cm. Water is 11 cm deep. How much water is in the tank in millilitres?",
+    "answer": 12100,
+    "steps": [
+      "Water volume = 50 × 22 × 11 = 12100 cm³",
+      "1 cm³ = 1 ml, so 12100 ml"
+    ],
+    "hint": "Find the volume of the water, then convert to millilitres.",
+    "calculation": {
+      "op": "water",
+      "l": 50,
+      "w": 22,
+      "h": 11
+    },
+    "diagram": {
+      "kind": "tank",
+      "length": 50,
+      "width": 22,
+      "waterDepth": 11,
+      "alt": "Tank with internal base 50 by 22 cm and water depth 11 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-061",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Volume",
+    "subskill": "liquid volume and capacity",
+    "objectiveRef": "PL-001 P5/P6 liquid volume and capacity",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "A rectangular tank has internal base dimensions 55 cm by 24 cm. Water is 12 cm deep. How much water is in the tank in millilitres?",
+    "answer": 15840,
+    "steps": [
+      "Water volume = 55 × 24 × 12 = 15840 cm³",
+      "1 cm³ = 1 ml, so 15840 ml"
+    ],
+    "hint": "Find the volume of the water, then convert to millilitres.",
+    "calculation": {
+      "op": "water",
+      "l": 55,
+      "w": 24,
+      "h": 12
+    },
+    "diagram": {
+      "kind": "tank",
+      "length": 55,
+      "width": 24,
+      "waterDepth": 12,
+      "alt": "Tank with internal base 55 by 24 cm and water depth 12 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-062",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Volume",
+    "subskill": "change in water depth",
+    "objectiveRef": "PL-001 P5/P6 change in water depth",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "A rectangular tank has internal base dimensions 25 cm by 12 cm and height 20 cm. The water is 5 cm deep. Another 900 ml of water is poured in. Find the new water depth in cm.",
+    "answer": 8,
+    "steps": [
+      "Base area = 300 cm²",
+      "Added volume = 900 cm³",
+      "Rise = 900 ÷ 300 = 3 cm",
+      "New depth = 5 + 3 = 8 cm"
+    ],
+    "hint": "Find the increase in depth before adding the initial depth.",
+    "calculation": {
+      "op": "waterRise",
+      "l": 25,
+      "w": 12,
+      "start": 5,
+      "vol": 900
+    },
+    "diagram": {
+      "kind": "tank",
+      "length": 25,
+      "width": 12,
+      "height": 20,
+      "waterDepth": 5,
+      "alt": "Tank base 25 by 12 cm, height 20 cm, initial water depth 5 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-063",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Volume",
+    "subskill": "change in water depth",
+    "objectiveRef": "PL-001 P5/P6 change in water depth",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "A rectangular tank has internal base dimensions 30 cm by 14 cm and height 21 cm. The water is 6 cm deep. Another 1680 ml of water is poured in. Find the new water depth in cm.",
+    "answer": 10,
+    "steps": [
+      "Base area = 420 cm²",
+      "Added volume = 1680 cm³",
+      "Rise = 1680 ÷ 420 = 4 cm",
+      "New depth = 6 + 4 = 10 cm"
+    ],
+    "hint": "Find the increase in depth before adding the initial depth.",
+    "calculation": {
+      "op": "waterRise",
+      "l": 30,
+      "w": 14,
+      "start": 6,
+      "vol": 1680
+    },
+    "diagram": {
+      "kind": "tank",
+      "length": 30,
+      "width": 14,
+      "height": 21,
+      "waterDepth": 6,
+      "alt": "Tank base 30 by 14 cm, height 21 cm, initial water depth 6 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-064",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Volume",
+    "subskill": "change in water depth",
+    "objectiveRef": "PL-001 P5/P6 change in water depth",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "A rectangular tank has internal base dimensions 35 cm by 16 cm and height 22 cm. The water is 7 cm deep. Another 2800 ml of water is poured in. Find the new water depth in cm.",
+    "answer": 12,
+    "steps": [
+      "Base area = 560 cm²",
+      "Added volume = 2800 cm³",
+      "Rise = 2800 ÷ 560 = 5 cm",
+      "New depth = 7 + 5 = 12 cm"
+    ],
+    "hint": "Find the increase in depth before adding the initial depth.",
+    "calculation": {
+      "op": "waterRise",
+      "l": 35,
+      "w": 16,
+      "start": 7,
+      "vol": 2800
+    },
+    "diagram": {
+      "kind": "tank",
+      "length": 35,
+      "width": 16,
+      "height": 22,
+      "waterDepth": 7,
+      "alt": "Tank base 35 by 16 cm, height 22 cm, initial water depth 7 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-065",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Volume",
+    "subskill": "change in water depth",
+    "objectiveRef": "PL-001 P5/P6 change in water depth",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "A rectangular tank has internal base dimensions 40 cm by 18 cm and height 23 cm. The water is 8 cm deep. Another 4320 ml of water is poured in. Find the new water depth in cm.",
+    "answer": 14,
+    "steps": [
+      "Base area = 720 cm²",
+      "Added volume = 4320 cm³",
+      "Rise = 4320 ÷ 720 = 6 cm",
+      "New depth = 8 + 6 = 14 cm"
+    ],
+    "hint": "Find the increase in depth before adding the initial depth.",
+    "calculation": {
+      "op": "waterRise",
+      "l": 40,
+      "w": 18,
+      "start": 8,
+      "vol": 4320
+    },
+    "diagram": {
+      "kind": "tank",
+      "length": 40,
+      "width": 18,
+      "height": 23,
+      "waterDepth": 8,
+      "alt": "Tank base 40 by 18 cm, height 23 cm, initial water depth 8 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-066",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Volume",
+    "subskill": "change in water depth",
+    "objectiveRef": "PL-001 P5/P6 change in water depth",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "A rectangular tank has internal base dimensions 45 cm by 20 cm and height 24 cm. The water is 9 cm deep. Another 2700 ml of water is poured in. Find the new water depth in cm.",
+    "answer": 12,
+    "steps": [
+      "Base area = 900 cm²",
+      "Added volume = 2700 cm³",
+      "Rise = 2700 ÷ 900 = 3 cm",
+      "New depth = 9 + 3 = 12 cm"
+    ],
+    "hint": "Find the increase in depth before adding the initial depth.",
+    "calculation": {
+      "op": "waterRise",
+      "l": 45,
+      "w": 20,
+      "start": 9,
+      "vol": 2700
+    },
+    "diagram": {
+      "kind": "tank",
+      "length": 45,
+      "width": 20,
+      "height": 24,
+      "waterDepth": 9,
+      "alt": "Tank base 45 by 20 cm, height 24 cm, initial water depth 9 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-067",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Volume",
+    "subskill": "change in water depth",
+    "objectiveRef": "PL-001 P5/P6 change in water depth",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "A rectangular tank has internal base dimensions 50 cm by 22 cm and height 25 cm. The water is 10 cm deep. Another 4400 ml of water is poured in. Find the new water depth in cm.",
+    "answer": 14,
+    "steps": [
+      "Base area = 1100 cm²",
+      "Added volume = 4400 cm³",
+      "Rise = 4400 ÷ 1100 = 4 cm",
+      "New depth = 10 + 4 = 14 cm"
+    ],
+    "hint": "Find the increase in depth before adding the initial depth.",
+    "calculation": {
+      "op": "waterRise",
+      "l": 50,
+      "w": 22,
+      "start": 10,
+      "vol": 4400
+    },
+    "diagram": {
+      "kind": "tank",
+      "length": 50,
+      "width": 22,
+      "height": 25,
+      "waterDepth": 10,
+      "alt": "Tank base 50 by 22 cm, height 25 cm, initial water depth 10 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-068",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Volume",
+    "subskill": "change in water depth",
+    "objectiveRef": "PL-001 P5/P6 change in water depth",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "A rectangular tank has internal base dimensions 55 cm by 24 cm and height 26 cm. The water is 11 cm deep. Another 6600 ml of water is poured in. Find the new water depth in cm.",
+    "answer": 16,
+    "steps": [
+      "Base area = 1320 cm²",
+      "Added volume = 6600 cm³",
+      "Rise = 6600 ÷ 1320 = 5 cm",
+      "New depth = 11 + 5 = 16 cm"
+    ],
+    "hint": "Find the increase in depth before adding the initial depth.",
+    "calculation": {
+      "op": "waterRise",
+      "l": 55,
+      "w": 24,
+      "start": 11,
+      "vol": 6600
+    },
+    "diagram": {
+      "kind": "tank",
+      "length": 55,
+      "width": 24,
+      "height": 26,
+      "waterDepth": 11,
+      "alt": "Tank base 55 by 24 cm, height 26 cm, initial water depth 11 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-069",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Volume",
+    "subskill": "change in water depth",
+    "objectiveRef": "PL-001 P5/P6 change in water depth",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "A rectangular tank has internal base dimensions 60 cm by 26 cm and height 27 cm. The water is 12 cm deep. Another 9360 ml of water is poured in. Find the new water depth in cm.",
+    "answer": 18,
+    "steps": [
+      "Base area = 1560 cm²",
+      "Added volume = 9360 cm³",
+      "Rise = 9360 ÷ 1560 = 6 cm",
+      "New depth = 12 + 6 = 18 cm"
+    ],
+    "hint": "Find the increase in depth before adding the initial depth.",
+    "calculation": {
+      "op": "waterRise",
+      "l": 60,
+      "w": 26,
+      "start": 12,
+      "vol": 9360
+    },
+    "diagram": {
+      "kind": "tank",
+      "length": 60,
+      "width": 26,
+      "height": 27,
+      "waterDepth": 12,
+      "alt": "Tank base 60 by 26 cm, height 27 cm, initial water depth 12 cm."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-070",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "angles on straight line",
+    "objectiveRef": "PL-001 P5/P6 angles on straight line",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "Two adjacent angles on a straight line are 35° and x°. Find x in degrees.",
+    "answer": 145,
+    "steps": [
+      "Angles on a straight line sum to 180°",
+      "x = 180 − 35 = 145°"
+    ],
+    "hint": "Use the straight-line angle sum.",
+    "calculation": {
+      "op": "supplement",
+      "x": 35
+    },
+    "diagram": {
+      "kind": "straightAngles",
+      "known": 35,
+      "alt": "Straight line split by a ray into adjacent angles 35 degrees and x."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-071",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "angles on straight line",
+    "objectiveRef": "PL-001 P5/P6 angles on straight line",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "Two adjacent angles on a straight line are 40° and x°. Find x in degrees.",
+    "answer": 140,
+    "steps": [
+      "Angles on a straight line sum to 180°",
+      "x = 180 − 40 = 140°"
+    ],
+    "hint": "Use the straight-line angle sum.",
+    "calculation": {
+      "op": "supplement",
+      "x": 40
+    },
+    "diagram": {
+      "kind": "straightAngles",
+      "known": 40,
+      "alt": "Straight line split by a ray into adjacent angles 40 degrees and x."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-072",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "angles on straight line",
+    "objectiveRef": "PL-001 P5/P6 angles on straight line",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "Two adjacent angles on a straight line are 45° and x°. Find x in degrees.",
+    "answer": 135,
+    "steps": [
+      "Angles on a straight line sum to 180°",
+      "x = 180 − 45 = 135°"
+    ],
+    "hint": "Use the straight-line angle sum.",
+    "calculation": {
+      "op": "supplement",
+      "x": 45
+    },
+    "diagram": {
+      "kind": "straightAngles",
+      "known": 45,
+      "alt": "Straight line split by a ray into adjacent angles 45 degrees and x."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-073",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "angles on straight line",
+    "objectiveRef": "PL-001 P5/P6 angles on straight line",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "Two adjacent angles on a straight line are 50° and x°. Find x in degrees.",
+    "answer": 130,
+    "steps": [
+      "Angles on a straight line sum to 180°",
+      "x = 180 − 50 = 130°"
+    ],
+    "hint": "Use the straight-line angle sum.",
+    "calculation": {
+      "op": "supplement",
+      "x": 50
+    },
+    "diagram": {
+      "kind": "straightAngles",
+      "known": 50,
+      "alt": "Straight line split by a ray into adjacent angles 50 degrees and x."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-074",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "angles on straight line",
+    "objectiveRef": "PL-001 P5/P6 angles on straight line",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "Two adjacent angles on a straight line are 55° and x°. Find x in degrees.",
+    "answer": 125,
+    "steps": [
+      "Angles on a straight line sum to 180°",
+      "x = 180 − 55 = 125°"
+    ],
+    "hint": "Use the straight-line angle sum.",
+    "calculation": {
+      "op": "supplement",
+      "x": 55
+    },
+    "diagram": {
+      "kind": "straightAngles",
+      "known": 55,
+      "alt": "Straight line split by a ray into adjacent angles 55 degrees and x."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-075",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "angles on straight line",
+    "objectiveRef": "PL-001 P5/P6 angles on straight line",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "Two adjacent angles on a straight line are 60° and x°. Find x in degrees.",
+    "answer": 120,
+    "steps": [
+      "Angles on a straight line sum to 180°",
+      "x = 180 − 60 = 120°"
+    ],
+    "hint": "Use the straight-line angle sum.",
+    "calculation": {
+      "op": "supplement",
+      "x": 60
+    },
+    "diagram": {
+      "kind": "straightAngles",
+      "known": 60,
+      "alt": "Straight line split by a ray into adjacent angles 60 degrees and x."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-076",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "angles on straight line",
+    "objectiveRef": "PL-001 P5/P6 angles on straight line",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "Two adjacent angles on a straight line are 65° and x°. Find x in degrees.",
+    "answer": 115,
+    "steps": [
+      "Angles on a straight line sum to 180°",
+      "x = 180 − 65 = 115°"
+    ],
+    "hint": "Use the straight-line angle sum.",
+    "calculation": {
+      "op": "supplement",
+      "x": 65
+    },
+    "diagram": {
+      "kind": "straightAngles",
+      "known": 65,
+      "alt": "Straight line split by a ray into adjacent angles 65 degrees and x."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-077",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "angles on straight line",
+    "objectiveRef": "PL-001 P5/P6 angles on straight line",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "Two adjacent angles on a straight line are 70° and x°. Find x in degrees.",
+    "answer": 110,
+    "steps": [
+      "Angles on a straight line sum to 180°",
+      "x = 180 − 70 = 110°"
+    ],
+    "hint": "Use the straight-line angle sum.",
+    "calculation": {
+      "op": "supplement",
+      "x": 70
+    },
+    "diagram": {
+      "kind": "straightAngles",
+      "known": 70,
+      "alt": "Straight line split by a ray into adjacent angles 70 degrees and x."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-078",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "angles on straight line",
+    "objectiveRef": "PL-001 P5/P6 angles on straight line",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO1",
+    "difficulty": "basic",
+    "stem": "Two adjacent angles on a straight line are 75° and x°. Find x in degrees.",
+    "answer": 105,
+    "steps": [
+      "Angles on a straight line sum to 180°",
+      "x = 180 − 75 = 105°"
+    ],
+    "hint": "Use the straight-line angle sum.",
+    "calculation": {
+      "op": "supplement",
+      "x": 75
+    },
+    "diagram": {
+      "kind": "straightAngles",
+      "known": 75,
+      "alt": "Straight line split by a ray into adjacent angles 75 degrees and x."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-079",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "isosceles triangle angles",
+    "objectiveRef": "PL-001 P5/P6 isosceles triangle angles",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "An isosceles triangle has a vertex angle of 30° between its two equal sides. Find either base angle in degrees.",
+    "answer": 75,
+    "steps": [
+      "Sum of base angles = 180 − 30 = 150°",
+      "Each base angle = 150 ÷ 2 = 75°"
+    ],
+    "hint": "The two base angles are equal.",
+    "calculation": {
+      "op": "isosceles",
+      "apex": 30
+    },
+    "diagram": {
+      "kind": "isosceles",
+      "apex": 30,
+      "alt": "Isosceles triangle with apex angle 30 degrees and two equal sides."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-080",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "isosceles triangle angles",
+    "objectiveRef": "PL-001 P5/P6 isosceles triangle angles",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "An isosceles triangle has a vertex angle of 40° between its two equal sides. Find either base angle in degrees.",
+    "answer": 70,
+    "steps": [
+      "Sum of base angles = 180 − 40 = 140°",
+      "Each base angle = 140 ÷ 2 = 70°"
+    ],
+    "hint": "The two base angles are equal.",
+    "calculation": {
+      "op": "isosceles",
+      "apex": 40
+    },
+    "diagram": {
+      "kind": "isosceles",
+      "apex": 40,
+      "alt": "Isosceles triangle with apex angle 40 degrees and two equal sides."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-081",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "isosceles triangle angles",
+    "objectiveRef": "PL-001 P5/P6 isosceles triangle angles",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "An isosceles triangle has a vertex angle of 50° between its two equal sides. Find either base angle in degrees.",
+    "answer": 65,
+    "steps": [
+      "Sum of base angles = 180 − 50 = 130°",
+      "Each base angle = 130 ÷ 2 = 65°"
+    ],
+    "hint": "The two base angles are equal.",
+    "calculation": {
+      "op": "isosceles",
+      "apex": 50
+    },
+    "diagram": {
+      "kind": "isosceles",
+      "apex": 50,
+      "alt": "Isosceles triangle with apex angle 50 degrees and two equal sides."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-082",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "isosceles triangle angles",
+    "objectiveRef": "PL-001 P5/P6 isosceles triangle angles",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "An isosceles triangle has a vertex angle of 60° between its two equal sides. Find either base angle in degrees.",
+    "answer": 60,
+    "steps": [
+      "Sum of base angles = 180 − 60 = 120°",
+      "Each base angle = 120 ÷ 2 = 60°"
+    ],
+    "hint": "The two base angles are equal.",
+    "calculation": {
+      "op": "isosceles",
+      "apex": 60
+    },
+    "diagram": {
+      "kind": "isosceles",
+      "apex": 60,
+      "alt": "Isosceles triangle with apex angle 60 degrees and two equal sides."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-083",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "isosceles triangle angles",
+    "objectiveRef": "PL-001 P5/P6 isosceles triangle angles",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "An isosceles triangle has a vertex angle of 70° between its two equal sides. Find either base angle in degrees.",
+    "answer": 55,
+    "steps": [
+      "Sum of base angles = 180 − 70 = 110°",
+      "Each base angle = 110 ÷ 2 = 55°"
+    ],
+    "hint": "The two base angles are equal.",
+    "calculation": {
+      "op": "isosceles",
+      "apex": 70
+    },
+    "diagram": {
+      "kind": "isosceles",
+      "apex": 70,
+      "alt": "Isosceles triangle with apex angle 70 degrees and two equal sides."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-084",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "isosceles triangle angles",
+    "objectiveRef": "PL-001 P5/P6 isosceles triangle angles",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "An isosceles triangle has a vertex angle of 80° between its two equal sides. Find either base angle in degrees.",
+    "answer": 50,
+    "steps": [
+      "Sum of base angles = 180 − 80 = 100°",
+      "Each base angle = 100 ÷ 2 = 50°"
+    ],
+    "hint": "The two base angles are equal.",
+    "calculation": {
+      "op": "isosceles",
+      "apex": 80
+    },
+    "diagram": {
+      "kind": "isosceles",
+      "apex": 80,
+      "alt": "Isosceles triangle with apex angle 80 degrees and two equal sides."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-085",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "isosceles triangle angles",
+    "objectiveRef": "PL-001 P5/P6 isosceles triangle angles",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "An isosceles triangle has a vertex angle of 90° between its two equal sides. Find either base angle in degrees.",
+    "answer": 45,
+    "steps": [
+      "Sum of base angles = 180 − 90 = 90°",
+      "Each base angle = 90 ÷ 2 = 45°"
+    ],
+    "hint": "The two base angles are equal.",
+    "calculation": {
+      "op": "isosceles",
+      "apex": 90
+    },
+    "diagram": {
+      "kind": "isosceles",
+      "apex": 90,
+      "alt": "Isosceles triangle with apex angle 90 degrees and two equal sides."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-086",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "isosceles triangle angles",
+    "objectiveRef": "PL-001 P5/P6 isosceles triangle angles",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "An isosceles triangle has a vertex angle of 100° between its two equal sides. Find either base angle in degrees.",
+    "answer": 40,
+    "steps": [
+      "Sum of base angles = 180 − 100 = 80°",
+      "Each base angle = 80 ÷ 2 = 40°"
+    ],
+    "hint": "The two base angles are equal.",
+    "calculation": {
+      "op": "isosceles",
+      "apex": 100
+    },
+    "diagram": {
+      "kind": "isosceles",
+      "apex": 100,
+      "alt": "Isosceles triangle with apex angle 100 degrees and two equal sides."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-087",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "isosceles triangle angles",
+    "objectiveRef": "PL-001 P5/P6 isosceles triangle angles",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "An isosceles triangle has a vertex angle of 110° between its two equal sides. Find either base angle in degrees.",
+    "answer": 35,
+    "steps": [
+      "Sum of base angles = 180 − 110 = 70°",
+      "Each base angle = 70 ÷ 2 = 35°"
+    ],
+    "hint": "The two base angles are equal.",
+    "calculation": {
+      "op": "isosceles",
+      "apex": 110
+    },
+    "diagram": {
+      "kind": "isosceles",
+      "apex": 110,
+      "alt": "Isosceles triangle with apex angle 110 degrees and two equal sides."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-088",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "parallelogram adjacent angles",
+    "objectiveRef": "PL-001 P5/P6 parallelogram adjacent angles",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "ABCD is a parallelogram. Angle ABC is 45°. Find angle BCD in degrees.",
+    "answer": 135,
+    "steps": [
+      "Adjacent interior angles of a parallelogram sum to 180°",
+      "Angle BCD = 180 − 45 = 135°"
+    ],
+    "hint": "Use adjacent angle properties of a parallelogram.",
+    "calculation": {
+      "op": "supplement",
+      "x": 45
+    },
+    "diagram": {
+      "kind": "parallelogram",
+      "known": 45,
+      "alt": "Parallelogram ABCD in order, angle ABC 45 degrees."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-089",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "parallelogram adjacent angles",
+    "objectiveRef": "PL-001 P5/P6 parallelogram adjacent angles",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "ABCD is a parallelogram. Angle ABC is 50°. Find angle BCD in degrees.",
+    "answer": 130,
+    "steps": [
+      "Adjacent interior angles of a parallelogram sum to 180°",
+      "Angle BCD = 180 − 50 = 130°"
+    ],
+    "hint": "Use adjacent angle properties of a parallelogram.",
+    "calculation": {
+      "op": "supplement",
+      "x": 50
+    },
+    "diagram": {
+      "kind": "parallelogram",
+      "known": 50,
+      "alt": "Parallelogram ABCD in order, angle ABC 50 degrees."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-090",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "parallelogram adjacent angles",
+    "objectiveRef": "PL-001 P5/P6 parallelogram adjacent angles",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "ABCD is a parallelogram. Angle ABC is 55°. Find angle BCD in degrees.",
+    "answer": 125,
+    "steps": [
+      "Adjacent interior angles of a parallelogram sum to 180°",
+      "Angle BCD = 180 − 55 = 125°"
+    ],
+    "hint": "Use adjacent angle properties of a parallelogram.",
+    "calculation": {
+      "op": "supplement",
+      "x": 55
+    },
+    "diagram": {
+      "kind": "parallelogram",
+      "known": 55,
+      "alt": "Parallelogram ABCD in order, angle ABC 55 degrees."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-091",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "parallelogram adjacent angles",
+    "objectiveRef": "PL-001 P5/P6 parallelogram adjacent angles",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "ABCD is a parallelogram. Angle ABC is 60°. Find angle BCD in degrees.",
+    "answer": 120,
+    "steps": [
+      "Adjacent interior angles of a parallelogram sum to 180°",
+      "Angle BCD = 180 − 60 = 120°"
+    ],
+    "hint": "Use adjacent angle properties of a parallelogram.",
+    "calculation": {
+      "op": "supplement",
+      "x": 60
+    },
+    "diagram": {
+      "kind": "parallelogram",
+      "known": 60,
+      "alt": "Parallelogram ABCD in order, angle ABC 60 degrees."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-092",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "parallelogram adjacent angles",
+    "objectiveRef": "PL-001 P5/P6 parallelogram adjacent angles",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "ABCD is a parallelogram. Angle ABC is 65°. Find angle BCD in degrees.",
+    "answer": 115,
+    "steps": [
+      "Adjacent interior angles of a parallelogram sum to 180°",
+      "Angle BCD = 180 − 65 = 115°"
+    ],
+    "hint": "Use adjacent angle properties of a parallelogram.",
+    "calculation": {
+      "op": "supplement",
+      "x": 65
+    },
+    "diagram": {
+      "kind": "parallelogram",
+      "known": 65,
+      "alt": "Parallelogram ABCD in order, angle ABC 65 degrees."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-093",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "parallelogram adjacent angles",
+    "objectiveRef": "PL-001 P5/P6 parallelogram adjacent angles",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "ABCD is a parallelogram. Angle ABC is 70°. Find angle BCD in degrees.",
+    "answer": 110,
+    "steps": [
+      "Adjacent interior angles of a parallelogram sum to 180°",
+      "Angle BCD = 180 − 70 = 110°"
+    ],
+    "hint": "Use adjacent angle properties of a parallelogram.",
+    "calculation": {
+      "op": "supplement",
+      "x": 70
+    },
+    "diagram": {
+      "kind": "parallelogram",
+      "known": 70,
+      "alt": "Parallelogram ABCD in order, angle ABC 70 degrees."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-094",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "parallelogram adjacent angles",
+    "objectiveRef": "PL-001 P5/P6 parallelogram adjacent angles",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "ABCD is a parallelogram. Angle ABC is 75°. Find angle BCD in degrees.",
+    "answer": 105,
+    "steps": [
+      "Adjacent interior angles of a parallelogram sum to 180°",
+      "Angle BCD = 180 − 75 = 105°"
+    ],
+    "hint": "Use adjacent angle properties of a parallelogram.",
+    "calculation": {
+      "op": "supplement",
+      "x": 75
+    },
+    "diagram": {
+      "kind": "parallelogram",
+      "known": 75,
+      "alt": "Parallelogram ABCD in order, angle ABC 75 degrees."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-095",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "parallelogram adjacent angles",
+    "objectiveRef": "PL-001 P5/P6 parallelogram adjacent angles",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "ABCD is a parallelogram. Angle ABC is 80°. Find angle BCD in degrees.",
+    "answer": 100,
+    "steps": [
+      "Adjacent interior angles of a parallelogram sum to 180°",
+      "Angle BCD = 180 − 80 = 100°"
+    ],
+    "hint": "Use adjacent angle properties of a parallelogram.",
+    "calculation": {
+      "op": "supplement",
+      "x": 80
+    },
+    "diagram": {
+      "kind": "parallelogram",
+      "known": 80,
+      "alt": "Parallelogram ABCD in order, angle ABC 80 degrees."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-096",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "parallelogram adjacent angles",
+    "objectiveRef": "PL-001 P5/P6 parallelogram adjacent angles",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO2",
+    "difficulty": "intermediate",
+    "stem": "ABCD is a parallelogram. Angle ABC is 85°. Find angle BCD in degrees.",
+    "answer": 95,
+    "steps": [
+      "Adjacent interior angles of a parallelogram sum to 180°",
+      "Angle BCD = 180 − 85 = 95°"
+    ],
+    "hint": "Use adjacent angle properties of a parallelogram.",
+    "calculation": {
+      "op": "supplement",
+      "x": 85
+    },
+    "diagram": {
+      "kind": "parallelogram",
+      "known": 85,
+      "alt": "Parallelogram ABCD in order, angle ABC 85 degrees."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-097",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "isosceles triangle exterior angle",
+    "objectiveRef": "PL-001 P5/P6 isosceles triangle exterior angle",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "ABC is an isosceles triangle with AB = AC. Angle BAC is 40°. BC is extended beyond C to D. Find angle ACD in degrees.",
+    "answer": 110,
+    "steps": [
+      "Angle ACB = (180 − 40) ÷ 2 = 70°",
+      "Angles ACB and ACD sum to 180°",
+      "Angle ACD = 180 − 70 = 110°"
+    ],
+    "hint": "First find the interior base angle, then its supplementary exterior angle.",
+    "calculation": {
+      "op": "exterior",
+      "apex": 40
+    },
+    "diagram": {
+      "kind": "triangleExterior",
+      "apex": 40,
+      "alt": "Isosceles ABC with equal AB and AC, apex 40 degrees; BC extends beyond C to D."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-098",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "isosceles triangle exterior angle",
+    "objectiveRef": "PL-001 P5/P6 isosceles triangle exterior angle",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "ABC is an isosceles triangle with AB = AC. Angle BAC is 50°. BC is extended beyond C to D. Find angle ACD in degrees.",
+    "answer": 115,
+    "steps": [
+      "Angle ACB = (180 − 50) ÷ 2 = 65°",
+      "Angles ACB and ACD sum to 180°",
+      "Angle ACD = 180 − 65 = 115°"
+    ],
+    "hint": "First find the interior base angle, then its supplementary exterior angle.",
+    "calculation": {
+      "op": "exterior",
+      "apex": 50
+    },
+    "diagram": {
+      "kind": "triangleExterior",
+      "apex": 50,
+      "alt": "Isosceles ABC with equal AB and AC, apex 50 degrees; BC extends beyond C to D."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-099",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "isosceles triangle exterior angle",
+    "objectiveRef": "PL-001 P5/P6 isosceles triangle exterior angle",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "ABC is an isosceles triangle with AB = AC. Angle BAC is 60°. BC is extended beyond C to D. Find angle ACD in degrees.",
+    "answer": 120,
+    "steps": [
+      "Angle ACB = (180 − 60) ÷ 2 = 60°",
+      "Angles ACB and ACD sum to 180°",
+      "Angle ACD = 180 − 60 = 120°"
+    ],
+    "hint": "First find the interior base angle, then its supplementary exterior angle.",
+    "calculation": {
+      "op": "exterior",
+      "apex": 60
+    },
+    "diagram": {
+      "kind": "triangleExterior",
+      "apex": 60,
+      "alt": "Isosceles ABC with equal AB and AC, apex 60 degrees; BC extends beyond C to D."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-100",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "isosceles triangle exterior angle",
+    "objectiveRef": "PL-001 P5/P6 isosceles triangle exterior angle",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "ABC is an isosceles triangle with AB = AC. Angle BAC is 70°. BC is extended beyond C to D. Find angle ACD in degrees.",
+    "answer": 125,
+    "steps": [
+      "Angle ACB = (180 − 70) ÷ 2 = 55°",
+      "Angles ACB and ACD sum to 180°",
+      "Angle ACD = 180 − 55 = 125°"
+    ],
+    "hint": "First find the interior base angle, then its supplementary exterior angle.",
+    "calculation": {
+      "op": "exterior",
+      "apex": 70
+    },
+    "diagram": {
+      "kind": "triangleExterior",
+      "apex": 70,
+      "alt": "Isosceles ABC with equal AB and AC, apex 70 degrees; BC extends beyond C to D."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-101",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "isosceles triangle exterior angle",
+    "objectiveRef": "PL-001 P5/P6 isosceles triangle exterior angle",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "ABC is an isosceles triangle with AB = AC. Angle BAC is 80°. BC is extended beyond C to D. Find angle ACD in degrees.",
+    "answer": 130,
+    "steps": [
+      "Angle ACB = (180 − 80) ÷ 2 = 50°",
+      "Angles ACB and ACD sum to 180°",
+      "Angle ACD = 180 − 50 = 130°"
+    ],
+    "hint": "First find the interior base angle, then its supplementary exterior angle.",
+    "calculation": {
+      "op": "exterior",
+      "apex": 80
+    },
+    "diagram": {
+      "kind": "triangleExterior",
+      "apex": 80,
+      "alt": "Isosceles ABC with equal AB and AC, apex 80 degrees; BC extends beyond C to D."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-102",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "isosceles triangle exterior angle",
+    "objectiveRef": "PL-001 P5/P6 isosceles triangle exterior angle",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "ABC is an isosceles triangle with AB = AC. Angle BAC is 90°. BC is extended beyond C to D. Find angle ACD in degrees.",
+    "answer": 135,
+    "steps": [
+      "Angle ACB = (180 − 90) ÷ 2 = 45°",
+      "Angles ACB and ACD sum to 180°",
+      "Angle ACD = 180 − 45 = 135°"
+    ],
+    "hint": "First find the interior base angle, then its supplementary exterior angle.",
+    "calculation": {
+      "op": "exterior",
+      "apex": 90
+    },
+    "diagram": {
+      "kind": "triangleExterior",
+      "apex": 90,
+      "alt": "Isosceles ABC with equal AB and AC, apex 90 degrees; BC extends beyond C to D."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-103",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "isosceles triangle exterior angle",
+    "objectiveRef": "PL-001 P5/P6 isosceles triangle exterior angle",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "ABC is an isosceles triangle with AB = AC. Angle BAC is 100°. BC is extended beyond C to D. Find angle ACD in degrees.",
+    "answer": 140,
+    "steps": [
+      "Angle ACB = (180 − 100) ÷ 2 = 40°",
+      "Angles ACB and ACD sum to 180°",
+      "Angle ACD = 180 − 40 = 140°"
+    ],
+    "hint": "First find the interior base angle, then its supplementary exterior angle.",
+    "calculation": {
+      "op": "exterior",
+      "apex": 100
+    },
+    "diagram": {
+      "kind": "triangleExterior",
+      "apex": 100,
+      "alt": "Isosceles ABC with equal AB and AC, apex 100 degrees; BC extends beyond C to D."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-104",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "isosceles triangle exterior angle",
+    "objectiveRef": "PL-001 P5/P6 isosceles triangle exterior angle",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "ABC is an isosceles triangle with AB = AC. Angle BAC is 110°. BC is extended beyond C to D. Find angle ACD in degrees.",
+    "answer": 145,
+    "steps": [
+      "Angle ACB = (180 − 110) ÷ 2 = 35°",
+      "Angles ACB and ACD sum to 180°",
+      "Angle ACD = 180 − 35 = 145°"
+    ],
+    "hint": "First find the interior base angle, then its supplementary exterior angle.",
+    "calculation": {
+      "op": "exterior",
+      "apex": 110
+    },
+    "diagram": {
+      "kind": "triangleExterior",
+      "apex": 110,
+      "alt": "Isosceles ABC with equal AB and AC, apex 110 degrees; BC extends beyond C to D."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  },
+  {
+    "id": "sg-p6-geo-105",
+    "edition": "sg",
+    "locale": "en-SG",
+    "grade": 6,
+    "subject": "Mathematics",
+    "curriculumVersion": "2021-primary-cohort",
+    "strand": "measurementGeometry",
+    "topic": "Angles and geometry",
+    "subskill": "isosceles triangle exterior angle",
+    "objectiveRef": "PL-001 P5/P6 isosceles triangle exterior angle",
+    "track": "Standard",
+    "paperEligibility": [
+      "p1",
+      "p2"
+    ],
+    "calculatorPolicy": "not required",
+    "format": "numeric",
+    "marks": 2,
+    "ao": "AO3",
+    "difficulty": "advanced",
+    "stem": "ABC is an isosceles triangle with AB = AC. Angle BAC is 120°. BC is extended beyond C to D. Find angle ACD in degrees.",
+    "answer": 150,
+    "steps": [
+      "Angle ACB = (180 − 120) ÷ 2 = 30°",
+      "Angles ACB and ACD sum to 180°",
+      "Angle ACD = 180 − 30 = 150°"
+    ],
+    "hint": "First find the interior base angle, then its supplementary exterior angle.",
+    "calculation": {
+      "op": "exterior",
+      "apex": 120
+    },
+    "diagram": {
+      "kind": "triangleExterior",
+      "apex": 120,
+      "alt": "Isosceles ABC with equal AB and AC, apex 120 degrees; BC extends beyond C to D."
+    },
+    "provenance": "Original Pocket LaoShi draft; independent review pending",
+    "revision": "1",
+    "qaStatus": "draft"
+  }
+]
