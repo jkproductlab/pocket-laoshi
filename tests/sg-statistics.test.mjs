@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {validateBank} from '../shared/engine.mjs';
+import {sgProfile,summarizeSG,validateSGTargets} from '../shared/sg-profile.mjs';
+const load=n=>JSON.parse(readFileSync(new URL('../sg/drafts/'+n+'.json',import.meta.url),'utf8'));
+const bank=load('statistics'),all=['whole-algebra-rate','fractions-percentage-ratio','measurement-geometry','statistics'].flatMap(load);
+const sum=a=>a.reduce((x,y)=>x+y,0);
+test('300-item Singapore draft bank meets all strand and topic targets',()=>{assert.equal(bank.length,30);assert.equal(all.length,300);assert.deepEqual(validateBank(all,'sg'),[]);assert.deepEqual(validateSGTargets(all),[]);assert.equal(new Set(all.map(q=>q.stem)).size,300);assert.deepEqual(summarizeSG(bank).topics,{Average:15,'Data interpretation':15});assert.equal(all.filter(q=>q.qaStatus==='draft').length,300);assert.equal(validateBank(all,'sg',{release:true}).length,300)});
+test('statistics answer keys recomputed from source values',()=>{for(const q of bank){const c=q.calculation,v=c.values;const f={mean:()=>sum(v)/v.length,total:()=>c.mean*c.count,missing:()=>c.mean*c.count-sum(c.known),combined:()=>(c.n1*c.m1+c.n2*c.m2)/(c.n1+c.n2),read:()=>v[c.index],sum:()=>sum(v),difference:()=>v[c.a]-v[c.b],percentage:()=>v[c.index]/sum(v)*100,increase:()=>(v[c.a]-v[c.b])/v[c.b]*100,pieCount:()=>v[c.index]*c.total/100,pieDiff:()=>(v[c.a]-v[c.b])*c.total/100,pieReverse:()=>c.known*v[c.index]/v[c.knownIndex]}[c.op];assert.ok(f,q.id);assert.ok(Math.abs(f()-q.answer)<1e-9,q.id)}});
+test('15 accessible graph and table records match calculation data',()=>{const diagrams=bank.filter(q=>q.diagram);assert.equal(diagrams.length,15);const kinds={};for(const q of diagrams){const d=q.diagram;assert.equal(d.labels.length,d.values.length);assert.deepEqual(d.values,q.calculation.values);assert.ok(d.alt&&d.title&&d.unit);assert.ok(d.values.every(v=>Number.isFinite(v)&&v>=0));if(d.kind==='pie')assert.equal(sum(d.values),100);kinds[d.kind]=(kinds[d.kind]??0)+1}assert.deepEqual(kinds,{table:4,bar:4,line:4,pie:3})});
