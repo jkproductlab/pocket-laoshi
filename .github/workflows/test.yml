@@ -22,4 +22,7 @@ jobs:
       - run: node --check shared/thai-practice.mjs
       - run: node --check th/preview/nt.mjs
       - run: node --check shared/thai-nt.mjs
+      - run: node --check th/preview/sw.js
+      - run: node --check th/preview/pwa.mjs
+      - run: node --check shared/thai-nt-session.mjs
       - run: node --test tests/*.test.mjs
