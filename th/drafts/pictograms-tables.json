@@ -1,1 +1,2912 @@
-[{"id":"th-p3-data-001","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"pictogram: read value","difficulty":"basic","format":"mcq","stem":{"th":"จากแผนภูมิรูปภาพ วันจันทร์มีจำนวนเท่าไร?","en":"According to the pictogram, what is the number for Monday?"},"hint":{"th":"นับรูปสัญลักษณ์ในแถวที่ถาม แล้วคูณด้วยค่าของหนึ่งรูป","en":"Count the symbols in the requested row and multiply by the value of one symbol."},"solution":{"th":"วันจันทร์: 2 × 2 = 4","en":"Monday: 2 × 2 = 4"},"options":[{"id":"4","label":"4"},{"id":"2","label":"2"},{"id":"8","label":"8"},{"id":"10","label":"10"}],"answer":"4","diagram":{"kind":"pictogram","title":{"th":"จำนวนหนังสือที่ยืม","en":"Books borrowed"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":2},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":5},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":3},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":7}],"scale":2,"alt":{"th":"จำนวนหนังสือที่ยืม: วันจันทร์ 2 รูป; วันอังคาร 5 รูป; วันพุธ 3 รูป; วันพฤหัสบดี 7 รูป; 1 รูปแทน 2 หน่วย","en":"Books borrowed: Monday 2 symbols; Tuesday 5 symbols; Wednesday 3 symbols; Thursday 7 symbols; one symbol represents 2 units"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"read","values":[4,10,6,14],"index":0}},{"id":"th-p3-data-002","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"pictogram: read value","difficulty":"basic","format":"mcq","stem":{"th":"จากแผนภูมิรูปภาพ วันอังคารมีจำนวนเท่าไร?","en":"According to the pictogram, what is the number for Tuesday?"},"hint":{"th":"นับรูปสัญลักษณ์ในแถวที่ถาม แล้วคูณด้วยค่าของหนึ่งรูป","en":"Count the symbols in the requested row and multiply by the value of one symbol."},"solution":{"th":"วันอังคาร: 6 × 5 = 30","en":"Tuesday: 6 × 5 = 30"},"options":[{"id":"25","label":"25"},{"id":"40","label":"40"},{"id":"45","label":"45"},{"id":"30","label":"30"}],"answer":"30","diagram":{"kind":"pictogram","title":{"th":"จำนวนต้นไม้ที่ปลูก","en":"Trees planted"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":3},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":6},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":4},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":6}],"scale":5,"alt":{"th":"จำนวนต้นไม้ที่ปลูก: วันจันทร์ 3 รูป; วันอังคาร 6 รูป; วันพุธ 4 รูป; วันพฤหัสบดี 6 รูป; 1 รูปแทน 5 หน่วย","en":"Trees planted: Monday 3 symbols; Tuesday 6 symbols; Wednesday 4 symbols; Thursday 6 symbols; one symbol represents 5 units"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"read","values":[15,30,20,30],"index":1}},{"id":"th-p3-data-003","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"pictogram: read value","difficulty":"basic","format":"mcq","stem":{"th":"จากแผนภูมิรูปภาพ วันพุธมีจำนวนเท่าไร?","en":"According to the pictogram, what is the number for Wednesday?"},"hint":{"th":"นับรูปสัญลักษณ์ในแถวที่ถาม แล้วคูณด้วยค่าของหนึ่งรูป","en":"Count the symbols in the requested row and multiply by the value of one symbol."},"solution":{"th":"วันพุธ: 5 × 10 = 50","en":"Wednesday: 5 × 10 = 50"},"options":[{"id":"70","label":"70"},{"id":"80","label":"80"},{"id":"50","label":"50"},{"id":"40","label":"40"}],"answer":"50","diagram":{"kind":"pictogram","title":{"th":"จำนวนขวดที่เก็บได้","en":"Bottles collected"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":4},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":7},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":5},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":5}],"scale":10,"alt":{"th":"จำนวนขวดที่เก็บได้: วันจันทร์ 4 รูป; วันอังคาร 7 รูป; วันพุธ 5 รูป; วันพฤหัสบดี 5 รูป; 1 รูปแทน 10 หน่วย","en":"Bottles collected: Monday 4 symbols; Tuesday 7 symbols; Wednesday 5 symbols; Thursday 5 symbols; one symbol represents 10 units"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"read","values":[40,70,50,50],"index":2}},{"id":"th-p3-data-004","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"pictogram: read value","difficulty":"basic","format":"mcq","stem":{"th":"จากแผนภูมิรูปภาพ วันพฤหัสบดีมีจำนวนเท่าไร?","en":"According to the pictogram, what is the number for Thursday?"},"hint":{"th":"นับรูปสัญลักษณ์ในแถวที่ถาม แล้วคูณด้วยค่าของหนึ่งรูป","en":"Count the symbols in the requested row and multiply by the value of one symbol."},"solution":{"th":"วันพฤหัสบดี: 7 × 2 = 14","en":"Thursday: 7 × 2 = 14"},"options":[{"id":"20","label":"20"},{"id":"14","label":"14"},{"id":"12","label":"12"},{"id":"18","label":"18"}],"answer":"14","diagram":{"kind":"pictogram","title":{"th":"จำนวนภาพที่วาด","en":"Pictures drawn"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":2},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":5},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":3},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":7}],"scale":2,"alt":{"th":"จำนวนภาพที่วาด: วันจันทร์ 2 รูป; วันอังคาร 5 รูป; วันพุธ 3 รูป; วันพฤหัสบดี 7 รูป; 1 รูปแทน 2 หน่วย","en":"Pictures drawn: Monday 2 symbols; Tuesday 5 symbols; Wednesday 3 symbols; Thursday 7 symbols; one symbol represents 2 units"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"read","values":[4,10,6,14],"index":3}},{"id":"th-p3-data-005","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"pictogram: read value","difficulty":"basic","format":"mcq","stem":{"th":"จากแผนภูมิรูปภาพ วันจันทร์มีจำนวนเท่าไร?","en":"According to the pictogram, what is the number for Monday?"},"hint":{"th":"นับรูปสัญลักษณ์ในแถวที่ถาม แล้วคูณด้วยค่าของหนึ่งรูป","en":"Count the symbols in the requested row and multiply by the value of one symbol."},"solution":{"th":"วันจันทร์: 3 × 5 = 15","en":"Monday: 3 × 5 = 15"},"options":[{"id":"15","label":"15"},{"id":"10","label":"10"},{"id":"25","label":"25"},{"id":"30","label":"30"}],"answer":"15","diagram":{"kind":"pictogram","title":{"th":"จำนวนสมุดที่ขาย","en":"Notebooks sold"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":3},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":6},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":4},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":6}],"scale":5,"alt":{"th":"จำนวนสมุดที่ขาย: วันจันทร์ 3 รูป; วันอังคาร 6 รูป; วันพุธ 4 รูป; วันพฤหัสบดี 6 รูป; 1 รูปแทน 5 หน่วย","en":"Notebooks sold: Monday 3 symbols; Tuesday 6 symbols; Wednesday 4 symbols; Thursday 6 symbols; one symbol represents 5 units"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"read","values":[15,30,20,30],"index":0}},{"id":"th-p3-data-006","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"pictogram: combined total","difficulty":"intermediate","format":"mcq","stem":{"th":"วันอังคารและวันพุธรวมกันมีจำนวนเท่าไร?","en":"What is the combined number for Tuesday and Wednesday?"},"hint":{"th":"อ่านค่าของทั้งสองวันแล้วบวกกัน","en":"Read both values and add them."},"solution":{"th":"14 + 10 = 24","en":"14 + 10 = 24"},"options":[{"id":"22","label":"22"},{"id":"28","label":"28"},{"id":"30","label":"30"},{"id":"24","label":"24"}],"answer":"24","diagram":{"kind":"pictogram","title":{"th":"จำนวนหนังสือที่ยืม","en":"Books borrowed"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":4},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":7},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":5},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":5}],"scale":2,"alt":{"th":"จำนวนหนังสือที่ยืม: วันจันทร์ 4 รูป; วันอังคาร 7 รูป; วันพุธ 5 รูป; วันพฤหัสบดี 5 รูป; 1 รูปแทน 2 หน่วย","en":"Books borrowed: Monday 4 symbols; Tuesday 7 symbols; Wednesday 5 symbols; Thursday 5 symbols; one symbol represents 2 units"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"sum","values":[8,14,10,10],"indices":[1,2]}},{"id":"th-p3-data-007","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"pictogram: combined total","difficulty":"intermediate","format":"mcq","stem":{"th":"วันพุธและวันพฤหัสบดีรวมกันมีจำนวนเท่าไร?","en":"What is the combined number for Wednesday and Thursday?"},"hint":{"th":"อ่านค่าของทั้งสองวันแล้วบวกกัน","en":"Read both values and add them."},"solution":{"th":"15 + 35 = 50","en":"15 + 35 = 50"},"options":[{"id":"60","label":"60"},{"id":"65","label":"65"},{"id":"50","label":"50"},{"id":"45","label":"45"}],"answer":"50","diagram":{"kind":"pictogram","title":{"th":"จำนวนต้นไม้ที่ปลูก","en":"Trees planted"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":2},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":5},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":3},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":7}],"scale":5,"alt":{"th":"จำนวนต้นไม้ที่ปลูก: วันจันทร์ 2 รูป; วันอังคาร 5 รูป; วันพุธ 3 รูป; วันพฤหัสบดี 7 รูป; 1 รูปแทน 5 หน่วย","en":"Trees planted: Monday 2 symbols; Tuesday 5 symbols; Wednesday 3 symbols; Thursday 7 symbols; one symbol represents 5 units"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"sum","values":[10,25,15,35],"indices":[2,3]}},{"id":"th-p3-data-008","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"pictogram: combined total","difficulty":"intermediate","format":"mcq","stem":{"th":"วันพฤหัสบดีและวันจันทร์รวมกันมีจำนวนเท่าไร?","en":"What is the combined number for Thursday and Monday?"},"hint":{"th":"อ่านค่าของทั้งสองวันแล้วบวกกัน","en":"Read both values and add them."},"solution":{"th":"60 + 30 = 90","en":"60 + 30 = 90"},"options":[{"id":"120","label":"120"},{"id":"90","label":"90"},{"id":"80","label":"80"},{"id":"110","label":"110"}],"answer":"90","diagram":{"kind":"pictogram","title":{"th":"จำนวนขวดที่เก็บได้","en":"Bottles collected"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":3},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":6},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":4},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":6}],"scale":10,"alt":{"th":"จำนวนขวดที่เก็บได้: วันจันทร์ 3 รูป; วันอังคาร 6 รูป; วันพุธ 4 รูป; วันพฤหัสบดี 6 รูป; 1 รูปแทน 10 หน่วย","en":"Bottles collected: Monday 3 symbols; Tuesday 6 symbols; Wednesday 4 symbols; Thursday 6 symbols; one symbol represents 10 units"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"sum","values":[30,60,40,60],"indices":[3,0]}},{"id":"th-p3-data-009","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"pictogram: combined total","difficulty":"intermediate","format":"mcq","stem":{"th":"วันจันทร์และวันอังคารรวมกันมีจำนวนเท่าไร?","en":"What is the combined number for Monday and Tuesday?"},"hint":{"th":"อ่านค่าของทั้งสองวันแล้วบวกกัน","en":"Read both values and add them."},"solution":{"th":"8 + 14 = 22","en":"8 + 14 = 22"},"options":[{"id":"22","label":"22"},{"id":"20","label":"20"},{"id":"26","label":"26"},{"id":"28","label":"28"}],"answer":"22","diagram":{"kind":"pictogram","title":{"th":"จำนวนภาพที่วาด","en":"Pictures drawn"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":4},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":7},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":5},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":5}],"scale":2,"alt":{"th":"จำนวนภาพที่วาด: วันจันทร์ 4 รูป; วันอังคาร 7 รูป; วันพุธ 5 รูป; วันพฤหัสบดี 5 รูป; 1 รูปแทน 2 หน่วย","en":"Pictures drawn: Monday 4 symbols; Tuesday 7 symbols; Wednesday 5 symbols; Thursday 5 symbols; one symbol represents 2 units"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"sum","values":[8,14,10,10],"indices":[0,1]}},{"id":"th-p3-data-010","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"pictogram: combined total","difficulty":"intermediate","format":"mcq","stem":{"th":"วันอังคารและวันพุธรวมกันมีจำนวนเท่าไร?","en":"What is the combined number for Tuesday and Wednesday?"},"hint":{"th":"อ่านค่าของทั้งสองวันแล้วบวกกัน","en":"Read both values and add them."},"solution":{"th":"25 + 15 = 40","en":"25 + 15 = 40"},"options":[{"id":"35","label":"35"},{"id":"50","label":"50"},{"id":"55","label":"55"},{"id":"40","label":"40"}],"answer":"40","diagram":{"kind":"pictogram","title":{"th":"จำนวนสมุดที่ขาย","en":"Notebooks sold"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":2},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":5},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":3},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":7}],"scale":5,"alt":{"th":"จำนวนสมุดที่ขาย: วันจันทร์ 2 รูป; วันอังคาร 5 รูป; วันพุธ 3 รูป; วันพฤหัสบดี 7 รูป; 1 รูปแทน 5 หน่วย","en":"Notebooks sold: Monday 2 symbols; Tuesday 5 symbols; Wednesday 3 symbols; Thursday 7 symbols; one symbol represents 5 units"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"sum","values":[10,25,15,35],"indices":[1,2]}},{"id":"th-p3-data-011","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"pictogram: compare difference","difficulty":"intermediate","format":"mcq","stem":{"th":"จำนวนของวันพุธและวันพฤหัสบดีต่างกันเท่าไร?","en":"What is the difference between the numbers for Wednesday and Thursday?"},"hint":{"th":"นำจำนวนที่มากกว่าลบจำนวนที่น้อยกว่า","en":"Subtract the smaller number from the larger number."},"solution":{"th":"12 − 8 = 4","en":"12 − 8 = 4"},"options":[{"id":"8","label":"8"},{"id":"10","label":"10"},{"id":"4","label":"4"},{"id":"2","label":"2"}],"answer":"4","diagram":{"kind":"pictogram","title":{"th":"จำนวนหนังสือที่ยืม","en":"Books borrowed"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":3},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":6},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":4},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":6}],"scale":2,"alt":{"th":"จำนวนหนังสือที่ยืม: วันจันทร์ 3 รูป; วันอังคาร 6 รูป; วันพุธ 4 รูป; วันพฤหัสบดี 6 รูป; 1 รูปแทน 2 หน่วย","en":"Books borrowed: Monday 3 symbols; Tuesday 6 symbols; Wednesday 4 symbols; Thursday 6 symbols; one symbol represents 2 units"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"difference","values":[6,12,8,12],"indices":[2,3]}},{"id":"th-p3-data-012","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"pictogram: compare difference","difficulty":"intermediate","format":"mcq","stem":{"th":"จำนวนของวันพฤหัสบดีและวันจันทร์ต่างกันเท่าไร?","en":"What is the difference between the numbers for Thursday and Monday?"},"hint":{"th":"นำจำนวนที่มากกว่าลบจำนวนที่น้อยกว่า","en":"Subtract the smaller number from the larger number."},"solution":{"th":"25 − 20 = 5","en":"25 − 20 = 5"},"options":[{"id":"20","label":"20"},{"id":"5","label":"5"},{"id":"0","label":"0"},{"id":"15","label":"15"}],"answer":"5","diagram":{"kind":"pictogram","title":{"th":"จำนวนต้นไม้ที่ปลูก","en":"Trees planted"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":4},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":7},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":5},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":5}],"scale":5,"alt":{"th":"จำนวนต้นไม้ที่ปลูก: วันจันทร์ 4 รูป; วันอังคาร 7 รูป; วันพุธ 5 รูป; วันพฤหัสบดี 5 รูป; 1 รูปแทน 5 หน่วย","en":"Trees planted: Monday 4 symbols; Tuesday 7 symbols; Wednesday 5 symbols; Thursday 5 symbols; one symbol represents 5 units"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"difference","values":[20,35,25,25],"indices":[3,0]}},{"id":"th-p3-data-013","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"pictogram: compare difference","difficulty":"intermediate","format":"mcq","stem":{"th":"จำนวนของวันจันทร์และวันอังคารต่างกันเท่าไร?","en":"What is the difference between the numbers for Monday and Tuesday?"},"hint":{"th":"นำจำนวนที่มากกว่าลบจำนวนที่น้อยกว่า","en":"Subtract the smaller number from the larger number."},"solution":{"th":"50 − 20 = 30","en":"50 − 20 = 30"},"options":[{"id":"30","label":"30"},{"id":"20","label":"20"},{"id":"50","label":"50"},{"id":"60","label":"60"}],"answer":"30","diagram":{"kind":"pictogram","title":{"th":"จำนวนขวดที่เก็บได้","en":"Bottles collected"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":2},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":5},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":3},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":7}],"scale":10,"alt":{"th":"จำนวนขวดที่เก็บได้: วันจันทร์ 2 รูป; วันอังคาร 5 รูป; วันพุธ 3 รูป; วันพฤหัสบดี 7 รูป; 1 รูปแทน 10 หน่วย","en":"Bottles collected: Monday 2 symbols; Tuesday 5 symbols; Wednesday 3 symbols; Thursday 7 symbols; one symbol represents 10 units"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"difference","values":[20,50,30,70],"indices":[0,1]}},{"id":"th-p3-data-014","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"pictogram: compare difference","difficulty":"intermediate","format":"mcq","stem":{"th":"จำนวนของวันอังคารและวันพุธต่างกันเท่าไร?","en":"What is the difference between the numbers for Tuesday and Wednesday?"},"hint":{"th":"นำจำนวนที่มากกว่าลบจำนวนที่น้อยกว่า","en":"Subtract the smaller number from the larger number."},"solution":{"th":"12 − 8 = 4","en":"12 − 8 = 4"},"options":[{"id":"2","label":"2"},{"id":"8","label":"8"},{"id":"10","label":"10"},{"id":"4","label":"4"}],"answer":"4","diagram":{"kind":"pictogram","title":{"th":"จำนวนภาพที่วาด","en":"Pictures drawn"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":3},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":6},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":4},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":6}],"scale":2,"alt":{"th":"จำนวนภาพที่วาด: วันจันทร์ 3 รูป; วันอังคาร 6 รูป; วันพุธ 4 รูป; วันพฤหัสบดี 6 รูป; 1 รูปแทน 2 หน่วย","en":"Pictures drawn: Monday 3 symbols; Tuesday 6 symbols; Wednesday 4 symbols; Thursday 6 symbols; one symbol represents 2 units"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"difference","values":[6,12,8,12],"indices":[1,2]}},{"id":"th-p3-data-015","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"pictogram: compare difference","difficulty":"intermediate","format":"mcq","stem":{"th":"จำนวนของวันพุธและวันพฤหัสบดีต่างกันเท่าไร?","en":"What is the difference between the numbers for Wednesday and Thursday?"},"hint":{"th":"นำจำนวนที่มากกว่าลบจำนวนที่น้อยกว่า","en":"Subtract the smaller number from the larger number."},"solution":{"th":"25 − 25 = 0","en":"25 − 25 = 0"},"options":[{"id":"10","label":"10"},{"id":"15","label":"15"},{"id":"0","label":"0"},{"id":"5","label":"5"}],"answer":"0","diagram":{"kind":"pictogram","title":{"th":"จำนวนสมุดที่ขาย","en":"Notebooks sold"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":4},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":7},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":5},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":5}],"scale":5,"alt":{"th":"จำนวนสมุดที่ขาย: วันจันทร์ 4 รูป; วันอังคาร 7 รูป; วันพุธ 5 รูป; วันพฤหัสบดี 5 รูป; 1 รูปแทน 5 หน่วย","en":"Notebooks sold: Monday 4 symbols; Tuesday 7 symbols; Wednesday 5 symbols; Thursday 5 symbols; one symbol represents 5 units"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"difference","values":[20,35,25,25],"indices":[2,3]}},{"id":"th-p3-data-016","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"table: read value","difficulty":"basic","format":"mcq","stem":{"th":"จากตาราง วันจันทร์มีจำนวนเท่าไร?","en":"According to the table, what is the number for Monday?"},"hint":{"th":"อ่านค่าจากแถวของวันที่ถาม","en":"Read the value in the row for that day."},"solution":{"th":"อ่านจากแถววันจันทร์ ได้ 12","en":"The Monday row shows 12."},"options":[{"id":"18","label":"18"},{"id":"12","label":"12"},{"id":"10","label":"10"},{"id":"16","label":"16"}],"answer":"12","diagram":{"kind":"table","title":{"th":"จำนวนหนังสือที่ยืม","en":"Books borrowed"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":12},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":24},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":17},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":31}],"scale":1,"alt":{"th":"จำนวนหนังสือที่ยืม: วันจันทร์ 12; วันอังคาร 24; วันพุธ 17; วันพฤหัสบดี 31","en":"Books borrowed: Monday 12; Tuesday 24; Wednesday 17; Thursday 31"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"read","values":[12,24,17,31],"index":0}},{"id":"th-p3-data-017","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"table: read value","difficulty":"basic","format":"mcq","stem":{"th":"จากตาราง วันอังคารมีจำนวนเท่าไร?","en":"According to the table, what is the number for Tuesday?"},"hint":{"th":"อ่านค่าจากแถวของวันที่ถาม","en":"Read the value in the row for that day."},"solution":{"th":"อ่านจากแถววันอังคาร ได้ 26","en":"The Tuesday row shows 26."},"options":[{"id":"26","label":"26"},{"id":"24","label":"24"},{"id":"30","label":"30"},{"id":"32","label":"32"}],"answer":"26","diagram":{"kind":"table","title":{"th":"จำนวนต้นไม้ที่ปลูก","en":"Trees planted"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":15},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":26},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":21},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":34}],"scale":1,"alt":{"th":"จำนวนต้นไม้ที่ปลูก: วันจันทร์ 15; วันอังคาร 26; วันพุธ 21; วันพฤหัสบดี 34","en":"Trees planted: Monday 15; Tuesday 26; Wednesday 21; Thursday 34"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"read","values":[15,26,21,34],"index":1}},{"id":"th-p3-data-018","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"table: read value","difficulty":"basic","format":"mcq","stem":{"th":"จากตาราง วันพุธมีจำนวนเท่าไร?","en":"According to the table, what is the number for Wednesday?"},"hint":{"th":"อ่านค่าจากแถวของวันที่ถาม","en":"Read the value in the row for that day."},"solution":{"th":"อ่านจากแถววันพุธ ได้ 25","en":"The Wednesday row shows 25."},"options":[{"id":"23","label":"23"},{"id":"29","label":"29"},{"id":"31","label":"31"},{"id":"25","label":"25"}],"answer":"25","diagram":{"kind":"table","title":{"th":"จำนวนขวดที่เก็บได้","en":"Bottles collected"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":18},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":28},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":25},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":37}],"scale":1,"alt":{"th":"จำนวนขวดที่เก็บได้: วันจันทร์ 18; วันอังคาร 28; วันพุธ 25; วันพฤหัสบดี 37","en":"Bottles collected: Monday 18; Tuesday 28; Wednesday 25; Thursday 37"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"read","values":[18,28,25,37],"index":2}},{"id":"th-p3-data-019","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"table: read value","difficulty":"basic","format":"mcq","stem":{"th":"จากตาราง วันพฤหัสบดีมีจำนวนเท่าไร?","en":"According to the table, what is the number for Thursday?"},"hint":{"th":"อ่านค่าจากแถวของวันที่ถาม","en":"Read the value in the row for that day."},"solution":{"th":"อ่านจากแถววันพฤหัสบดี ได้ 40","en":"The Thursday row shows 40."},"options":[{"id":"44","label":"44"},{"id":"46","label":"46"},{"id":"40","label":"40"},{"id":"38","label":"38"}],"answer":"40","diagram":{"kind":"table","title":{"th":"จำนวนภาพที่วาด","en":"Pictures drawn"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":21},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":30},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":29},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":40}],"scale":1,"alt":{"th":"จำนวนภาพที่วาด: วันจันทร์ 21; วันอังคาร 30; วันพุธ 29; วันพฤหัสบดี 40","en":"Pictures drawn: Monday 21; Tuesday 30; Wednesday 29; Thursday 40"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"read","values":[21,30,29,40],"index":3}},{"id":"th-p3-data-020","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"table: read value","difficulty":"basic","format":"mcq","stem":{"th":"จากตาราง วันจันทร์มีจำนวนเท่าไร?","en":"According to the table, what is the number for Monday?"},"hint":{"th":"อ่านค่าจากแถวของวันที่ถาม","en":"Read the value in the row for that day."},"solution":{"th":"อ่านจากแถววันจันทร์ ได้ 24","en":"The Monday row shows 24."},"options":[{"id":"30","label":"30"},{"id":"24","label":"24"},{"id":"22","label":"22"},{"id":"28","label":"28"}],"answer":"24","diagram":{"kind":"table","title":{"th":"จำนวนสมุดที่ขาย","en":"Notebooks sold"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":24},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":32},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":33},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":43}],"scale":1,"alt":{"th":"จำนวนสมุดที่ขาย: วันจันทร์ 24; วันอังคาร 32; วันพุธ 33; วันพฤหัสบดี 43","en":"Notebooks sold: Monday 24; Tuesday 32; Wednesday 33; Thursday 43"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"read","values":[24,32,33,43],"index":0}},{"id":"th-p3-data-021","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"table: combined total","difficulty":"intermediate","format":"mcq","stem":{"th":"วันอังคารและวันพุธรวมกันมีจำนวนเท่าไร?","en":"What is the combined number for Tuesday and Wednesday?"},"hint":{"th":"อ่านค่าของทั้งสองวันแล้วบวกกัน","en":"Read both values and add them."},"solution":{"th":"28 + 25 = 53","en":"28 + 25 = 53"},"options":[{"id":"53","label":"53"},{"id":"51","label":"51"},{"id":"57","label":"57"},{"id":"59","label":"59"}],"answer":"53","diagram":{"kind":"table","title":{"th":"จำนวนหนังสือที่ยืม","en":"Books borrowed"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":18},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":28},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":25},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":37}],"scale":1,"alt":{"th":"จำนวนหนังสือที่ยืม: วันจันทร์ 18; วันอังคาร 28; วันพุธ 25; วันพฤหัสบดี 37","en":"Books borrowed: Monday 18; Tuesday 28; Wednesday 25; Thursday 37"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"sum","values":[18,28,25,37],"indices":[1,2]}},{"id":"th-p3-data-022","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"table: combined total","difficulty":"intermediate","format":"mcq","stem":{"th":"วันพุธและวันพฤหัสบดีรวมกันมีจำนวนเท่าไร?","en":"What is the combined number for Wednesday and Thursday?"},"hint":{"th":"อ่านค่าของทั้งสองวันแล้วบวกกัน","en":"Read both values and add them."},"solution":{"th":"29 + 40 = 69","en":"29 + 40 = 69"},"options":[{"id":"67","label":"67"},{"id":"73","label":"73"},{"id":"75","label":"75"},{"id":"69","label":"69"}],"answer":"69","diagram":{"kind":"table","title":{"th":"จำนวนต้นไม้ที่ปลูก","en":"Trees planted"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":21},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":30},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":29},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":40}],"scale":1,"alt":{"th":"จำนวนต้นไม้ที่ปลูก: วันจันทร์ 21; วันอังคาร 30; วันพุธ 29; วันพฤหัสบดี 40","en":"Trees planted: Monday 21; Tuesday 30; Wednesday 29; Thursday 40"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"sum","values":[21,30,29,40],"indices":[2,3]}},{"id":"th-p3-data-023","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"table: combined total","difficulty":"intermediate","format":"mcq","stem":{"th":"วันพฤหัสบดีและวันจันทร์รวมกันมีจำนวนเท่าไร?","en":"What is the combined number for Thursday and Monday?"},"hint":{"th":"อ่านค่าของทั้งสองวันแล้วบวกกัน","en":"Read both values and add them."},"solution":{"th":"43 + 24 = 67","en":"43 + 24 = 67"},"options":[{"id":"71","label":"71"},{"id":"73","label":"73"},{"id":"67","label":"67"},{"id":"65","label":"65"}],"answer":"67","diagram":{"kind":"table","title":{"th":"จำนวนขวดที่เก็บได้","en":"Bottles collected"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":24},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":32},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":33},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":43}],"scale":1,"alt":{"th":"จำนวนขวดที่เก็บได้: วันจันทร์ 24; วันอังคาร 32; วันพุธ 33; วันพฤหัสบดี 43","en":"Bottles collected: Monday 24; Tuesday 32; Wednesday 33; Thursday 43"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"sum","values":[24,32,33,43],"indices":[3,0]}},{"id":"th-p3-data-024","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"table: combined total","difficulty":"intermediate","format":"mcq","stem":{"th":"วันจันทร์และวันอังคารรวมกันมีจำนวนเท่าไร?","en":"What is the combined number for Monday and Tuesday?"},"hint":{"th":"อ่านค่าของทั้งสองวันแล้วบวกกัน","en":"Read both values and add them."},"solution":{"th":"27 + 34 = 61","en":"27 + 34 = 61"},"options":[{"id":"67","label":"67"},{"id":"61","label":"61"},{"id":"59","label":"59"},{"id":"65","label":"65"}],"answer":"61","diagram":{"kind":"table","title":{"th":"จำนวนภาพที่วาด","en":"Pictures drawn"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":27},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":34},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":37},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":46}],"scale":1,"alt":{"th":"จำนวนภาพที่วาด: วันจันทร์ 27; วันอังคาร 34; วันพุธ 37; วันพฤหัสบดี 46","en":"Pictures drawn: Monday 27; Tuesday 34; Wednesday 37; Thursday 46"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"sum","values":[27,34,37,46],"indices":[0,1]}},{"id":"th-p3-data-025","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"table: combined total","difficulty":"intermediate","format":"mcq","stem":{"th":"วันอังคารและวันพุธรวมกันมีจำนวนเท่าไร?","en":"What is the combined number for Tuesday and Wednesday?"},"hint":{"th":"อ่านค่าของทั้งสองวันแล้วบวกกัน","en":"Read both values and add them."},"solution":{"th":"36 + 41 = 77","en":"36 + 41 = 77"},"options":[{"id":"77","label":"77"},{"id":"75","label":"75"},{"id":"81","label":"81"},{"id":"83","label":"83"}],"answer":"77","diagram":{"kind":"table","title":{"th":"จำนวนสมุดที่ขาย","en":"Notebooks sold"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":30},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":36},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":41},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":49}],"scale":1,"alt":{"th":"จำนวนสมุดที่ขาย: วันจันทร์ 30; วันอังคาร 36; วันพุธ 41; วันพฤหัสบดี 49","en":"Notebooks sold: Monday 30; Tuesday 36; Wednesday 41; Thursday 49"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"sum","values":[30,36,41,49],"indices":[1,2]}},{"id":"th-p3-data-026","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"table: compare difference","difficulty":"intermediate","format":"mcq","stem":{"th":"จำนวนของวันพุธและวันพฤหัสบดีต่างกันเท่าไร?","en":"What is the difference between the numbers for Wednesday and Thursday?"},"hint":{"th":"นำจำนวนที่มากกว่าลบจำนวนที่น้อยกว่า","en":"Subtract the smaller number from the larger number."},"solution":{"th":"43 − 33 = 10","en":"43 − 33 = 10"},"options":[{"id":"8","label":"8"},{"id":"14","label":"14"},{"id":"16","label":"16"},{"id":"10","label":"10"}],"answer":"10","diagram":{"kind":"table","title":{"th":"จำนวนหนังสือที่ยืม","en":"Books borrowed"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":24},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":32},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":33},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":43}],"scale":1,"alt":{"th":"จำนวนหนังสือที่ยืม: วันจันทร์ 24; วันอังคาร 32; วันพุธ 33; วันพฤหัสบดี 43","en":"Books borrowed: Monday 24; Tuesday 32; Wednesday 33; Thursday 43"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"difference","values":[24,32,33,43],"indices":[2,3]}},{"id":"th-p3-data-027","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"table: compare difference","difficulty":"intermediate","format":"mcq","stem":{"th":"จำนวนของวันพฤหัสบดีและวันจันทร์ต่างกันเท่าไร?","en":"What is the difference between the numbers for Thursday and Monday?"},"hint":{"th":"นำจำนวนที่มากกว่าลบจำนวนที่น้อยกว่า","en":"Subtract the smaller number from the larger number."},"solution":{"th":"46 − 27 = 19","en":"46 − 27 = 19"},"options":[{"id":"23","label":"23"},{"id":"25","label":"25"},{"id":"19","label":"19"},{"id":"17","label":"17"}],"answer":"19","diagram":{"kind":"table","title":{"th":"จำนวนต้นไม้ที่ปลูก","en":"Trees planted"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":27},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":34},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":37},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":46}],"scale":1,"alt":{"th":"จำนวนต้นไม้ที่ปลูก: วันจันทร์ 27; วันอังคาร 34; วันพุธ 37; วันพฤหัสบดี 46","en":"Trees planted: Monday 27; Tuesday 34; Wednesday 37; Thursday 46"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"difference","values":[27,34,37,46],"indices":[3,0]}},{"id":"th-p3-data-028","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"table: compare difference","difficulty":"intermediate","format":"mcq","stem":{"th":"จำนวนของวันจันทร์และวันอังคารต่างกันเท่าไร?","en":"What is the difference between the numbers for Monday and Tuesday?"},"hint":{"th":"นำจำนวนที่มากกว่าลบจำนวนที่น้อยกว่า","en":"Subtract the smaller number from the larger number."},"solution":{"th":"36 − 30 = 6","en":"36 − 30 = 6"},"options":[{"id":"12","label":"12"},{"id":"6","label":"6"},{"id":"4","label":"4"},{"id":"10","label":"10"}],"answer":"6","diagram":{"kind":"table","title":{"th":"จำนวนขวดที่เก็บได้","en":"Bottles collected"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":30},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":36},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":41},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":49}],"scale":1,"alt":{"th":"จำนวนขวดที่เก็บได้: วันจันทร์ 30; วันอังคาร 36; วันพุธ 41; วันพฤหัสบดี 49","en":"Bottles collected: Monday 30; Tuesday 36; Wednesday 41; Thursday 49"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"difference","values":[30,36,41,49],"indices":[0,1]}},{"id":"th-p3-data-029","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"table: compare difference","difficulty":"intermediate","format":"mcq","stem":{"th":"จำนวนของวันอังคารและวันพุธต่างกันเท่าไร?","en":"What is the difference between the numbers for Tuesday and Wednesday?"},"hint":{"th":"นำจำนวนที่มากกว่าลบจำนวนที่น้อยกว่า","en":"Subtract the smaller number from the larger number."},"solution":{"th":"45 − 38 = 7","en":"45 − 38 = 7"},"options":[{"id":"7","label":"7"},{"id":"5","label":"5"},{"id":"11","label":"11"},{"id":"13","label":"13"}],"answer":"7","diagram":{"kind":"table","title":{"th":"จำนวนภาพที่วาด","en":"Pictures drawn"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":33},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":38},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":45},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":52}],"scale":1,"alt":{"th":"จำนวนภาพที่วาด: วันจันทร์ 33; วันอังคาร 38; วันพุธ 45; วันพฤหัสบดี 52","en":"Pictures drawn: Monday 33; Tuesday 38; Wednesday 45; Thursday 52"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"difference","values":[33,38,45,52],"indices":[1,2]}},{"id":"th-p3-data-030","edition":"th","grade":3,"regime":"2551/2560","category":"data","subskill":"table: compare difference","difficulty":"intermediate","format":"mcq","stem":{"th":"จำนวนของวันพุธและวันพฤหัสบดีต่างกันเท่าไร?","en":"What is the difference between the numbers for Wednesday and Thursday?"},"hint":{"th":"นำจำนวนที่มากกว่าลบจำนวนที่น้อยกว่า","en":"Subtract the smaller number from the larger number."},"solution":{"th":"55 − 49 = 6","en":"55 − 49 = 6"},"options":[{"id":"4","label":"4"},{"id":"10","label":"10"},{"id":"12","label":"12"},{"id":"6","label":"6"}],"answer":"6","diagram":{"kind":"table","title":{"th":"จำนวนสมุดที่ขาย","en":"Notebooks sold"},"rows":[{"label":{"th":"วันจันทร์","en":"Monday"},"count":36},{"label":{"th":"วันอังคาร","en":"Tuesday"},"count":40},{"label":{"th":"วันพุธ","en":"Wednesday"},"count":49},{"label":{"th":"วันพฤหัสบดี","en":"Thursday"},"count":55}],"scale":1,"alt":{"th":"จำนวนสมุดที่ขาย: วันจันทร์ 36; วันอังคาร 40; วันพุธ 49; วันพฤหัสบดี 55","en":"Notebooks sold: Monday 36; Tuesday 40; Wednesday 49; Thursday 55"}},"qaStatus":"draft","provenance":"Original Pocket LaoShi data interpretation item; independent review pending","calculation":{"op":"difference","values":[36,40,49,55],"indices":[2,3]}}]
+[
+  {
+    "id": "th-p3-data-001",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "pictogram: read value",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "จากแผนภูมิรูปภาพ วันจันทร์มีจำนวนเท่าไร?",
+      "en": "According to the pictogram, what is the number for Monday?"
+    },
+    "hint": {
+      "th": "นับรูปสัญลักษณ์ในแถวที่ถาม แล้วคูณด้วยค่าของหนึ่งรูป",
+      "en": "Count the symbols in the requested row and multiply by the value of one symbol."
+    },
+    "solution": {
+      "th": "วันจันทร์: 2 × 2 = 4",
+      "en": "Monday: 2 × 2 = 4"
+    },
+    "options": [
+      {
+        "id": "4",
+        "label": "4"
+      },
+      {
+        "id": "2",
+        "label": "2"
+      },
+      {
+        "id": "8",
+        "label": "8"
+      },
+      {
+        "id": "10",
+        "label": "10"
+      }
+    ],
+    "answer": "4",
+    "diagram": {
+      "kind": "pictogram",
+      "title": {
+        "th": "จำนวนหนังสือที่ยืม",
+        "en": "Books borrowed"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 2
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 5
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 3
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 7
+        }
+      ],
+      "scale": 2,
+      "alt": {
+        "th": "จำนวนหนังสือที่ยืม: วันจันทร์ 2 รูป; วันอังคาร 5 รูป; วันพุธ 3 รูป; วันพฤหัสบดี 7 รูป; 1 รูปแทน 2 หน่วย",
+        "en": "Books borrowed: Monday 2 symbols; Tuesday 5 symbols; Wednesday 3 symbols; Thursday 7 symbols; one symbol represents 2 units"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "read",
+      "values": [
+        4,
+        10,
+        6,
+        14
+      ],
+      "index": 0
+    }
+  },
+  {
+    "id": "th-p3-data-002",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "pictogram: read value",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "จากแผนภูมิรูปภาพ วันอังคารมีจำนวนเท่าไร?",
+      "en": "According to the pictogram, what is the number for Tuesday?"
+    },
+    "hint": {
+      "th": "นับรูปสัญลักษณ์ในแถวที่ถาม แล้วคูณด้วยค่าของหนึ่งรูป",
+      "en": "Count the symbols in the requested row and multiply by the value of one symbol."
+    },
+    "solution": {
+      "th": "วันอังคาร: 6 × 5 = 30",
+      "en": "Tuesday: 6 × 5 = 30"
+    },
+    "options": [
+      {
+        "id": "25",
+        "label": "25"
+      },
+      {
+        "id": "40",
+        "label": "40"
+      },
+      {
+        "id": "45",
+        "label": "45"
+      },
+      {
+        "id": "30",
+        "label": "30"
+      }
+    ],
+    "answer": "30",
+    "diagram": {
+      "kind": "pictogram",
+      "title": {
+        "th": "จำนวนต้นไม้ที่ปลูก",
+        "en": "Trees planted"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 3
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 6
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 4
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 6
+        }
+      ],
+      "scale": 5,
+      "alt": {
+        "th": "จำนวนต้นไม้ที่ปลูก: วันจันทร์ 3 รูป; วันอังคาร 6 รูป; วันพุธ 4 รูป; วันพฤหัสบดี 6 รูป; 1 รูปแทน 5 หน่วย",
+        "en": "Trees planted: Monday 3 symbols; Tuesday 6 symbols; Wednesday 4 symbols; Thursday 6 symbols; one symbol represents 5 units"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "read",
+      "values": [
+        15,
+        30,
+        20,
+        30
+      ],
+      "index": 1
+    }
+  },
+  {
+    "id": "th-p3-data-003",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "pictogram: read value",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "จากแผนภูมิรูปภาพ วันพุธมีจำนวนเท่าไร?",
+      "en": "According to the pictogram, what is the number for Wednesday?"
+    },
+    "hint": {
+      "th": "นับรูปสัญลักษณ์ในแถวที่ถาม แล้วคูณด้วยค่าของหนึ่งรูป",
+      "en": "Count the symbols in the requested row and multiply by the value of one symbol."
+    },
+    "solution": {
+      "th": "วันพุธ: 5 × 10 = 50",
+      "en": "Wednesday: 5 × 10 = 50"
+    },
+    "options": [
+      {
+        "id": "70",
+        "label": "70"
+      },
+      {
+        "id": "80",
+        "label": "80"
+      },
+      {
+        "id": "50",
+        "label": "50"
+      },
+      {
+        "id": "40",
+        "label": "40"
+      }
+    ],
+    "answer": "50",
+    "diagram": {
+      "kind": "pictogram",
+      "title": {
+        "th": "จำนวนขวดที่นำมารีไซเคิล",
+        "en": "Bottles recycled"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 4
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 7
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 5
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 5
+        }
+      ],
+      "scale": 10,
+      "alt": {
+        "th": "จำนวนขวดที่นำมารีไซเคิล: วันจันทร์ 4 รูป; วันอังคาร 7 รูป; วันพุธ 5 รูป; วันพฤหัสบดี 5 รูป; 1 รูปแทน 10 หน่วย",
+        "en": "Bottles recycled: Monday 4 symbols; Tuesday 7 symbols; Wednesday 5 symbols; Thursday 5 symbols; one symbol represents 10 units"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "read",
+      "values": [
+        40,
+        70,
+        50,
+        50
+      ],
+      "index": 2
+    }
+  },
+  {
+    "id": "th-p3-data-004",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "pictogram: read value",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "จากแผนภูมิรูปภาพ วันพฤหัสบดีมีจำนวนเท่าไร?",
+      "en": "According to the pictogram, what is the number for Thursday?"
+    },
+    "hint": {
+      "th": "นับรูปสัญลักษณ์ในแถวที่ถาม แล้วคูณด้วยค่าของหนึ่งรูป",
+      "en": "Count the symbols in the requested row and multiply by the value of one symbol."
+    },
+    "solution": {
+      "th": "วันพฤหัสบดี: 7 × 2 = 14",
+      "en": "Thursday: 7 × 2 = 14"
+    },
+    "options": [
+      {
+        "id": "20",
+        "label": "20"
+      },
+      {
+        "id": "14",
+        "label": "14"
+      },
+      {
+        "id": "12",
+        "label": "12"
+      },
+      {
+        "id": "18",
+        "label": "18"
+      }
+    ],
+    "answer": "14",
+    "diagram": {
+      "kind": "pictogram",
+      "title": {
+        "th": "จำนวนภาพที่วาด",
+        "en": "Pictures drawn"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 2
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 5
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 3
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 7
+        }
+      ],
+      "scale": 2,
+      "alt": {
+        "th": "จำนวนภาพที่วาด: วันจันทร์ 2 รูป; วันอังคาร 5 รูป; วันพุธ 3 รูป; วันพฤหัสบดี 7 รูป; 1 รูปแทน 2 หน่วย",
+        "en": "Pictures drawn: Monday 2 symbols; Tuesday 5 symbols; Wednesday 3 symbols; Thursday 7 symbols; one symbol represents 2 units"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "read",
+      "values": [
+        4,
+        10,
+        6,
+        14
+      ],
+      "index": 3
+    }
+  },
+  {
+    "id": "th-p3-data-005",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "pictogram: read value",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "จากแผนภูมิรูปภาพ วันจันทร์มีจำนวนเท่าไร?",
+      "en": "According to the pictogram, what is the number for Monday?"
+    },
+    "hint": {
+      "th": "นับรูปสัญลักษณ์ในแถวที่ถาม แล้วคูณด้วยค่าของหนึ่งรูป",
+      "en": "Count the symbols in the requested row and multiply by the value of one symbol."
+    },
+    "solution": {
+      "th": "วันจันทร์: 3 × 5 = 15",
+      "en": "Monday: 3 × 5 = 15"
+    },
+    "options": [
+      {
+        "id": "15",
+        "label": "15"
+      },
+      {
+        "id": "10",
+        "label": "10"
+      },
+      {
+        "id": "25",
+        "label": "25"
+      },
+      {
+        "id": "30",
+        "label": "30"
+      }
+    ],
+    "answer": "15",
+    "diagram": {
+      "kind": "pictogram",
+      "title": {
+        "th": "จำนวนลูกบอลที่นับได้",
+        "en": "Balls counted"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 3
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 6
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 4
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 6
+        }
+      ],
+      "scale": 5,
+      "alt": {
+        "th": "จำนวนลูกบอลที่นับได้: วันจันทร์ 3 รูป; วันอังคาร 6 รูป; วันพุธ 4 รูป; วันพฤหัสบดี 6 รูป; 1 รูปแทน 5 หน่วย",
+        "en": "Balls counted: Monday 3 symbols; Tuesday 6 symbols; Wednesday 4 symbols; Thursday 6 symbols; one symbol represents 5 units"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "read",
+      "values": [
+        15,
+        30,
+        20,
+        30
+      ],
+      "index": 0
+    }
+  },
+  {
+    "id": "th-p3-data-006",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "pictogram: combined total",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "วันอังคารและวันพุธรวมกันมีจำนวนเท่าไร?",
+      "en": "What is the combined number for Tuesday and Wednesday?"
+    },
+    "hint": {
+      "th": "อ่านค่าของทั้งสองวันแล้วบวกกัน",
+      "en": "Read both values and add them."
+    },
+    "solution": {
+      "th": "14 + 10 = 24",
+      "en": "14 + 10 = 24"
+    },
+    "options": [
+      {
+        "id": "22",
+        "label": "22"
+      },
+      {
+        "id": "28",
+        "label": "28"
+      },
+      {
+        "id": "30",
+        "label": "30"
+      },
+      {
+        "id": "24",
+        "label": "24"
+      }
+    ],
+    "answer": "24",
+    "diagram": {
+      "kind": "pictogram",
+      "title": {
+        "th": "จำนวนหนังสือที่ยืม",
+        "en": "Books borrowed"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 4
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 7
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 5
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 5
+        }
+      ],
+      "scale": 2,
+      "alt": {
+        "th": "จำนวนหนังสือที่ยืม: วันจันทร์ 4 รูป; วันอังคาร 7 รูป; วันพุธ 5 รูป; วันพฤหัสบดี 5 รูป; 1 รูปแทน 2 หน่วย",
+        "en": "Books borrowed: Monday 4 symbols; Tuesday 7 symbols; Wednesday 5 symbols; Thursday 5 symbols; one symbol represents 2 units"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "sum",
+      "values": [
+        8,
+        14,
+        10,
+        10
+      ],
+      "indices": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "th-p3-data-007",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "pictogram: combined total",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "วันพุธและวันพฤหัสบดีรวมกันมีจำนวนเท่าไร?",
+      "en": "What is the combined number for Wednesday and Thursday?"
+    },
+    "hint": {
+      "th": "อ่านค่าของทั้งสองวันแล้วบวกกัน",
+      "en": "Read both values and add them."
+    },
+    "solution": {
+      "th": "15 + 35 = 50",
+      "en": "15 + 35 = 50"
+    },
+    "options": [
+      {
+        "id": "60",
+        "label": "60"
+      },
+      {
+        "id": "65",
+        "label": "65"
+      },
+      {
+        "id": "50",
+        "label": "50"
+      },
+      {
+        "id": "45",
+        "label": "45"
+      }
+    ],
+    "answer": "50",
+    "diagram": {
+      "kind": "pictogram",
+      "title": {
+        "th": "จำนวนต้นไม้ที่ปลูก",
+        "en": "Trees planted"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 2
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 5
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 3
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 7
+        }
+      ],
+      "scale": 5,
+      "alt": {
+        "th": "จำนวนต้นไม้ที่ปลูก: วันจันทร์ 2 รูป; วันอังคาร 5 รูป; วันพุธ 3 รูป; วันพฤหัสบดี 7 รูป; 1 รูปแทน 5 หน่วย",
+        "en": "Trees planted: Monday 2 symbols; Tuesday 5 symbols; Wednesday 3 symbols; Thursday 7 symbols; one symbol represents 5 units"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "sum",
+      "values": [
+        10,
+        25,
+        15,
+        35
+      ],
+      "indices": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "id": "th-p3-data-008",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "pictogram: combined total",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "วันพฤหัสบดีและวันจันทร์รวมกันมีจำนวนเท่าไร?",
+      "en": "What is the combined number for Thursday and Monday?"
+    },
+    "hint": {
+      "th": "อ่านค่าของทั้งสองวันแล้วบวกกัน",
+      "en": "Read both values and add them."
+    },
+    "solution": {
+      "th": "60 + 30 = 90",
+      "en": "60 + 30 = 90"
+    },
+    "options": [
+      {
+        "id": "120",
+        "label": "120"
+      },
+      {
+        "id": "90",
+        "label": "90"
+      },
+      {
+        "id": "80",
+        "label": "80"
+      },
+      {
+        "id": "110",
+        "label": "110"
+      }
+    ],
+    "answer": "90",
+    "diagram": {
+      "kind": "pictogram",
+      "title": {
+        "th": "จำนวนขวดที่นำมารีไซเคิล",
+        "en": "Bottles recycled"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 3
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 6
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 4
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 6
+        }
+      ],
+      "scale": 10,
+      "alt": {
+        "th": "จำนวนขวดที่นำมารีไซเคิล: วันจันทร์ 3 รูป; วันอังคาร 6 รูป; วันพุธ 4 รูป; วันพฤหัสบดี 6 รูป; 1 รูปแทน 10 หน่วย",
+        "en": "Bottles recycled: Monday 3 symbols; Tuesday 6 symbols; Wednesday 4 symbols; Thursday 6 symbols; one symbol represents 10 units"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "sum",
+      "values": [
+        30,
+        60,
+        40,
+        60
+      ],
+      "indices": [
+        3,
+        0
+      ]
+    }
+  },
+  {
+    "id": "th-p3-data-009",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "pictogram: combined total",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "วันจันทร์และวันอังคารรวมกันมีจำนวนเท่าไร?",
+      "en": "What is the combined number for Monday and Tuesday?"
+    },
+    "hint": {
+      "th": "อ่านค่าของทั้งสองวันแล้วบวกกัน",
+      "en": "Read both values and add them."
+    },
+    "solution": {
+      "th": "8 + 14 = 22",
+      "en": "8 + 14 = 22"
+    },
+    "options": [
+      {
+        "id": "22",
+        "label": "22"
+      },
+      {
+        "id": "20",
+        "label": "20"
+      },
+      {
+        "id": "26",
+        "label": "26"
+      },
+      {
+        "id": "28",
+        "label": "28"
+      }
+    ],
+    "answer": "22",
+    "diagram": {
+      "kind": "pictogram",
+      "title": {
+        "th": "จำนวนภาพที่วาด",
+        "en": "Pictures drawn"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 4
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 7
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 5
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 5
+        }
+      ],
+      "scale": 2,
+      "alt": {
+        "th": "จำนวนภาพที่วาด: วันจันทร์ 4 รูป; วันอังคาร 7 รูป; วันพุธ 5 รูป; วันพฤหัสบดี 5 รูป; 1 รูปแทน 2 หน่วย",
+        "en": "Pictures drawn: Monday 4 symbols; Tuesday 7 symbols; Wednesday 5 symbols; Thursday 5 symbols; one symbol represents 2 units"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "sum",
+      "values": [
+        8,
+        14,
+        10,
+        10
+      ],
+      "indices": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "th-p3-data-010",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "pictogram: combined total",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "วันอังคารและวันพุธรวมกันมีจำนวนเท่าไร?",
+      "en": "What is the combined number for Tuesday and Wednesday?"
+    },
+    "hint": {
+      "th": "อ่านค่าของทั้งสองวันแล้วบวกกัน",
+      "en": "Read both values and add them."
+    },
+    "solution": {
+      "th": "25 + 15 = 40",
+      "en": "25 + 15 = 40"
+    },
+    "options": [
+      {
+        "id": "35",
+        "label": "35"
+      },
+      {
+        "id": "50",
+        "label": "50"
+      },
+      {
+        "id": "55",
+        "label": "55"
+      },
+      {
+        "id": "40",
+        "label": "40"
+      }
+    ],
+    "answer": "40",
+    "diagram": {
+      "kind": "pictogram",
+      "title": {
+        "th": "จำนวนลูกบอลที่นับได้",
+        "en": "Balls counted"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 2
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 5
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 3
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 7
+        }
+      ],
+      "scale": 5,
+      "alt": {
+        "th": "จำนวนลูกบอลที่นับได้: วันจันทร์ 2 รูป; วันอังคาร 5 รูป; วันพุธ 3 รูป; วันพฤหัสบดี 7 รูป; 1 รูปแทน 5 หน่วย",
+        "en": "Balls counted: Monday 2 symbols; Tuesday 5 symbols; Wednesday 3 symbols; Thursday 7 symbols; one symbol represents 5 units"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "sum",
+      "values": [
+        10,
+        25,
+        15,
+        35
+      ],
+      "indices": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "th-p3-data-011",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "pictogram: compare difference",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "จำนวนของวันพุธและวันพฤหัสบดีต่างกันเท่าไร?",
+      "en": "What is the difference between the numbers for Wednesday and Thursday?"
+    },
+    "hint": {
+      "th": "นำจำนวนที่มากกว่าลบจำนวนที่น้อยกว่า",
+      "en": "Subtract the smaller number from the larger number."
+    },
+    "solution": {
+      "th": "12 − 8 = 4",
+      "en": "12 − 8 = 4"
+    },
+    "options": [
+      {
+        "id": "8",
+        "label": "8"
+      },
+      {
+        "id": "10",
+        "label": "10"
+      },
+      {
+        "id": "4",
+        "label": "4"
+      },
+      {
+        "id": "2",
+        "label": "2"
+      }
+    ],
+    "answer": "4",
+    "diagram": {
+      "kind": "pictogram",
+      "title": {
+        "th": "จำนวนหนังสือที่ยืม",
+        "en": "Books borrowed"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 3
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 6
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 4
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 6
+        }
+      ],
+      "scale": 2,
+      "alt": {
+        "th": "จำนวนหนังสือที่ยืม: วันจันทร์ 3 รูป; วันอังคาร 6 รูป; วันพุธ 4 รูป; วันพฤหัสบดี 6 รูป; 1 รูปแทน 2 หน่วย",
+        "en": "Books borrowed: Monday 3 symbols; Tuesday 6 symbols; Wednesday 4 symbols; Thursday 6 symbols; one symbol represents 2 units"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "difference",
+      "values": [
+        6,
+        12,
+        8,
+        12
+      ],
+      "indices": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "id": "th-p3-data-012",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "pictogram: compare difference",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "จำนวนของวันพฤหัสบดีและวันจันทร์ต่างกันเท่าไร?",
+      "en": "What is the difference between the numbers for Thursday and Monday?"
+    },
+    "hint": {
+      "th": "นำจำนวนที่มากกว่าลบจำนวนที่น้อยกว่า",
+      "en": "Subtract the smaller number from the larger number."
+    },
+    "solution": {
+      "th": "25 − 20 = 5",
+      "en": "25 − 20 = 5"
+    },
+    "options": [
+      {
+        "id": "20",
+        "label": "20"
+      },
+      {
+        "id": "5",
+        "label": "5"
+      },
+      {
+        "id": "0",
+        "label": "0"
+      },
+      {
+        "id": "15",
+        "label": "15"
+      }
+    ],
+    "answer": "5",
+    "diagram": {
+      "kind": "pictogram",
+      "title": {
+        "th": "จำนวนต้นไม้ที่ปลูก",
+        "en": "Trees planted"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 4
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 7
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 5
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 5
+        }
+      ],
+      "scale": 5,
+      "alt": {
+        "th": "จำนวนต้นไม้ที่ปลูก: วันจันทร์ 4 รูป; วันอังคาร 7 รูป; วันพุธ 5 รูป; วันพฤหัสบดี 5 รูป; 1 รูปแทน 5 หน่วย",
+        "en": "Trees planted: Monday 4 symbols; Tuesday 7 symbols; Wednesday 5 symbols; Thursday 5 symbols; one symbol represents 5 units"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "difference",
+      "values": [
+        20,
+        35,
+        25,
+        25
+      ],
+      "indices": [
+        3,
+        0
+      ]
+    }
+  },
+  {
+    "id": "th-p3-data-013",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "pictogram: compare difference",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "จำนวนของวันจันทร์และวันอังคารต่างกันเท่าไร?",
+      "en": "What is the difference between the numbers for Monday and Tuesday?"
+    },
+    "hint": {
+      "th": "นำจำนวนที่มากกว่าลบจำนวนที่น้อยกว่า",
+      "en": "Subtract the smaller number from the larger number."
+    },
+    "solution": {
+      "th": "50 − 20 = 30",
+      "en": "50 − 20 = 30"
+    },
+    "options": [
+      {
+        "id": "30",
+        "label": "30"
+      },
+      {
+        "id": "20",
+        "label": "20"
+      },
+      {
+        "id": "50",
+        "label": "50"
+      },
+      {
+        "id": "60",
+        "label": "60"
+      }
+    ],
+    "answer": "30",
+    "diagram": {
+      "kind": "pictogram",
+      "title": {
+        "th": "จำนวนขวดที่นำมารีไซเคิล",
+        "en": "Bottles recycled"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 2
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 5
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 3
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 7
+        }
+      ],
+      "scale": 10,
+      "alt": {
+        "th": "จำนวนขวดที่นำมารีไซเคิล: วันจันทร์ 2 รูป; วันอังคาร 5 รูป; วันพุธ 3 รูป; วันพฤหัสบดี 7 รูป; 1 รูปแทน 10 หน่วย",
+        "en": "Bottles recycled: Monday 2 symbols; Tuesday 5 symbols; Wednesday 3 symbols; Thursday 7 symbols; one symbol represents 10 units"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "difference",
+      "values": [
+        20,
+        50,
+        30,
+        70
+      ],
+      "indices": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "th-p3-data-014",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "pictogram: compare difference",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "จำนวนของวันอังคารและวันพุธต่างกันเท่าไร?",
+      "en": "What is the difference between the numbers for Tuesday and Wednesday?"
+    },
+    "hint": {
+      "th": "นำจำนวนที่มากกว่าลบจำนวนที่น้อยกว่า",
+      "en": "Subtract the smaller number from the larger number."
+    },
+    "solution": {
+      "th": "12 − 8 = 4",
+      "en": "12 − 8 = 4"
+    },
+    "options": [
+      {
+        "id": "2",
+        "label": "2"
+      },
+      {
+        "id": "8",
+        "label": "8"
+      },
+      {
+        "id": "10",
+        "label": "10"
+      },
+      {
+        "id": "4",
+        "label": "4"
+      }
+    ],
+    "answer": "4",
+    "diagram": {
+      "kind": "pictogram",
+      "title": {
+        "th": "จำนวนภาพที่วาด",
+        "en": "Pictures drawn"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 3
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 6
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 4
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 6
+        }
+      ],
+      "scale": 2,
+      "alt": {
+        "th": "จำนวนภาพที่วาด: วันจันทร์ 3 รูป; วันอังคาร 6 รูป; วันพุธ 4 รูป; วันพฤหัสบดี 6 รูป; 1 รูปแทน 2 หน่วย",
+        "en": "Pictures drawn: Monday 3 symbols; Tuesday 6 symbols; Wednesday 4 symbols; Thursday 6 symbols; one symbol represents 2 units"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "difference",
+      "values": [
+        6,
+        12,
+        8,
+        12
+      ],
+      "indices": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "th-p3-data-015",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "pictogram: compare difference",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "จำนวนของวันพุธและวันพฤหัสบดีต่างกันเท่าไร?",
+      "en": "What is the difference between the numbers for Wednesday and Thursday?"
+    },
+    "hint": {
+      "th": "นำจำนวนที่มากกว่าลบจำนวนที่น้อยกว่า",
+      "en": "Subtract the smaller number from the larger number."
+    },
+    "solution": {
+      "th": "25 − 25 = 0",
+      "en": "25 − 25 = 0"
+    },
+    "options": [
+      {
+        "id": "10",
+        "label": "10"
+      },
+      {
+        "id": "15",
+        "label": "15"
+      },
+      {
+        "id": "0",
+        "label": "0"
+      },
+      {
+        "id": "5",
+        "label": "5"
+      }
+    ],
+    "answer": "0",
+    "diagram": {
+      "kind": "pictogram",
+      "title": {
+        "th": "จำนวนลูกบอลที่นับได้",
+        "en": "Balls counted"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 4
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 7
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 5
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 5
+        }
+      ],
+      "scale": 5,
+      "alt": {
+        "th": "จำนวนลูกบอลที่นับได้: วันจันทร์ 4 รูป; วันอังคาร 7 รูป; วันพุธ 5 รูป; วันพฤหัสบดี 5 รูป; 1 รูปแทน 5 หน่วย",
+        "en": "Balls counted: Monday 4 symbols; Tuesday 7 symbols; Wednesday 5 symbols; Thursday 5 symbols; one symbol represents 5 units"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "difference",
+      "values": [
+        20,
+        35,
+        25,
+        25
+      ],
+      "indices": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "id": "th-p3-data-016",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "table: read value",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "จากตาราง วันจันทร์มีจำนวนเท่าไร?",
+      "en": "According to the table, what is the number for Monday?"
+    },
+    "hint": {
+      "th": "อ่านค่าจากแถวของวันที่ถาม",
+      "en": "Read the value in the row for that day."
+    },
+    "solution": {
+      "th": "อ่านจากแถววันจันทร์ ได้ 12",
+      "en": "The Monday row shows 12."
+    },
+    "options": [
+      {
+        "id": "18",
+        "label": "18"
+      },
+      {
+        "id": "12",
+        "label": "12"
+      },
+      {
+        "id": "10",
+        "label": "10"
+      },
+      {
+        "id": "16",
+        "label": "16"
+      }
+    ],
+    "answer": "12",
+    "diagram": {
+      "kind": "table",
+      "title": {
+        "th": "จำนวนหนังสือที่ยืม",
+        "en": "Books borrowed"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 12
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 24
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 17
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 31
+        }
+      ],
+      "scale": 1,
+      "alt": {
+        "th": "จำนวนหนังสือที่ยืม: วันจันทร์ 12; วันอังคาร 24; วันพุธ 17; วันพฤหัสบดี 31",
+        "en": "Books borrowed: Monday 12; Tuesday 24; Wednesday 17; Thursday 31"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "read",
+      "values": [
+        12,
+        24,
+        17,
+        31
+      ],
+      "index": 0
+    }
+  },
+  {
+    "id": "th-p3-data-017",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "table: read value",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "จากตาราง วันอังคารมีจำนวนเท่าไร?",
+      "en": "According to the table, what is the number for Tuesday?"
+    },
+    "hint": {
+      "th": "อ่านค่าจากแถวของวันที่ถาม",
+      "en": "Read the value in the row for that day."
+    },
+    "solution": {
+      "th": "อ่านจากแถววันอังคาร ได้ 26",
+      "en": "The Tuesday row shows 26."
+    },
+    "options": [
+      {
+        "id": "26",
+        "label": "26"
+      },
+      {
+        "id": "24",
+        "label": "24"
+      },
+      {
+        "id": "30",
+        "label": "30"
+      },
+      {
+        "id": "32",
+        "label": "32"
+      }
+    ],
+    "answer": "26",
+    "diagram": {
+      "kind": "table",
+      "title": {
+        "th": "จำนวนต้นไม้ที่ปลูก",
+        "en": "Trees planted"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 15
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 26
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 21
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 34
+        }
+      ],
+      "scale": 1,
+      "alt": {
+        "th": "จำนวนต้นไม้ที่ปลูก: วันจันทร์ 15; วันอังคาร 26; วันพุธ 21; วันพฤหัสบดี 34",
+        "en": "Trees planted: Monday 15; Tuesday 26; Wednesday 21; Thursday 34"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "read",
+      "values": [
+        15,
+        26,
+        21,
+        34
+      ],
+      "index": 1
+    }
+  },
+  {
+    "id": "th-p3-data-018",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "table: read value",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "จากตาราง วันพุธมีจำนวนเท่าไร?",
+      "en": "According to the table, what is the number for Wednesday?"
+    },
+    "hint": {
+      "th": "อ่านค่าจากแถวของวันที่ถาม",
+      "en": "Read the value in the row for that day."
+    },
+    "solution": {
+      "th": "อ่านจากแถววันพุธ ได้ 25",
+      "en": "The Wednesday row shows 25."
+    },
+    "options": [
+      {
+        "id": "23",
+        "label": "23"
+      },
+      {
+        "id": "29",
+        "label": "29"
+      },
+      {
+        "id": "31",
+        "label": "31"
+      },
+      {
+        "id": "25",
+        "label": "25"
+      }
+    ],
+    "answer": "25",
+    "diagram": {
+      "kind": "table",
+      "title": {
+        "th": "จำนวนขวดที่นำมารีไซเคิล",
+        "en": "Bottles recycled"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 18
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 28
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 25
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 37
+        }
+      ],
+      "scale": 1,
+      "alt": {
+        "th": "จำนวนขวดที่นำมารีไซเคิล: วันจันทร์ 18; วันอังคาร 28; วันพุธ 25; วันพฤหัสบดี 37",
+        "en": "Bottles recycled: Monday 18; Tuesday 28; Wednesday 25; Thursday 37"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "read",
+      "values": [
+        18,
+        28,
+        25,
+        37
+      ],
+      "index": 2
+    }
+  },
+  {
+    "id": "th-p3-data-019",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "table: read value",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "จากตาราง วันพฤหัสบดีมีจำนวนเท่าไร?",
+      "en": "According to the table, what is the number for Thursday?"
+    },
+    "hint": {
+      "th": "อ่านค่าจากแถวของวันที่ถาม",
+      "en": "Read the value in the row for that day."
+    },
+    "solution": {
+      "th": "อ่านจากแถววันพฤหัสบดี ได้ 40",
+      "en": "The Thursday row shows 40."
+    },
+    "options": [
+      {
+        "id": "44",
+        "label": "44"
+      },
+      {
+        "id": "46",
+        "label": "46"
+      },
+      {
+        "id": "40",
+        "label": "40"
+      },
+      {
+        "id": "38",
+        "label": "38"
+      }
+    ],
+    "answer": "40",
+    "diagram": {
+      "kind": "table",
+      "title": {
+        "th": "จำนวนภาพที่วาด",
+        "en": "Pictures drawn"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 21
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 30
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 29
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 40
+        }
+      ],
+      "scale": 1,
+      "alt": {
+        "th": "จำนวนภาพที่วาด: วันจันทร์ 21; วันอังคาร 30; วันพุธ 29; วันพฤหัสบดี 40",
+        "en": "Pictures drawn: Monday 21; Tuesday 30; Wednesday 29; Thursday 40"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "read",
+      "values": [
+        21,
+        30,
+        29,
+        40
+      ],
+      "index": 3
+    }
+  },
+  {
+    "id": "th-p3-data-020",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "table: read value",
+    "difficulty": "basic",
+    "format": "mcq",
+    "stem": {
+      "th": "จากตาราง วันจันทร์มีจำนวนเท่าไร?",
+      "en": "According to the table, what is the number for Monday?"
+    },
+    "hint": {
+      "th": "อ่านค่าจากแถวของวันที่ถาม",
+      "en": "Read the value in the row for that day."
+    },
+    "solution": {
+      "th": "อ่านจากแถววันจันทร์ ได้ 24",
+      "en": "The Monday row shows 24."
+    },
+    "options": [
+      {
+        "id": "30",
+        "label": "30"
+      },
+      {
+        "id": "24",
+        "label": "24"
+      },
+      {
+        "id": "22",
+        "label": "22"
+      },
+      {
+        "id": "28",
+        "label": "28"
+      }
+    ],
+    "answer": "24",
+    "diagram": {
+      "kind": "table",
+      "title": {
+        "th": "จำนวนลูกบอลที่นับได้",
+        "en": "Balls counted"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 24
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 32
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 33
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 43
+        }
+      ],
+      "scale": 1,
+      "alt": {
+        "th": "จำนวนลูกบอลที่นับได้: วันจันทร์ 24; วันอังคาร 32; วันพุธ 33; วันพฤหัสบดี 43",
+        "en": "Balls counted: Monday 24; Tuesday 32; Wednesday 33; Thursday 43"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "read",
+      "values": [
+        24,
+        32,
+        33,
+        43
+      ],
+      "index": 0
+    }
+  },
+  {
+    "id": "th-p3-data-021",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "table: combined total",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "วันอังคารและวันพุธรวมกันมีจำนวนเท่าไร?",
+      "en": "What is the combined number for Tuesday and Wednesday?"
+    },
+    "hint": {
+      "th": "อ่านค่าของทั้งสองวันแล้วบวกกัน",
+      "en": "Read both values and add them."
+    },
+    "solution": {
+      "th": "28 + 25 = 53",
+      "en": "28 + 25 = 53"
+    },
+    "options": [
+      {
+        "id": "53",
+        "label": "53"
+      },
+      {
+        "id": "51",
+        "label": "51"
+      },
+      {
+        "id": "57",
+        "label": "57"
+      },
+      {
+        "id": "59",
+        "label": "59"
+      }
+    ],
+    "answer": "53",
+    "diagram": {
+      "kind": "table",
+      "title": {
+        "th": "จำนวนหนังสือที่ยืม",
+        "en": "Books borrowed"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 18
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 28
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 25
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 37
+        }
+      ],
+      "scale": 1,
+      "alt": {
+        "th": "จำนวนหนังสือที่ยืม: วันจันทร์ 18; วันอังคาร 28; วันพุธ 25; วันพฤหัสบดี 37",
+        "en": "Books borrowed: Monday 18; Tuesday 28; Wednesday 25; Thursday 37"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "sum",
+      "values": [
+        18,
+        28,
+        25,
+        37
+      ],
+      "indices": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "th-p3-data-022",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "table: combined total",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "วันพุธและวันพฤหัสบดีรวมกันมีจำนวนเท่าไร?",
+      "en": "What is the combined number for Wednesday and Thursday?"
+    },
+    "hint": {
+      "th": "อ่านค่าของทั้งสองวันแล้วบวกกัน",
+      "en": "Read both values and add them."
+    },
+    "solution": {
+      "th": "29 + 40 = 69",
+      "en": "29 + 40 = 69"
+    },
+    "options": [
+      {
+        "id": "67",
+        "label": "67"
+      },
+      {
+        "id": "73",
+        "label": "73"
+      },
+      {
+        "id": "75",
+        "label": "75"
+      },
+      {
+        "id": "69",
+        "label": "69"
+      }
+    ],
+    "answer": "69",
+    "diagram": {
+      "kind": "table",
+      "title": {
+        "th": "จำนวนต้นไม้ที่ปลูก",
+        "en": "Trees planted"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 21
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 30
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 29
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 40
+        }
+      ],
+      "scale": 1,
+      "alt": {
+        "th": "จำนวนต้นไม้ที่ปลูก: วันจันทร์ 21; วันอังคาร 30; วันพุธ 29; วันพฤหัสบดี 40",
+        "en": "Trees planted: Monday 21; Tuesday 30; Wednesday 29; Thursday 40"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "sum",
+      "values": [
+        21,
+        30,
+        29,
+        40
+      ],
+      "indices": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "id": "th-p3-data-023",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "table: combined total",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "วันพฤหัสบดีและวันจันทร์รวมกันมีจำนวนเท่าไร?",
+      "en": "What is the combined number for Thursday and Monday?"
+    },
+    "hint": {
+      "th": "อ่านค่าของทั้งสองวันแล้วบวกกัน",
+      "en": "Read both values and add them."
+    },
+    "solution": {
+      "th": "43 + 24 = 67",
+      "en": "43 + 24 = 67"
+    },
+    "options": [
+      {
+        "id": "71",
+        "label": "71"
+      },
+      {
+        "id": "73",
+        "label": "73"
+      },
+      {
+        "id": "67",
+        "label": "67"
+      },
+      {
+        "id": "65",
+        "label": "65"
+      }
+    ],
+    "answer": "67",
+    "diagram": {
+      "kind": "table",
+      "title": {
+        "th": "จำนวนขวดที่นำมารีไซเคิล",
+        "en": "Bottles recycled"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 24
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 32
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 33
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 43
+        }
+      ],
+      "scale": 1,
+      "alt": {
+        "th": "จำนวนขวดที่นำมารีไซเคิล: วันจันทร์ 24; วันอังคาร 32; วันพุธ 33; วันพฤหัสบดี 43",
+        "en": "Bottles recycled: Monday 24; Tuesday 32; Wednesday 33; Thursday 43"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "sum",
+      "values": [
+        24,
+        32,
+        33,
+        43
+      ],
+      "indices": [
+        3,
+        0
+      ]
+    }
+  },
+  {
+    "id": "th-p3-data-024",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "table: combined total",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "วันจันทร์และวันอังคารรวมกันมีจำนวนเท่าไร?",
+      "en": "What is the combined number for Monday and Tuesday?"
+    },
+    "hint": {
+      "th": "อ่านค่าของทั้งสองวันแล้วบวกกัน",
+      "en": "Read both values and add them."
+    },
+    "solution": {
+      "th": "27 + 34 = 61",
+      "en": "27 + 34 = 61"
+    },
+    "options": [
+      {
+        "id": "67",
+        "label": "67"
+      },
+      {
+        "id": "61",
+        "label": "61"
+      },
+      {
+        "id": "59",
+        "label": "59"
+      },
+      {
+        "id": "65",
+        "label": "65"
+      }
+    ],
+    "answer": "61",
+    "diagram": {
+      "kind": "table",
+      "title": {
+        "th": "จำนวนภาพที่วาด",
+        "en": "Pictures drawn"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 27
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 34
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 37
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 46
+        }
+      ],
+      "scale": 1,
+      "alt": {
+        "th": "จำนวนภาพที่วาด: วันจันทร์ 27; วันอังคาร 34; วันพุธ 37; วันพฤหัสบดี 46",
+        "en": "Pictures drawn: Monday 27; Tuesday 34; Wednesday 37; Thursday 46"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "sum",
+      "values": [
+        27,
+        34,
+        37,
+        46
+      ],
+      "indices": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "th-p3-data-025",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "table: combined total",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "วันอังคารและวันพุธรวมกันมีจำนวนเท่าไร?",
+      "en": "What is the combined number for Tuesday and Wednesday?"
+    },
+    "hint": {
+      "th": "อ่านค่าของทั้งสองวันแล้วบวกกัน",
+      "en": "Read both values and add them."
+    },
+    "solution": {
+      "th": "36 + 41 = 77",
+      "en": "36 + 41 = 77"
+    },
+    "options": [
+      {
+        "id": "77",
+        "label": "77"
+      },
+      {
+        "id": "75",
+        "label": "75"
+      },
+      {
+        "id": "81",
+        "label": "81"
+      },
+      {
+        "id": "83",
+        "label": "83"
+      }
+    ],
+    "answer": "77",
+    "diagram": {
+      "kind": "table",
+      "title": {
+        "th": "จำนวนลูกบอลที่นับได้",
+        "en": "Balls counted"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 30
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 36
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 41
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 49
+        }
+      ],
+      "scale": 1,
+      "alt": {
+        "th": "จำนวนลูกบอลที่นับได้: วันจันทร์ 30; วันอังคาร 36; วันพุธ 41; วันพฤหัสบดี 49",
+        "en": "Balls counted: Monday 30; Tuesday 36; Wednesday 41; Thursday 49"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "sum",
+      "values": [
+        30,
+        36,
+        41,
+        49
+      ],
+      "indices": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "th-p3-data-026",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "table: compare difference",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "จำนวนของวันพุธและวันพฤหัสบดีต่างกันเท่าไร?",
+      "en": "What is the difference between the numbers for Wednesday and Thursday?"
+    },
+    "hint": {
+      "th": "นำจำนวนที่มากกว่าลบจำนวนที่น้อยกว่า",
+      "en": "Subtract the smaller number from the larger number."
+    },
+    "solution": {
+      "th": "43 − 33 = 10",
+      "en": "43 − 33 = 10"
+    },
+    "options": [
+      {
+        "id": "8",
+        "label": "8"
+      },
+      {
+        "id": "14",
+        "label": "14"
+      },
+      {
+        "id": "16",
+        "label": "16"
+      },
+      {
+        "id": "10",
+        "label": "10"
+      }
+    ],
+    "answer": "10",
+    "diagram": {
+      "kind": "table",
+      "title": {
+        "th": "จำนวนหนังสือที่ยืม",
+        "en": "Books borrowed"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 24
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 32
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 33
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 43
+        }
+      ],
+      "scale": 1,
+      "alt": {
+        "th": "จำนวนหนังสือที่ยืม: วันจันทร์ 24; วันอังคาร 32; วันพุธ 33; วันพฤหัสบดี 43",
+        "en": "Books borrowed: Monday 24; Tuesday 32; Wednesday 33; Thursday 43"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "difference",
+      "values": [
+        24,
+        32,
+        33,
+        43
+      ],
+      "indices": [
+        2,
+        3
+      ]
+    }
+  },
+  {
+    "id": "th-p3-data-027",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "table: compare difference",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "จำนวนของวันพฤหัสบดีและวันจันทร์ต่างกันเท่าไร?",
+      "en": "What is the difference between the numbers for Thursday and Monday?"
+    },
+    "hint": {
+      "th": "นำจำนวนที่มากกว่าลบจำนวนที่น้อยกว่า",
+      "en": "Subtract the smaller number from the larger number."
+    },
+    "solution": {
+      "th": "46 − 27 = 19",
+      "en": "46 − 27 = 19"
+    },
+    "options": [
+      {
+        "id": "23",
+        "label": "23"
+      },
+      {
+        "id": "25",
+        "label": "25"
+      },
+      {
+        "id": "19",
+        "label": "19"
+      },
+      {
+        "id": "17",
+        "label": "17"
+      }
+    ],
+    "answer": "19",
+    "diagram": {
+      "kind": "table",
+      "title": {
+        "th": "จำนวนต้นไม้ที่ปลูก",
+        "en": "Trees planted"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 27
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 34
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 37
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 46
+        }
+      ],
+      "scale": 1,
+      "alt": {
+        "th": "จำนวนต้นไม้ที่ปลูก: วันจันทร์ 27; วันอังคาร 34; วันพุธ 37; วันพฤหัสบดี 46",
+        "en": "Trees planted: Monday 27; Tuesday 34; Wednesday 37; Thursday 46"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "difference",
+      "values": [
+        27,
+        34,
+        37,
+        46
+      ],
+      "indices": [
+        3,
+        0
+      ]
+    }
+  },
+  {
+    "id": "th-p3-data-028",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "table: compare difference",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "จำนวนของวันจันทร์และวันอังคารต่างกันเท่าไร?",
+      "en": "What is the difference between the numbers for Monday and Tuesday?"
+    },
+    "hint": {
+      "th": "นำจำนวนที่มากกว่าลบจำนวนที่น้อยกว่า",
+      "en": "Subtract the smaller number from the larger number."
+    },
+    "solution": {
+      "th": "36 − 30 = 6",
+      "en": "36 − 30 = 6"
+    },
+    "options": [
+      {
+        "id": "12",
+        "label": "12"
+      },
+      {
+        "id": "6",
+        "label": "6"
+      },
+      {
+        "id": "4",
+        "label": "4"
+      },
+      {
+        "id": "10",
+        "label": "10"
+      }
+    ],
+    "answer": "6",
+    "diagram": {
+      "kind": "table",
+      "title": {
+        "th": "จำนวนขวดที่นำมารีไซเคิล",
+        "en": "Bottles recycled"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 30
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 36
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 41
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 49
+        }
+      ],
+      "scale": 1,
+      "alt": {
+        "th": "จำนวนขวดที่นำมารีไซเคิล: วันจันทร์ 30; วันอังคาร 36; วันพุธ 41; วันพฤหัสบดี 49",
+        "en": "Bottles recycled: Monday 30; Tuesday 36; Wednesday 41; Thursday 49"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "difference",
+      "values": [
+        30,
+        36,
+        41,
+        49
+      ],
+      "indices": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "id": "th-p3-data-029",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "table: compare difference",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "จำนวนของวันอังคารและวันพุธต่างกันเท่าไร?",
+      "en": "What is the difference between the numbers for Tuesday and Wednesday?"
+    },
+    "hint": {
+      "th": "นำจำนวนที่มากกว่าลบจำนวนที่น้อยกว่า",
+      "en": "Subtract the smaller number from the larger number."
+    },
+    "solution": {
+      "th": "45 − 38 = 7",
+      "en": "45 − 38 = 7"
+    },
+    "options": [
+      {
+        "id": "7",
+        "label": "7"
+      },
+      {
+        "id": "5",
+        "label": "5"
+      },
+      {
+        "id": "11",
+        "label": "11"
+      },
+      {
+        "id": "13",
+        "label": "13"
+      }
+    ],
+    "answer": "7",
+    "diagram": {
+      "kind": "table",
+      "title": {
+        "th": "จำนวนภาพที่วาด",
+        "en": "Pictures drawn"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 33
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 38
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 45
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 52
+        }
+      ],
+      "scale": 1,
+      "alt": {
+        "th": "จำนวนภาพที่วาด: วันจันทร์ 33; วันอังคาร 38; วันพุธ 45; วันพฤหัสบดี 52",
+        "en": "Pictures drawn: Monday 33; Tuesday 38; Wednesday 45; Thursday 52"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "difference",
+      "values": [
+        33,
+        38,
+        45,
+        52
+      ],
+      "indices": [
+        1,
+        2
+      ]
+    }
+  },
+  {
+    "id": "th-p3-data-030",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "table: compare difference",
+    "difficulty": "intermediate",
+    "format": "mcq",
+    "stem": {
+      "th": "จำนวนของวันพุธและวันพฤหัสบดีต่างกันเท่าไร?",
+      "en": "What is the difference between the numbers for Wednesday and Thursday?"
+    },
+    "hint": {
+      "th": "นำจำนวนที่มากกว่าลบจำนวนที่น้อยกว่า",
+      "en": "Subtract the smaller number from the larger number."
+    },
+    "solution": {
+      "th": "55 − 49 = 6",
+      "en": "55 − 49 = 6"
+    },
+    "options": [
+      {
+        "id": "4",
+        "label": "4"
+      },
+      {
+        "id": "10",
+        "label": "10"
+      },
+      {
+        "id": "12",
+        "label": "12"
+      },
+      {
+        "id": "6",
+        "label": "6"
+      }
+    ],
+    "answer": "6",
+    "diagram": {
+      "kind": "table",
+      "title": {
+        "th": "จำนวนลูกบอลที่นับได้",
+        "en": "Balls counted"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 36
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 40
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 49
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 55
+        }
+      ],
+      "scale": 1,
+      "alt": {
+        "th": "จำนวนลูกบอลที่นับได้: วันจันทร์ 36; วันอังคาร 40; วันพุธ 49; วันพฤหัสบดี 55",
+        "en": "Balls counted: Monday 36; Tuesday 40; Wednesday 49; Thursday 55"
+      }
+    },
+    "qaStatus": "draft",
+    "provenance": "Original Pocket LaoShi revised data context; independent review pending",
+    "calculation": {
+      "op": "difference",
+      "values": [
+        36,
+        40,
+        49,
+        55
+      ],
+      "indices": [
+        2,
+        3
+      ]
+    }
+  }
+]
