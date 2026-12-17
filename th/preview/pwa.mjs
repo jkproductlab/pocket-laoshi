@@ -1,3 +1,4 @@
+import {observeOffline} from '../../shared/offline-readiness.mjs';
 const status=document.getElementById('offline-status'),install=document.getElementById('install-app');let promptEvent=null;
 
 // Installation is optional. Browser capability, not the device name, determines native prompting.
@@ -19,8 +20,11 @@ function installGuide(){
  return {ready(v){promptReady=v;render()},installed(){appInstalled=true;promptReady=false;render()}};
 }
 const guide=installGuide();
-let offlineWords=['กำลังเตรียมออฟไลน์','Preparing offline access'];function paintOffline(){const lang=document.getElementById('language')?.value||'th';status.textContent=lang==='en'?offlineWords[1]:lang==='bi'?offlineWords.join(' / '):offlineWords[0]}function state(th,en){offlineWords=[th,en];paintOffline()}document.getElementById('language')?.addEventListener('change',paintOffline);document.getElementById('language')?.addEventListener('laoshi-language-ready',paintOffline);
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();promptEvent=e;install.hidden=false;guide?.ready(true)});
 window.addEventListener('appinstalled',()=>{promptEvent=null;install.hidden=true;guide?.installed()});
 install.onclick=async()=>{if(!promptEvent)return;const p=promptEvent;promptEvent=null;install.hidden=true;guide?.ready(false);try{await p.prompt();await p.userChoice}catch{}};
-if('serviceWorker' in navigator){state('กำลังเตรียมออฟไลน์','Preparing offline access');(async()=>{try{const r=await navigator.serviceWorker.register('./sw.js',{scope:'./'});function check(){if(navigator.serviceWorker.controller?.scriptURL===r.active?.scriptURL&&r.active?.state==='activated')state('พร้อมใช้งานออฟไลน์','Offline resources ready');else if(r.waiting)state('ปิดทุกแท็บเพื่ออัปเดต','Close all preview tabs to update');else state('กำลังเตรียมออฟไลน์','Preparing offline access')}navigator.serviceWorker.addEventListener('controllerchange',check);r.addEventListener('updatefound',()=>{r.installing?.addEventListener('statechange',check)});r.installing?.addEventListener('statechange',()=>{if(!r.active&&r.installing?.state==='redundant')state('ออฟไลน์ยังไม่พร้อม','Offline setup incomplete');else check()});check()}catch{state('ออฟไลน์ยังไม่พร้อม','Offline setup unavailable')}})()}else state('ไม่รองรับออฟไลน์','Offline support unavailable');
+const messages={preparing:['กำลังเตรียมออฟไลน์','Preparing offline access'],ready:['พร้อมใช้งานออฟไลน์','Offline resources ready'],update:['ปิดทุกแท็บแล้วเปิดใหม่เพื่ออัปเดต','Close all preview tabs and reopen to update'],incomplete:['ออฟไลน์ยังไม่พร้อม ลองโหลดใหม่เมื่อออนไลน์','Offline setup incomplete. Reload when online.'],timeout:['ออฟไลน์ยังไม่พร้อม ลองโหลดใหม่เมื่อออนไลน์','Offline setup taking longer than expected. Reload when online.'],unsupported:['เบราว์เซอร์นี้ไม่รองรับออฟไลน์','Offline support unavailable in this browser']};
+let offlineMode='preparing';
+function showOffline(mode){offlineMode=mode;const words=messages[mode];const lang=document.getElementById('language')?.value||'th';const text=lang==='en'?words[1]:lang==='bi'?words.join(' / '):words[0];status.textContent=text;const warning=document.getElementById('offline-warning');if(warning){warning.hidden=!['update','incomplete','timeout'].includes(mode);warning.textContent=warning.hidden?'':text}}
+document.getElementById('language')?.addEventListener('change',()=>showOffline(offlineMode));document.getElementById('language')?.addEventListener('laoshi-language-ready',()=>showOffline(offlineMode));
+observeOffline(navigator.serviceWorker,showOffline);
