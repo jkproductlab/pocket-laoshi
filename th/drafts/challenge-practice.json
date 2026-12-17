@@ -1,0 +1,3242 @@
+[
+  {
+    "id": "th-p3-num-901",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "numberOperations",
+    "subskill": "challenge: combine two products",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "มีดินสอ 6 กล่อง กล่องละ 8 แท่ง และอีก 2 กล่อง กล่องละ 3 แท่ง มีดินสอทั้งหมดกี่แท่ง?",
+      "en": "There are 6 boxes of 8 pencils and 2 boxes of 3 pencils. How many pencils are there altogether?"
+    },
+    "hint": {
+      "th": "หาจำนวนแต่ละกลุ่มก่อน แล้วรวมกัน",
+      "en": "Find each group total, then add."
+    },
+    "solution": {
+      "th": "6 × 8 + 2 × 3 = 54 แท่ง",
+      "en": "6 × 8 + 2 × 3 = 54 pencils."
+    },
+    "options": [
+      {
+        "id": "54",
+        "label": "54"
+      },
+      {
+        "id": "53",
+        "label": "53"
+      },
+      {
+        "id": "56",
+        "label": "56"
+      },
+      {
+        "id": "59",
+        "label": "59"
+      }
+    ],
+    "answer": "54",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "twoProducts",
+      "a": 6,
+      "b": 8,
+      "c": 2,
+      "d": 3
+    }
+  },
+  {
+    "id": "th-p3-num-902",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "numberOperations",
+    "subskill": "challenge: combine two products",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "มีดินสอ 7 กล่อง กล่องละ 9 แท่ง และอีก 3 กล่อง กล่องละ 4 แท่ง มีดินสอทั้งหมดกี่แท่ง?",
+      "en": "There are 7 boxes of 9 pencils and 3 boxes of 4 pencils. How many pencils are there altogether?"
+    },
+    "hint": {
+      "th": "หาจำนวนแต่ละกลุ่มก่อน แล้วรวมกัน",
+      "en": "Find each group total, then add."
+    },
+    "solution": {
+      "th": "7 × 9 + 3 × 4 = 75 แท่ง",
+      "en": "7 × 9 + 3 × 4 = 75 pencils."
+    },
+    "options": [
+      {
+        "id": "77",
+        "label": "77"
+      },
+      {
+        "id": "80",
+        "label": "80"
+      },
+      {
+        "id": "75",
+        "label": "75"
+      },
+      {
+        "id": "74",
+        "label": "74"
+      }
+    ],
+    "answer": "75",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "twoProducts",
+      "a": 7,
+      "b": 9,
+      "c": 3,
+      "d": 4
+    }
+  },
+  {
+    "id": "th-p3-num-903",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "numberOperations",
+    "subskill": "challenge: combine two products",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "มีดินสอ 8 กล่อง กล่องละ 10 แท่ง และอีก 4 กล่อง กล่องละ 5 แท่ง มีดินสอทั้งหมดกี่แท่ง?",
+      "en": "There are 8 boxes of 10 pencils and 4 boxes of 5 pencils. How many pencils are there altogether?"
+    },
+    "hint": {
+      "th": "หาจำนวนแต่ละกลุ่มก่อน แล้วรวมกัน",
+      "en": "Find each group total, then add."
+    },
+    "solution": {
+      "th": "8 × 10 + 4 × 5 = 100 แท่ง",
+      "en": "8 × 10 + 4 × 5 = 100 pencils."
+    },
+    "options": [
+      {
+        "id": "100",
+        "label": "100"
+      },
+      {
+        "id": "99",
+        "label": "99"
+      },
+      {
+        "id": "102",
+        "label": "102"
+      },
+      {
+        "id": "105",
+        "label": "105"
+      }
+    ],
+    "answer": "100",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "twoProducts",
+      "a": 8,
+      "b": 10,
+      "c": 4,
+      "d": 5
+    }
+  },
+  {
+    "id": "th-p3-num-904",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "numberOperations",
+    "subskill": "challenge: combine two products",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "มีดินสอ 9 กล่อง กล่องละ 11 แท่ง และอีก 5 กล่อง กล่องละ 6 แท่ง มีดินสอทั้งหมดกี่แท่ง?",
+      "en": "There are 9 boxes of 11 pencils and 5 boxes of 6 pencils. How many pencils are there altogether?"
+    },
+    "hint": {
+      "th": "หาจำนวนแต่ละกลุ่มก่อน แล้วรวมกัน",
+      "en": "Find each group total, then add."
+    },
+    "solution": {
+      "th": "9 × 11 + 5 × 6 = 129 แท่ง",
+      "en": "9 × 11 + 5 × 6 = 129 pencils."
+    },
+    "options": [
+      {
+        "id": "134",
+        "label": "134"
+      },
+      {
+        "id": "129",
+        "label": "129"
+      },
+      {
+        "id": "128",
+        "label": "128"
+      },
+      {
+        "id": "131",
+        "label": "131"
+      }
+    ],
+    "answer": "129",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "twoProducts",
+      "a": 9,
+      "b": 11,
+      "c": 5,
+      "d": 6
+    }
+  },
+  {
+    "id": "th-p3-num-905",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "numberOperations",
+    "subskill": "challenge: combine two products",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "มีดินสอ 10 กล่อง กล่องละ 12 แท่ง และอีก 6 กล่อง กล่องละ 7 แท่ง มีดินสอทั้งหมดกี่แท่ง?",
+      "en": "There are 10 boxes of 12 pencils and 6 boxes of 7 pencils. How many pencils are there altogether?"
+    },
+    "hint": {
+      "th": "หาจำนวนแต่ละกลุ่มก่อน แล้วรวมกัน",
+      "en": "Find each group total, then add."
+    },
+    "solution": {
+      "th": "10 × 12 + 6 × 7 = 162 แท่ง",
+      "en": "10 × 12 + 6 × 7 = 162 pencils."
+    },
+    "options": [
+      {
+        "id": "161",
+        "label": "161"
+      },
+      {
+        "id": "164",
+        "label": "164"
+      },
+      {
+        "id": "167",
+        "label": "167"
+      },
+      {
+        "id": "162",
+        "label": "162"
+      }
+    ],
+    "answer": "162",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "twoProducts",
+      "a": 10,
+      "b": 12,
+      "c": 6,
+      "d": 7
+    }
+  },
+  {
+    "id": "th-p3-num-906",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "numberOperations",
+    "subskill": "challenge: distribute remaining stock",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "มีส้ม 8 ลัง ลังละ 10 ผล ขายไป 4 ถุง ถุงละ 2 ผล แบ่งส้มที่เหลือให้เด็ก 2 คนเท่า ๆ กัน แต่ละคนได้กี่ผล?",
+      "en": "There are 8 crates of 10 oranges. Sell 4 bags of 2 oranges, then share the remaining oranges equally between 2 children. How many does each child get?"
+    },
+    "hint": {
+      "th": "หาจำนวนทั้งหมด ลบจำนวนที่ขาย แล้วหารด้วย 2",
+      "en": "Find the total, subtract the amount sold, then divide by 2."
+    },
+    "solution": {
+      "th": "(8 × 10 − 4 × 2) ÷ 2 = 36 ผล",
+      "en": "(8 × 10 − 4 × 2) ÷ 2 = 36 oranges."
+    },
+    "options": [
+      {
+        "id": "41",
+        "label": "41"
+      },
+      {
+        "id": "36",
+        "label": "36"
+      },
+      {
+        "id": "35",
+        "label": "35"
+      },
+      {
+        "id": "38",
+        "label": "38"
+      }
+    ],
+    "answer": "36",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "remainingShare",
+      "a": 8,
+      "b": 10,
+      "c": 4,
+      "d": 2,
+      "divisor": 2
+    }
+  },
+  {
+    "id": "th-p3-num-907",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "numberOperations",
+    "subskill": "challenge: distribute remaining stock",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "มีส้ม 9 ลัง ลังละ 10 ผล ขายไป 5 ถุง ถุงละ 2 ผล แบ่งส้มที่เหลือให้เด็ก 2 คนเท่า ๆ กัน แต่ละคนได้กี่ผล?",
+      "en": "There are 9 crates of 10 oranges. Sell 5 bags of 2 oranges, then share the remaining oranges equally between 2 children. How many does each child get?"
+    },
+    "hint": {
+      "th": "หาจำนวนทั้งหมด ลบจำนวนที่ขาย แล้วหารด้วย 2",
+      "en": "Find the total, subtract the amount sold, then divide by 2."
+    },
+    "solution": {
+      "th": "(9 × 10 − 5 × 2) ÷ 2 = 40 ผล",
+      "en": "(9 × 10 − 5 × 2) ÷ 2 = 40 oranges."
+    },
+    "options": [
+      {
+        "id": "42",
+        "label": "42"
+      },
+      {
+        "id": "45",
+        "label": "45"
+      },
+      {
+        "id": "40",
+        "label": "40"
+      },
+      {
+        "id": "39",
+        "label": "39"
+      }
+    ],
+    "answer": "40",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "remainingShare",
+      "a": 9,
+      "b": 10,
+      "c": 5,
+      "d": 2,
+      "divisor": 2
+    }
+  },
+  {
+    "id": "th-p3-num-908",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "numberOperations",
+    "subskill": "challenge: distribute remaining stock",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "มีส้ม 10 ลัง ลังละ 10 ผล ขายไป 6 ถุง ถุงละ 2 ผล แบ่งส้มที่เหลือให้เด็ก 2 คนเท่า ๆ กัน แต่ละคนได้กี่ผล?",
+      "en": "There are 10 crates of 10 oranges. Sell 6 bags of 2 oranges, then share the remaining oranges equally between 2 children. How many does each child get?"
+    },
+    "hint": {
+      "th": "หาจำนวนทั้งหมด ลบจำนวนที่ขาย แล้วหารด้วย 2",
+      "en": "Find the total, subtract the amount sold, then divide by 2."
+    },
+    "solution": {
+      "th": "(10 × 10 − 6 × 2) ÷ 2 = 44 ผล",
+      "en": "(10 × 10 − 6 × 2) ÷ 2 = 44 oranges."
+    },
+    "options": [
+      {
+        "id": "44",
+        "label": "44"
+      },
+      {
+        "id": "43",
+        "label": "43"
+      },
+      {
+        "id": "46",
+        "label": "46"
+      },
+      {
+        "id": "49",
+        "label": "49"
+      }
+    ],
+    "answer": "44",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "remainingShare",
+      "a": 10,
+      "b": 10,
+      "c": 6,
+      "d": 2,
+      "divisor": 2
+    }
+  },
+  {
+    "id": "th-p3-num-909",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "numberOperations",
+    "subskill": "challenge: distribute remaining stock",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "มีส้ม 11 ลัง ลังละ 10 ผล ขายไป 7 ถุง ถุงละ 2 ผล แบ่งส้มที่เหลือให้เด็ก 2 คนเท่า ๆ กัน แต่ละคนได้กี่ผล?",
+      "en": "There are 11 crates of 10 oranges. Sell 7 bags of 2 oranges, then share the remaining oranges equally between 2 children. How many does each child get?"
+    },
+    "hint": {
+      "th": "หาจำนวนทั้งหมด ลบจำนวนที่ขาย แล้วหารด้วย 2",
+      "en": "Find the total, subtract the amount sold, then divide by 2."
+    },
+    "solution": {
+      "th": "(11 × 10 − 7 × 2) ÷ 2 = 48 ผล",
+      "en": "(11 × 10 − 7 × 2) ÷ 2 = 48 oranges."
+    },
+    "options": [
+      {
+        "id": "50",
+        "label": "50"
+      },
+      {
+        "id": "53",
+        "label": "53"
+      },
+      {
+        "id": "48",
+        "label": "48"
+      },
+      {
+        "id": "47",
+        "label": "47"
+      }
+    ],
+    "answer": "48",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "remainingShare",
+      "a": 11,
+      "b": 10,
+      "c": 7,
+      "d": 2,
+      "divisor": 2
+    }
+  },
+  {
+    "id": "th-p3-num-910",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "numberOperations",
+    "subskill": "challenge: distribute remaining stock",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "มีส้ม 12 ลัง ลังละ 10 ผล ขายไป 8 ถุง ถุงละ 2 ผล แบ่งส้มที่เหลือให้เด็ก 2 คนเท่า ๆ กัน แต่ละคนได้กี่ผล?",
+      "en": "There are 12 crates of 10 oranges. Sell 8 bags of 2 oranges, then share the remaining oranges equally between 2 children. How many does each child get?"
+    },
+    "hint": {
+      "th": "หาจำนวนทั้งหมด ลบจำนวนที่ขาย แล้วหารด้วย 2",
+      "en": "Find the total, subtract the amount sold, then divide by 2."
+    },
+    "solution": {
+      "th": "(12 × 10 − 8 × 2) ÷ 2 = 52 ผล",
+      "en": "(12 × 10 − 8 × 2) ÷ 2 = 52 oranges."
+    },
+    "options": [
+      {
+        "id": "51",
+        "label": "51"
+      },
+      {
+        "id": "54",
+        "label": "54"
+      },
+      {
+        "id": "57",
+        "label": "57"
+      },
+      {
+        "id": "52",
+        "label": "52"
+      }
+    ],
+    "answer": "52",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "remainingShare",
+      "a": 12,
+      "b": 10,
+      "c": 8,
+      "d": 2,
+      "divisor": 2
+    }
+  },
+  {
+    "id": "th-p3-frac-901",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "challenge: fraction remainder after return",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "ริบบิ้นแบ่งเป็น 9 ส่วนเท่า ๆ กัน นำไปใช้ 2/9 แล้วอีก 3/9 จากนั้นได้คืน 1/9 เหลือริบบิ้นกี่ส่วนจากทั้งหมด 9 ส่วน?",
+      "en": "A ribbon is divided into 9 equal parts. 2/9 is taken away, then another 3/9. 1/9 of the original ribbon is returned. How many of the 9 equal parts remain?"
+    },
+    "hint": {
+      "th": "คิดจำนวนส่วน ไม่เปลี่ยนตัวส่วน",
+      "en": "Work with the number of equal parts."
+    },
+    "solution": {
+      "th": "9 − 2 − 3 + 1 = 5 ส่วน",
+      "en": "9 − 2 − 3 + 1 = 5 parts."
+    },
+    "options": [
+      {
+        "id": "4",
+        "label": "4"
+      },
+      {
+        "id": "6",
+        "label": "6"
+      },
+      {
+        "id": "7",
+        "label": "7"
+      },
+      {
+        "id": "5",
+        "label": "5"
+      }
+    ],
+    "answer": "5",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "fractionParts",
+      "d": 9,
+      "a": 2,
+      "b": 3,
+      "c": 1
+    }
+  },
+  {
+    "id": "th-p3-frac-902",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "challenge: fraction remainder after return",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "ริบบิ้นแบ่งเป็น 10 ส่วนเท่า ๆ กัน นำไปใช้ 3/10 แล้วอีก 3/10 จากนั้นได้คืน 2/10 เหลือริบบิ้นกี่ส่วนจากทั้งหมด 10 ส่วน?",
+      "en": "A ribbon is divided into 10 equal parts. 3/10 is taken away, then another 3/10. 2/10 of the original ribbon is returned. How many of the 10 equal parts remain?"
+    },
+    "hint": {
+      "th": "คิดจำนวนส่วน ไม่เปลี่ยนตัวส่วน",
+      "en": "Work with the number of equal parts."
+    },
+    "solution": {
+      "th": "10 − 3 − 3 + 2 = 6 ส่วน",
+      "en": "10 − 3 − 3 + 2 = 6 parts."
+    },
+    "options": [
+      {
+        "id": "8",
+        "label": "8"
+      },
+      {
+        "id": "6",
+        "label": "6"
+      },
+      {
+        "id": "5",
+        "label": "5"
+      },
+      {
+        "id": "7",
+        "label": "7"
+      }
+    ],
+    "answer": "6",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "fractionParts",
+      "d": 10,
+      "a": 3,
+      "b": 3,
+      "c": 2
+    }
+  },
+  {
+    "id": "th-p3-frac-903",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "challenge: fraction remainder after return",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "ริบบิ้นแบ่งเป็น 11 ส่วนเท่า ๆ กัน นำไปใช้ 4/11 แล้วอีก 3/11 จากนั้นได้คืน 1/11 เหลือริบบิ้นกี่ส่วนจากทั้งหมด 11 ส่วน?",
+      "en": "A ribbon is divided into 11 equal parts. 4/11 is taken away, then another 3/11. 1/11 of the original ribbon is returned. How many of the 11 equal parts remain?"
+    },
+    "hint": {
+      "th": "คิดจำนวนส่วน ไม่เปลี่ยนตัวส่วน",
+      "en": "Work with the number of equal parts."
+    },
+    "solution": {
+      "th": "11 − 4 − 3 + 1 = 5 ส่วน",
+      "en": "11 − 4 − 3 + 1 = 5 parts."
+    },
+    "options": [
+      {
+        "id": "6",
+        "label": "6"
+      },
+      {
+        "id": "7",
+        "label": "7"
+      },
+      {
+        "id": "5",
+        "label": "5"
+      },
+      {
+        "id": "4",
+        "label": "4"
+      }
+    ],
+    "answer": "5",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "fractionParts",
+      "d": 11,
+      "a": 4,
+      "b": 3,
+      "c": 1
+    }
+  },
+  {
+    "id": "th-p3-frac-904",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "challenge: fraction remainder after return",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "ริบบิ้นแบ่งเป็น 12 ส่วนเท่า ๆ กัน นำไปใช้ 5/12 แล้วอีก 3/12 จากนั้นได้คืน 2/12 เหลือริบบิ้นกี่ส่วนจากทั้งหมด 12 ส่วน?",
+      "en": "A ribbon is divided into 12 equal parts. 5/12 is taken away, then another 3/12. 2/12 of the original ribbon is returned. How many of the 12 equal parts remain?"
+    },
+    "hint": {
+      "th": "คิดจำนวนส่วน ไม่เปลี่ยนตัวส่วน",
+      "en": "Work with the number of equal parts."
+    },
+    "solution": {
+      "th": "12 − 5 − 3 + 2 = 6 ส่วน",
+      "en": "12 − 5 − 3 + 2 = 6 parts."
+    },
+    "options": [
+      {
+        "id": "6",
+        "label": "6"
+      },
+      {
+        "id": "5",
+        "label": "5"
+      },
+      {
+        "id": "7",
+        "label": "7"
+      },
+      {
+        "id": "8",
+        "label": "8"
+      }
+    ],
+    "answer": "6",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "fractionParts",
+      "d": 12,
+      "a": 5,
+      "b": 3,
+      "c": 2
+    }
+  },
+  {
+    "id": "th-p3-frac-905",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "challenge: fraction remainder after return",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "ริบบิ้นแบ่งเป็น 13 ส่วนเท่า ๆ กัน นำไปใช้ 6/13 แล้วอีก 3/13 จากนั้นได้คืน 1/13 เหลือริบบิ้นกี่ส่วนจากทั้งหมด 13 ส่วน?",
+      "en": "A ribbon is divided into 13 equal parts. 6/13 is taken away, then another 3/13. 1/13 of the original ribbon is returned. How many of the 13 equal parts remain?"
+    },
+    "hint": {
+      "th": "คิดจำนวนส่วน ไม่เปลี่ยนตัวส่วน",
+      "en": "Work with the number of equal parts."
+    },
+    "solution": {
+      "th": "13 − 6 − 3 + 1 = 5 ส่วน",
+      "en": "13 − 6 − 3 + 1 = 5 parts."
+    },
+    "options": [
+      {
+        "id": "6",
+        "label": "6"
+      },
+      {
+        "id": "7",
+        "label": "7"
+      },
+      {
+        "id": "5",
+        "label": "5"
+      },
+      {
+        "id": "4",
+        "label": "4"
+      }
+    ],
+    "answer": "5",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "fractionParts",
+      "d": 13,
+      "a": 6,
+      "b": 3,
+      "c": 1
+    }
+  },
+  {
+    "id": "th-p3-frac-906",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "challenge: alternating additive pattern",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "แบบรูปเพิ่มสลับกันทีละ 4 และ 3 เริ่มจาก 11: 11, 15, 18, 22, 25 จำนวนถัดไปคืออะไร?",
+      "en": "A pattern alternately adds 4 and 3, starting at 11: 11, 15, 18, 22, 25. What is the next number?"
+    },
+    "hint": {
+      "th": "ดูว่าครั้งถัดไปต้องบวกจำนวนใด",
+      "en": "Check which step comes next."
+    },
+    "solution": {
+      "th": "25 + 4 = 29",
+      "en": "25 + 4 = 29"
+    },
+    "options": [
+      {
+        "id": "28",
+        "label": "28"
+      },
+      {
+        "id": "31",
+        "label": "31"
+      },
+      {
+        "id": "34",
+        "label": "34"
+      },
+      {
+        "id": "29",
+        "label": "29"
+      }
+    ],
+    "answer": "29",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "alternatingPattern",
+      "a": 11,
+      "b": 4,
+      "c": 3,
+      "index": 5
+    }
+  },
+  {
+    "id": "th-p3-frac-907",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "challenge: alternating additive pattern",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "แบบรูปเพิ่มสลับกันทีละ 5 และ 4 เริ่มจาก 14: 14, 19, 23, 28, 32 จำนวนถัดไปคืออะไร?",
+      "en": "A pattern alternately adds 5 and 4, starting at 14: 14, 19, 23, 28, 32. What is the next number?"
+    },
+    "hint": {
+      "th": "ดูว่าครั้งถัดไปต้องบวกจำนวนใด",
+      "en": "Check which step comes next."
+    },
+    "solution": {
+      "th": "32 + 5 = 37",
+      "en": "32 + 5 = 37"
+    },
+    "options": [
+      {
+        "id": "42",
+        "label": "42"
+      },
+      {
+        "id": "37",
+        "label": "37"
+      },
+      {
+        "id": "36",
+        "label": "36"
+      },
+      {
+        "id": "39",
+        "label": "39"
+      }
+    ],
+    "answer": "37",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "alternatingPattern",
+      "a": 14,
+      "b": 5,
+      "c": 4,
+      "index": 5
+    }
+  },
+  {
+    "id": "th-p3-frac-908",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "challenge: alternating additive pattern",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "แบบรูปเพิ่มสลับกันทีละ 6 และ 5 เริ่มจาก 17: 17, 23, 28, 34, 39 จำนวนถัดไปคืออะไร?",
+      "en": "A pattern alternately adds 6 and 5, starting at 17: 17, 23, 28, 34, 39. What is the next number?"
+    },
+    "hint": {
+      "th": "ดูว่าครั้งถัดไปต้องบวกจำนวนใด",
+      "en": "Check which step comes next."
+    },
+    "solution": {
+      "th": "39 + 6 = 45",
+      "en": "39 + 6 = 45"
+    },
+    "options": [
+      {
+        "id": "44",
+        "label": "44"
+      },
+      {
+        "id": "47",
+        "label": "47"
+      },
+      {
+        "id": "50",
+        "label": "50"
+      },
+      {
+        "id": "45",
+        "label": "45"
+      }
+    ],
+    "answer": "45",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "alternatingPattern",
+      "a": 17,
+      "b": 6,
+      "c": 5,
+      "index": 5
+    }
+  },
+  {
+    "id": "th-p3-frac-909",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "challenge: alternating additive pattern",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "แบบรูปเพิ่มสลับกันทีละ 7 และ 6 เริ่มจาก 20: 20, 27, 33, 40, 46 จำนวนถัดไปคืออะไร?",
+      "en": "A pattern alternately adds 7 and 6, starting at 20: 20, 27, 33, 40, 46. What is the next number?"
+    },
+    "hint": {
+      "th": "ดูว่าครั้งถัดไปต้องบวกจำนวนใด",
+      "en": "Check which step comes next."
+    },
+    "solution": {
+      "th": "46 + 7 = 53",
+      "en": "46 + 7 = 53"
+    },
+    "options": [
+      {
+        "id": "53",
+        "label": "53"
+      },
+      {
+        "id": "52",
+        "label": "52"
+      },
+      {
+        "id": "55",
+        "label": "55"
+      },
+      {
+        "id": "58",
+        "label": "58"
+      }
+    ],
+    "answer": "53",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "alternatingPattern",
+      "a": 20,
+      "b": 7,
+      "c": 6,
+      "index": 5
+    }
+  },
+  {
+    "id": "th-p3-frac-910",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "fractionsPatterns",
+    "subskill": "challenge: alternating additive pattern",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "แบบรูปเพิ่มสลับกันทีละ 8 และ 7 เริ่มจาก 23: 23, 31, 38, 46, 53 จำนวนถัดไปคืออะไร?",
+      "en": "A pattern alternately adds 8 and 7, starting at 23: 23, 31, 38, 46, 53. What is the next number?"
+    },
+    "hint": {
+      "th": "ดูว่าครั้งถัดไปต้องบวกจำนวนใด",
+      "en": "Check which step comes next."
+    },
+    "solution": {
+      "th": "53 + 8 = 61",
+      "en": "53 + 8 = 61"
+    },
+    "options": [
+      {
+        "id": "63",
+        "label": "63"
+      },
+      {
+        "id": "66",
+        "label": "66"
+      },
+      {
+        "id": "61",
+        "label": "61"
+      },
+      {
+        "id": "60",
+        "label": "60"
+      }
+    ],
+    "answer": "61",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "alternatingPattern",
+      "a": 23,
+      "b": 8,
+      "c": 7,
+      "index": 5
+    }
+  },
+  {
+    "id": "th-p3-meas-901",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "measurement",
+    "subskill": "challenge: money change from two purchases",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "มีเงิน 500 บาท ซื้อสมุด 3 เล่ม เล่มละ 24 บาท และปากกา 2 ด้าม ด้ามละ 12 บาท เหลือเงินกี่บาท?",
+      "en": "You have 500 baht. Buy 3 notebooks at 24 baht each and 2 pens at 12 baht each. How much money remains?"
+    },
+    "hint": {
+      "th": "รวมราคาสินค้าทั้งสองชนิด แล้วลบจากเงินที่มี",
+      "en": "Add both purchase costs, then subtract from the money available."
+    },
+    "solution": {
+      "th": "500 − (3 × 24 + 2 × 12) = 404 บาท",
+      "en": "500 − (3 × 24 + 2 × 12) = 404 baht."
+    },
+    "options": [
+      {
+        "id": "406",
+        "label": "406"
+      },
+      {
+        "id": "409",
+        "label": "409"
+      },
+      {
+        "id": "404",
+        "label": "404"
+      },
+      {
+        "id": "403",
+        "label": "403"
+      }
+    ],
+    "answer": "404",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "moneyChange",
+      "a": 3,
+      "b": 24,
+      "c": 2,
+      "d": 12,
+      "p": 500
+    },
+    "unit": {
+      "th": "บาท",
+      "en": "baht"
+    }
+  },
+  {
+    "id": "th-p3-meas-902",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "measurement",
+    "subskill": "challenge: money change from two purchases",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "มีเงิน 500 บาท ซื้อสมุด 4 เล่ม เล่มละ 26 บาท และปากกา 3 ด้าม ด้ามละ 13 บาท เหลือเงินกี่บาท?",
+      "en": "You have 500 baht. Buy 4 notebooks at 26 baht each and 3 pens at 13 baht each. How much money remains?"
+    },
+    "hint": {
+      "th": "รวมราคาสินค้าทั้งสองชนิด แล้วลบจากเงินที่มี",
+      "en": "Add both purchase costs, then subtract from the money available."
+    },
+    "solution": {
+      "th": "500 − (4 × 26 + 3 × 13) = 357 บาท",
+      "en": "500 − (4 × 26 + 3 × 13) = 357 baht."
+    },
+    "options": [
+      {
+        "id": "356",
+        "label": "356"
+      },
+      {
+        "id": "359",
+        "label": "359"
+      },
+      {
+        "id": "362",
+        "label": "362"
+      },
+      {
+        "id": "357",
+        "label": "357"
+      }
+    ],
+    "answer": "357",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "moneyChange",
+      "a": 4,
+      "b": 26,
+      "c": 3,
+      "d": 13,
+      "p": 500
+    },
+    "unit": {
+      "th": "บาท",
+      "en": "baht"
+    }
+  },
+  {
+    "id": "th-p3-meas-903",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "measurement",
+    "subskill": "challenge: money change from two purchases",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "มีเงิน 500 บาท ซื้อสมุด 5 เล่ม เล่มละ 28 บาท และปากกา 4 ด้าม ด้ามละ 14 บาท เหลือเงินกี่บาท?",
+      "en": "You have 500 baht. Buy 5 notebooks at 28 baht each and 4 pens at 14 baht each. How much money remains?"
+    },
+    "hint": {
+      "th": "รวมราคาสินค้าทั้งสองชนิด แล้วลบจากเงินที่มี",
+      "en": "Add both purchase costs, then subtract from the money available."
+    },
+    "solution": {
+      "th": "500 − (5 × 28 + 4 × 14) = 304 บาท",
+      "en": "500 − (5 × 28 + 4 × 14) = 304 baht."
+    },
+    "options": [
+      {
+        "id": "309",
+        "label": "309"
+      },
+      {
+        "id": "304",
+        "label": "304"
+      },
+      {
+        "id": "303",
+        "label": "303"
+      },
+      {
+        "id": "306",
+        "label": "306"
+      }
+    ],
+    "answer": "304",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "moneyChange",
+      "a": 5,
+      "b": 28,
+      "c": 4,
+      "d": 14,
+      "p": 500
+    },
+    "unit": {
+      "th": "บาท",
+      "en": "baht"
+    }
+  },
+  {
+    "id": "th-p3-meas-904",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "measurement",
+    "subskill": "challenge: money change from two purchases",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "มีเงิน 500 บาท ซื้อสมุด 6 เล่ม เล่มละ 30 บาท และปากกา 5 ด้าม ด้ามละ 15 บาท เหลือเงินกี่บาท?",
+      "en": "You have 500 baht. Buy 6 notebooks at 30 baht each and 5 pens at 15 baht each. How much money remains?"
+    },
+    "hint": {
+      "th": "รวมราคาสินค้าทั้งสองชนิด แล้วลบจากเงินที่มี",
+      "en": "Add both purchase costs, then subtract from the money available."
+    },
+    "solution": {
+      "th": "500 − (6 × 30 + 5 × 15) = 245 บาท",
+      "en": "500 − (6 × 30 + 5 × 15) = 245 baht."
+    },
+    "options": [
+      {
+        "id": "244",
+        "label": "244"
+      },
+      {
+        "id": "247",
+        "label": "247"
+      },
+      {
+        "id": "250",
+        "label": "250"
+      },
+      {
+        "id": "245",
+        "label": "245"
+      }
+    ],
+    "answer": "245",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "moneyChange",
+      "a": 6,
+      "b": 30,
+      "c": 5,
+      "d": 15,
+      "p": 500
+    },
+    "unit": {
+      "th": "บาท",
+      "en": "baht"
+    }
+  },
+  {
+    "id": "th-p3-meas-905",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "measurement",
+    "subskill": "challenge: money change from two purchases",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "มีเงิน 500 บาท ซื้อสมุด 7 เล่ม เล่มละ 32 บาท และปากกา 6 ด้าม ด้ามละ 16 บาท เหลือเงินกี่บาท?",
+      "en": "You have 500 baht. Buy 7 notebooks at 32 baht each and 6 pens at 16 baht each. How much money remains?"
+    },
+    "hint": {
+      "th": "รวมราคาสินค้าทั้งสองชนิด แล้วลบจากเงินที่มี",
+      "en": "Add both purchase costs, then subtract from the money available."
+    },
+    "solution": {
+      "th": "500 − (7 × 32 + 6 × 16) = 180 บาท",
+      "en": "500 − (7 × 32 + 6 × 16) = 180 baht."
+    },
+    "options": [
+      {
+        "id": "180",
+        "label": "180"
+      },
+      {
+        "id": "179",
+        "label": "179"
+      },
+      {
+        "id": "182",
+        "label": "182"
+      },
+      {
+        "id": "185",
+        "label": "185"
+      }
+    ],
+    "answer": "180",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "moneyChange",
+      "a": 7,
+      "b": 32,
+      "c": 6,
+      "d": 16,
+      "p": 500
+    },
+    "unit": {
+      "th": "บาท",
+      "en": "baht"
+    }
+  },
+  {
+    "id": "th-p3-meas-906",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "measurement",
+    "subskill": "challenge: length after two cuts",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "เชือกยาว 5 เมตร 35 เซนติเมตร ตัดออก 120 เซนติเมตร แล้วตัดอีก 85 เซนติเมตร เหลือกี่เซนติเมตร?",
+      "en": "A rope is 5 metres 35 centimetres long. Cut off 120 centimetres, then another 85 centimetres. How many centimetres remain?"
+    },
+    "hint": {
+      "th": "เปลี่ยนเมตรเป็นเซนติเมตรก่อน แล้วลบทั้งสองส่วน",
+      "en": "Convert metres to centimetres, then subtract both cuts."
+    },
+    "solution": {
+      "th": "5 × 100 + 35 − 120 − 85 = 330 ซม.",
+      "en": "5 × 100 + 35 − 120 − 85 = 330 cm."
+    },
+    "options": [
+      {
+        "id": "332",
+        "label": "332"
+      },
+      {
+        "id": "335",
+        "label": "335"
+      },
+      {
+        "id": "330",
+        "label": "330"
+      },
+      {
+        "id": "329",
+        "label": "329"
+      }
+    ],
+    "answer": "330",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "lengthCuts",
+      "m": 5,
+      "c": 35,
+      "a": 120,
+      "b": 85
+    },
+    "unit": {
+      "th": "เซนติเมตร",
+      "en": "cm"
+    }
+  },
+  {
+    "id": "th-p3-meas-907",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "measurement",
+    "subskill": "challenge: length after two cuts",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "เชือกยาว 6 เมตร 40 เซนติเมตร ตัดออก 130 เซนติเมตร แล้วตัดอีก 90 เซนติเมตร เหลือกี่เซนติเมตร?",
+      "en": "A rope is 6 metres 40 centimetres long. Cut off 130 centimetres, then another 90 centimetres. How many centimetres remain?"
+    },
+    "hint": {
+      "th": "เปลี่ยนเมตรเป็นเซนติเมตรก่อน แล้วลบทั้งสองส่วน",
+      "en": "Convert metres to centimetres, then subtract both cuts."
+    },
+    "solution": {
+      "th": "6 × 100 + 40 − 130 − 90 = 420 ซม.",
+      "en": "6 × 100 + 40 − 130 − 90 = 420 cm."
+    },
+    "options": [
+      {
+        "id": "420",
+        "label": "420"
+      },
+      {
+        "id": "419",
+        "label": "419"
+      },
+      {
+        "id": "422",
+        "label": "422"
+      },
+      {
+        "id": "425",
+        "label": "425"
+      }
+    ],
+    "answer": "420",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "lengthCuts",
+      "m": 6,
+      "c": 40,
+      "a": 130,
+      "b": 90
+    },
+    "unit": {
+      "th": "เซนติเมตร",
+      "en": "cm"
+    }
+  },
+  {
+    "id": "th-p3-meas-908",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "measurement",
+    "subskill": "challenge: length after two cuts",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "เชือกยาว 7 เมตร 45 เซนติเมตร ตัดออก 140 เซนติเมตร แล้วตัดอีก 95 เซนติเมตร เหลือกี่เซนติเมตร?",
+      "en": "A rope is 7 metres 45 centimetres long. Cut off 140 centimetres, then another 95 centimetres. How many centimetres remain?"
+    },
+    "hint": {
+      "th": "เปลี่ยนเมตรเป็นเซนติเมตรก่อน แล้วลบทั้งสองส่วน",
+      "en": "Convert metres to centimetres, then subtract both cuts."
+    },
+    "solution": {
+      "th": "7 × 100 + 45 − 140 − 95 = 510 ซม.",
+      "en": "7 × 100 + 45 − 140 − 95 = 510 cm."
+    },
+    "options": [
+      {
+        "id": "515",
+        "label": "515"
+      },
+      {
+        "id": "510",
+        "label": "510"
+      },
+      {
+        "id": "509",
+        "label": "509"
+      },
+      {
+        "id": "512",
+        "label": "512"
+      }
+    ],
+    "answer": "510",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "lengthCuts",
+      "m": 7,
+      "c": 45,
+      "a": 140,
+      "b": 95
+    },
+    "unit": {
+      "th": "เซนติเมตร",
+      "en": "cm"
+    }
+  },
+  {
+    "id": "th-p3-meas-909",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "measurement",
+    "subskill": "challenge: length after two cuts",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "เชือกยาว 8 เมตร 50 เซนติเมตร ตัดออก 150 เซนติเมตร แล้วตัดอีก 100 เซนติเมตร เหลือกี่เซนติเมตร?",
+      "en": "A rope is 8 metres 50 centimetres long. Cut off 150 centimetres, then another 100 centimetres. How many centimetres remain?"
+    },
+    "hint": {
+      "th": "เปลี่ยนเมตรเป็นเซนติเมตรก่อน แล้วลบทั้งสองส่วน",
+      "en": "Convert metres to centimetres, then subtract both cuts."
+    },
+    "solution": {
+      "th": "8 × 100 + 50 − 150 − 100 = 600 ซม.",
+      "en": "8 × 100 + 50 − 150 − 100 = 600 cm."
+    },
+    "options": [
+      {
+        "id": "599",
+        "label": "599"
+      },
+      {
+        "id": "602",
+        "label": "602"
+      },
+      {
+        "id": "605",
+        "label": "605"
+      },
+      {
+        "id": "600",
+        "label": "600"
+      }
+    ],
+    "answer": "600",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "lengthCuts",
+      "m": 8,
+      "c": 50,
+      "a": 150,
+      "b": 100
+    },
+    "unit": {
+      "th": "เซนติเมตร",
+      "en": "cm"
+    }
+  },
+  {
+    "id": "th-p3-meas-910",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "measurement",
+    "subskill": "challenge: length after two cuts",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "เชือกยาว 9 เมตร 55 เซนติเมตร ตัดออก 160 เซนติเมตร แล้วตัดอีก 105 เซนติเมตร เหลือกี่เซนติเมตร?",
+      "en": "A rope is 9 metres 55 centimetres long. Cut off 160 centimetres, then another 105 centimetres. How many centimetres remain?"
+    },
+    "hint": {
+      "th": "เปลี่ยนเมตรเป็นเซนติเมตรก่อน แล้วลบทั้งสองส่วน",
+      "en": "Convert metres to centimetres, then subtract both cuts."
+    },
+    "solution": {
+      "th": "9 × 100 + 55 − 160 − 105 = 690 ซม.",
+      "en": "9 × 100 + 55 − 160 − 105 = 690 cm."
+    },
+    "options": [
+      {
+        "id": "695",
+        "label": "695"
+      },
+      {
+        "id": "690",
+        "label": "690"
+      },
+      {
+        "id": "689",
+        "label": "689"
+      },
+      {
+        "id": "692",
+        "label": "692"
+      }
+    ],
+    "answer": "690",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "lengthCuts",
+      "m": 9,
+      "c": 55,
+      "a": 160,
+      "b": 105
+    },
+    "unit": {
+      "th": "เซนติเมตร",
+      "en": "cm"
+    }
+  },
+  {
+    "id": "th-p3-geo-901",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "geometrySymmetry",
+    "subskill": "challenge: minimum cells to complete reflection",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "ต้องระบายสีช่องว่างเพิ่มอย่างน้อยกี่ช่อง เพื่อให้ตารางมีแกนสมมาตรแนวตั้งผ่านกึ่งกลาง? ห้ามลบช่องที่ระบายสีแล้ว",
+      "en": "What is the fewest empty cells to shade so the grid has a vertical through the centre line of symmetry? Do not erase shaded cells."
+    },
+    "hint": {
+      "th": "จับคู่ช่องที่อยู่ตรงข้ามแกน นับคู่ที่มีสีเพียงข้างเดียว",
+      "en": "Pair cells across the axis. Count pairs with exactly one shaded cell."
+    },
+    "solution": {
+      "th": "มี 6 คู่ที่ระบายสีเพียงข้างเดียว จึงต้องเพิ่ม 6 ช่อง",
+      "en": "There are 6 pairs with just one shaded cell, so 6 more cells must be shaded."
+    },
+    "options": [
+      {
+        "id": "6",
+        "label": "6"
+      },
+      {
+        "id": "5",
+        "label": "5"
+      },
+      {
+        "id": "7",
+        "label": "7"
+      },
+      {
+        "id": "4",
+        "label": "4"
+      }
+    ],
+    "answer": "6",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "completeSymmetry",
+      "rows": [
+        "1000",
+        "0101",
+        "1100",
+        "0010"
+      ],
+      "axis": "vertical"
+    },
+    "diagram": {
+      "kind": "grid",
+      "rows": [
+        "1000",
+        "0101",
+        "1100",
+        "0010"
+      ],
+      "alt": {
+        "th": "ตาราง 4 × 4 แต่ละแถว: ทึบ ว่าง ว่าง ว่าง; ว่าง ทึบ ว่าง ทึบ; ทึบ ทึบ ว่าง ว่าง; ว่าง ว่าง ทึบ ว่าง",
+        "en": "4 × 4 grid, rows: filled empty empty empty; empty filled empty filled; filled filled empty empty; empty empty filled empty"
+      }
+    }
+  },
+  {
+    "id": "th-p3-geo-902",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "geometrySymmetry",
+    "subskill": "challenge: minimum cells to complete reflection",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "ต้องระบายสีช่องว่างเพิ่มอย่างน้อยกี่ช่อง เพื่อให้ตารางมีแกนสมมาตรแนวตั้งผ่านกึ่งกลาง? ห้ามลบช่องที่ระบายสีแล้ว",
+      "en": "What is the fewest empty cells to shade so the grid has a vertical through the centre line of symmetry? Do not erase shaded cells."
+    },
+    "hint": {
+      "th": "จับคู่ช่องที่อยู่ตรงข้ามแกน นับคู่ที่มีสีเพียงข้างเดียว",
+      "en": "Pair cells across the axis. Count pairs with exactly one shaded cell."
+    },
+    "solution": {
+      "th": "มี 3 คู่ที่ระบายสีเพียงข้างเดียว จึงต้องเพิ่ม 3 ช่อง",
+      "en": "There are 3 pairs with just one shaded cell, so 3 more cells must be shaded."
+    },
+    "options": [
+      {
+        "id": "4",
+        "label": "4"
+      },
+      {
+        "id": "1",
+        "label": "1"
+      },
+      {
+        "id": "3",
+        "label": "3"
+      },
+      {
+        "id": "2",
+        "label": "2"
+      }
+    ],
+    "answer": "3",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "completeSymmetry",
+      "rows": [
+        "1010",
+        "0100",
+        "1001",
+        "0110"
+      ],
+      "axis": "vertical"
+    },
+    "diagram": {
+      "kind": "grid",
+      "rows": [
+        "1010",
+        "0100",
+        "1001",
+        "0110"
+      ],
+      "alt": {
+        "th": "ตาราง 4 × 4 แต่ละแถว: ทึบ ว่าง ทึบ ว่าง; ว่าง ทึบ ว่าง ว่าง; ทึบ ว่าง ว่าง ทึบ; ว่าง ทึบ ทึบ ว่าง",
+        "en": "4 × 4 grid, rows: filled empty filled empty; empty filled empty empty; filled empty empty filled; empty filled filled empty"
+      }
+    }
+  },
+  {
+    "id": "th-p3-geo-903",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "geometrySymmetry",
+    "subskill": "challenge: minimum cells to complete reflection",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "ต้องระบายสีช่องว่างเพิ่มอย่างน้อยกี่ช่อง เพื่อให้ตารางมีแกนสมมาตรแนวตั้งผ่านกึ่งกลาง? ห้ามลบช่องที่ระบายสีแล้ว",
+      "en": "What is the fewest empty cells to shade so the grid has a vertical through the centre line of symmetry? Do not erase shaded cells."
+    },
+    "hint": {
+      "th": "จับคู่ช่องที่อยู่ตรงข้ามแกน นับคู่ที่มีสีเพียงข้างเดียว",
+      "en": "Pair cells across the axis. Count pairs with exactly one shaded cell."
+    },
+    "solution": {
+      "th": "มี 6 คู่ที่ระบายสีเพียงข้างเดียว จึงต้องเพิ่ม 6 ช่อง",
+      "en": "There are 6 pairs with just one shaded cell, so 6 more cells must be shaded."
+    },
+    "options": [
+      {
+        "id": "6",
+        "label": "6"
+      },
+      {
+        "id": "5",
+        "label": "5"
+      },
+      {
+        "id": "7",
+        "label": "7"
+      },
+      {
+        "id": "4",
+        "label": "4"
+      }
+    ],
+    "answer": "6",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "completeSymmetry",
+      "rows": [
+        "1100",
+        "0001",
+        "1000",
+        "0101"
+      ],
+      "axis": "vertical"
+    },
+    "diagram": {
+      "kind": "grid",
+      "rows": [
+        "1100",
+        "0001",
+        "1000",
+        "0101"
+      ],
+      "alt": {
+        "th": "ตาราง 4 × 4 แต่ละแถว: ทึบ ทึบ ว่าง ว่าง; ว่าง ว่าง ว่าง ทึบ; ทึบ ว่าง ว่าง ว่าง; ว่าง ทึบ ว่าง ทึบ",
+        "en": "4 × 4 grid, rows: filled filled empty empty; empty empty empty filled; filled empty empty empty; empty filled empty filled"
+      }
+    }
+  },
+  {
+    "id": "th-p3-geo-904",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "geometrySymmetry",
+    "subskill": "challenge: minimum cells to complete reflection",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "ต้องระบายสีช่องว่างเพิ่มอย่างน้อยกี่ช่อง เพื่อให้ตารางมีแกนสมมาตรแนวตั้งผ่านกึ่งกลาง? ห้ามลบช่องที่ระบายสีแล้ว",
+      "en": "What is the fewest empty cells to shade so the grid has a vertical through the centre line of symmetry? Do not erase shaded cells."
+    },
+    "hint": {
+      "th": "จับคู่ช่องที่อยู่ตรงข้ามแกน นับคู่ที่มีสีเพียงข้างเดียว",
+      "en": "Pair cells across the axis. Count pairs with exactly one shaded cell."
+    },
+    "solution": {
+      "th": "มี 4 คู่ที่ระบายสีเพียงข้างเดียว จึงต้องเพิ่ม 4 ช่อง",
+      "en": "There are 4 pairs with just one shaded cell, so 4 more cells must be shaded."
+    },
+    "options": [
+      {
+        "id": "2",
+        "label": "2"
+      },
+      {
+        "id": "4",
+        "label": "4"
+      },
+      {
+        "id": "3",
+        "label": "3"
+      },
+      {
+        "id": "5",
+        "label": "5"
+      }
+    ],
+    "answer": "4",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "completeSymmetry",
+      "rows": [
+        "0001",
+        "0110",
+        "1000",
+        "1010"
+      ],
+      "axis": "vertical"
+    },
+    "diagram": {
+      "kind": "grid",
+      "rows": [
+        "0001",
+        "0110",
+        "1000",
+        "1010"
+      ],
+      "alt": {
+        "th": "ตาราง 4 × 4 แต่ละแถว: ว่าง ว่าง ว่าง ทึบ; ว่าง ทึบ ทึบ ว่าง; ทึบ ว่าง ว่าง ว่าง; ทึบ ว่าง ทึบ ว่าง",
+        "en": "4 × 4 grid, rows: empty empty empty filled; empty filled filled empty; filled empty empty empty; filled empty filled empty"
+      }
+    }
+  },
+  {
+    "id": "th-p3-geo-905",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "geometrySymmetry",
+    "subskill": "challenge: minimum cells to complete reflection",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "ต้องระบายสีช่องว่างเพิ่มอย่างน้อยกี่ช่อง เพื่อให้ตารางมีแกนสมมาตรแนวตั้งผ่านกึ่งกลาง? ห้ามลบช่องที่ระบายสีแล้ว",
+      "en": "What is the fewest empty cells to shade so the grid has a vertical through the centre line of symmetry? Do not erase shaded cells."
+    },
+    "hint": {
+      "th": "จับคู่ช่องที่อยู่ตรงข้ามแกน นับคู่ที่มีสีเพียงข้างเดียว",
+      "en": "Pair cells across the axis. Count pairs with exactly one shaded cell."
+    },
+    "solution": {
+      "th": "มี 4 คู่ที่ระบายสีเพียงข้างเดียว จึงต้องเพิ่ม 4 ช่อง",
+      "en": "There are 4 pairs with just one shaded cell, so 4 more cells must be shaded."
+    },
+    "options": [
+      {
+        "id": "3",
+        "label": "3"
+      },
+      {
+        "id": "5",
+        "label": "5"
+      },
+      {
+        "id": "2",
+        "label": "2"
+      },
+      {
+        "id": "4",
+        "label": "4"
+      }
+    ],
+    "answer": "4",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "completeSymmetry",
+      "rows": [
+        "1110",
+        "0100",
+        "0011",
+        "1001"
+      ],
+      "axis": "vertical"
+    },
+    "diagram": {
+      "kind": "grid",
+      "rows": [
+        "1110",
+        "0100",
+        "0011",
+        "1001"
+      ],
+      "alt": {
+        "th": "ตาราง 4 × 4 แต่ละแถว: ทึบ ทึบ ทึบ ว่าง; ว่าง ทึบ ว่าง ว่าง; ว่าง ว่าง ทึบ ทึบ; ทึบ ว่าง ว่าง ทึบ",
+        "en": "4 × 4 grid, rows: filled filled filled empty; empty filled empty empty; empty empty filled filled; filled empty empty filled"
+      }
+    }
+  },
+  {
+    "id": "th-p3-geo-906",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "geometrySymmetry",
+    "subskill": "challenge: minimum cells to complete reflection",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "ต้องระบายสีช่องว่างเพิ่มอย่างน้อยกี่ช่อง เพื่อให้ตารางมีแกนสมมาตรแนวนอนผ่านกึ่งกลาง? ห้ามลบช่องที่ระบายสีแล้ว",
+      "en": "What is the fewest empty cells to shade so the grid has a horizontal through the centre line of symmetry? Do not erase shaded cells."
+    },
+    "hint": {
+      "th": "จับคู่ช่องที่อยู่ตรงข้ามแกน นับคู่ที่มีสีเพียงข้างเดียว",
+      "en": "Pair cells across the axis. Count pairs with exactly one shaded cell."
+    },
+    "solution": {
+      "th": "มี 4 คู่ที่ระบายสีเพียงข้างเดียว จึงต้องเพิ่ม 4 ช่อง",
+      "en": "There are 4 pairs with just one shaded cell, so 4 more cells must be shaded."
+    },
+    "options": [
+      {
+        "id": "2",
+        "label": "2"
+      },
+      {
+        "id": "4",
+        "label": "4"
+      },
+      {
+        "id": "3",
+        "label": "3"
+      },
+      {
+        "id": "5",
+        "label": "5"
+      }
+    ],
+    "answer": "4",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "completeSymmetry",
+      "rows": [
+        "1000",
+        "1110",
+        "0010",
+        "0100"
+      ],
+      "axis": "horizontal"
+    },
+    "diagram": {
+      "kind": "grid",
+      "rows": [
+        "1000",
+        "1110",
+        "0010",
+        "0100"
+      ],
+      "alt": {
+        "th": "ตาราง 4 × 4 แต่ละแถว: ทึบ ว่าง ว่าง ว่าง; ทึบ ทึบ ทึบ ว่าง; ว่าง ว่าง ทึบ ว่าง; ว่าง ทึบ ว่าง ว่าง",
+        "en": "4 × 4 grid, rows: filled empty empty empty; filled filled filled empty; empty empty filled empty; empty filled empty empty"
+      }
+    }
+  },
+  {
+    "id": "th-p3-geo-907",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "geometrySymmetry",
+    "subskill": "challenge: minimum cells to complete reflection",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "ต้องระบายสีช่องว่างเพิ่มอย่างน้อยกี่ช่อง เพื่อให้ตารางมีแกนสมมาตรแนวนอนผ่านกึ่งกลาง? ห้ามลบช่องที่ระบายสีแล้ว",
+      "en": "What is the fewest empty cells to shade so the grid has a horizontal through the centre line of symmetry? Do not erase shaded cells."
+    },
+    "hint": {
+      "th": "จับคู่ช่องที่อยู่ตรงข้ามแกน นับคู่ที่มีสีเพียงข้างเดียว",
+      "en": "Pair cells across the axis. Count pairs with exactly one shaded cell."
+    },
+    "solution": {
+      "th": "มี 6 คู่ที่ระบายสีเพียงข้างเดียว จึงต้องเพิ่ม 6 ช่อง",
+      "en": "There are 6 pairs with just one shaded cell, so 6 more cells must be shaded."
+    },
+    "options": [
+      {
+        "id": "7",
+        "label": "7"
+      },
+      {
+        "id": "4",
+        "label": "4"
+      },
+      {
+        "id": "6",
+        "label": "6"
+      },
+      {
+        "id": "5",
+        "label": "5"
+      }
+    ],
+    "answer": "6",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "completeSymmetry",
+      "rows": [
+        "0110",
+        "0001",
+        "1010",
+        "1000"
+      ],
+      "axis": "horizontal"
+    },
+    "diagram": {
+      "kind": "grid",
+      "rows": [
+        "0110",
+        "0001",
+        "1010",
+        "1000"
+      ],
+      "alt": {
+        "th": "ตาราง 4 × 4 แต่ละแถว: ว่าง ทึบ ทึบ ว่าง; ว่าง ว่าง ว่าง ทึบ; ทึบ ว่าง ทึบ ว่าง; ทึบ ว่าง ว่าง ว่าง",
+        "en": "4 × 4 grid, rows: empty filled filled empty; empty empty empty filled; filled empty filled empty; filled empty empty empty"
+      }
+    }
+  },
+  {
+    "id": "th-p3-geo-908",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "geometrySymmetry",
+    "subskill": "challenge: minimum cells to complete reflection",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "ต้องระบายสีช่องว่างเพิ่มอย่างน้อยกี่ช่อง เพื่อให้ตารางมีแกนสมมาตรแนวนอนผ่านกึ่งกลาง? ห้ามลบช่องที่ระบายสีแล้ว",
+      "en": "What is the fewest empty cells to shade so the grid has a horizontal through the centre line of symmetry? Do not erase shaded cells."
+    },
+    "hint": {
+      "th": "จับคู่ช่องที่อยู่ตรงข้ามแกน นับคู่ที่มีสีเพียงข้างเดียว",
+      "en": "Pair cells across the axis. Count pairs with exactly one shaded cell."
+    },
+    "solution": {
+      "th": "มี 5 คู่ที่ระบายสีเพียงข้างเดียว จึงต้องเพิ่ม 5 ช่อง",
+      "en": "There are 5 pairs with just one shaded cell, so 5 more cells must be shaded."
+    },
+    "options": [
+      {
+        "id": "5",
+        "label": "5"
+      },
+      {
+        "id": "4",
+        "label": "4"
+      },
+      {
+        "id": "6",
+        "label": "6"
+      },
+      {
+        "id": "3",
+        "label": "3"
+      }
+    ],
+    "answer": "5",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "completeSymmetry",
+      "rows": [
+        "0101",
+        "1000",
+        "0011",
+        "0110"
+      ],
+      "axis": "horizontal"
+    },
+    "diagram": {
+      "kind": "grid",
+      "rows": [
+        "0101",
+        "1000",
+        "0011",
+        "0110"
+      ],
+      "alt": {
+        "th": "ตาราง 4 × 4 แต่ละแถว: ว่าง ทึบ ว่าง ทึบ; ทึบ ว่าง ว่าง ว่าง; ว่าง ว่าง ทึบ ทึบ; ว่าง ทึบ ทึบ ว่าง",
+        "en": "4 × 4 grid, rows: empty filled empty filled; filled empty empty empty; empty empty filled filled; empty filled filled empty"
+      }
+    }
+  },
+  {
+    "id": "th-p3-geo-909",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "geometrySymmetry",
+    "subskill": "challenge: minimum cells to complete reflection",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "ต้องระบายสีช่องว่างเพิ่มอย่างน้อยกี่ช่อง เพื่อให้ตารางมีแกนสมมาตรแนวนอนผ่านกึ่งกลาง? ห้ามลบช่องที่ระบายสีแล้ว",
+      "en": "What is the fewest empty cells to shade so the grid has a horizontal through the centre line of symmetry? Do not erase shaded cells."
+    },
+    "hint": {
+      "th": "จับคู่ช่องที่อยู่ตรงข้ามแกน นับคู่ที่มีสีเพียงข้างเดียว",
+      "en": "Pair cells across the axis. Count pairs with exactly one shaded cell."
+    },
+    "solution": {
+      "th": "มี 4 คู่ที่ระบายสีเพียงข้างเดียว จึงต้องเพิ่ม 4 ช่อง",
+      "en": "There are 4 pairs with just one shaded cell, so 4 more cells must be shaded."
+    },
+    "options": [
+      {
+        "id": "5",
+        "label": "5"
+      },
+      {
+        "id": "2",
+        "label": "2"
+      },
+      {
+        "id": "4",
+        "label": "4"
+      },
+      {
+        "id": "3",
+        "label": "3"
+      }
+    ],
+    "answer": "4",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "completeSymmetry",
+      "rows": [
+        "0010",
+        "1100",
+        "1001",
+        "0001"
+      ],
+      "axis": "horizontal"
+    },
+    "diagram": {
+      "kind": "grid",
+      "rows": [
+        "0010",
+        "1100",
+        "1001",
+        "0001"
+      ],
+      "alt": {
+        "th": "ตาราง 4 × 4 แต่ละแถว: ว่าง ว่าง ทึบ ว่าง; ทึบ ทึบ ว่าง ว่าง; ทึบ ว่าง ว่าง ทึบ; ว่าง ว่าง ว่าง ทึบ",
+        "en": "4 × 4 grid, rows: empty empty filled empty; filled filled empty empty; filled empty empty filled; empty empty empty filled"
+      }
+    }
+  },
+  {
+    "id": "th-p3-geo-910",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "geometrySymmetry",
+    "subskill": "challenge: minimum cells to complete reflection",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "ต้องระบายสีช่องว่างเพิ่มอย่างน้อยกี่ช่อง เพื่อให้ตารางมีแกนสมมาตรแนวนอนผ่านกึ่งกลาง? ห้ามลบช่องที่ระบายสีแล้ว",
+      "en": "What is the fewest empty cells to shade so the grid has a horizontal through the centre line of symmetry? Do not erase shaded cells."
+    },
+    "hint": {
+      "th": "จับคู่ช่องที่อยู่ตรงข้ามแกน นับคู่ที่มีสีเพียงข้างเดียว",
+      "en": "Pair cells across the axis. Count pairs with exactly one shaded cell."
+    },
+    "solution": {
+      "th": "มี 3 คู่ที่ระบายสีเพียงข้างเดียว จึงต้องเพิ่ม 3 ช่อง",
+      "en": "There are 3 pairs with just one shaded cell, so 3 more cells must be shaded."
+    },
+    "options": [
+      {
+        "id": "2",
+        "label": "2"
+      },
+      {
+        "id": "4",
+        "label": "4"
+      },
+      {
+        "id": "1",
+        "label": "1"
+      },
+      {
+        "id": "3",
+        "label": "3"
+      }
+    ],
+    "answer": "3",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "completeSymmetry",
+      "rows": [
+        "1011",
+        "0010",
+        "0100",
+        "1001"
+      ],
+      "axis": "horizontal"
+    },
+    "diagram": {
+      "kind": "grid",
+      "rows": [
+        "1011",
+        "0010",
+        "0100",
+        "1001"
+      ],
+      "alt": {
+        "th": "ตาราง 4 × 4 แต่ละแถว: ทึบ ว่าง ทึบ ทึบ; ว่าง ว่าง ทึบ ว่าง; ว่าง ทึบ ว่าง ว่าง; ทึบ ว่าง ว่าง ทึบ",
+        "en": "4 × 4 grid, rows: filled empty filled filled; empty empty filled empty; empty filled empty empty; filled empty empty filled"
+      }
+    }
+  },
+  {
+    "id": "th-p3-data-901",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "challenge: compare combined total",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "วันจันทร์ถึงวันพุธมีจำนวนหนังสือที่ยืมรวมกันมากกว่าวันพฤหัสบดีเท่าไร?",
+      "en": "How many more books were borrowed in total from Monday to Wednesday than on Thursday?"
+    },
+    "hint": {
+      "th": "รวมจำนวนสามวันแรก แล้วลบจำนวนวันพฤหัสบดี",
+      "en": "Add the first three days, then subtract Thursday."
+    },
+    "solution": {
+      "th": "6 + 10 + 4 − 8 = 12 เล่ม",
+      "en": "6 + 10 + 4 − 8 = 12 books."
+    },
+    "options": [
+      {
+        "id": "11",
+        "label": "11"
+      },
+      {
+        "id": "14",
+        "label": "14"
+      },
+      {
+        "id": "17",
+        "label": "17"
+      },
+      {
+        "id": "12",
+        "label": "12"
+      }
+    ],
+    "answer": "12",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "compareCombined",
+      "values": [
+        6,
+        10,
+        4,
+        8
+      ]
+    },
+    "diagram": {
+      "kind": "pictogram",
+      "title": {
+        "th": "จำนวนหนังสือที่ห้องสมุดให้ยืม",
+        "en": "Books borrowed from the library"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 3
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 5
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 2
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 4
+        }
+      ],
+      "scale": 2,
+      "alt": {
+        "th": "จำนวนหนังสือที่ห้องสมุดให้ยืม: วันจันทร์ 3; วันอังคาร 5; วันพุธ 2; วันพฤหัสบดี 4; 1 รูปแทน 2 เล่ม",
+        "en": "Books borrowed from the library: Monday 3; Tuesday 5; Wednesday 2; Thursday 4; one symbol represents 2 books"
+      }
+    },
+    "unit": {
+      "th": "เล่ม",
+      "en": "books"
+    }
+  },
+  {
+    "id": "th-p3-data-902",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "challenge: compare combined total",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "วันจันทร์ถึงวันพุธมีจำนวนหนังสือที่ยืมรวมกันมากกว่าวันพฤหัสบดีเท่าไร?",
+      "en": "How many more books were borrowed in total from Monday to Wednesday than on Thursday?"
+    },
+    "hint": {
+      "th": "รวมจำนวนสามวันแรก แล้วลบจำนวนวันพฤหัสบดี",
+      "en": "Add the first three days, then subtract Thursday."
+    },
+    "solution": {
+      "th": "12 + 18 + 9 − 15 = 24 เล่ม",
+      "en": "12 + 18 + 9 − 15 = 24 books."
+    },
+    "options": [
+      {
+        "id": "29",
+        "label": "29"
+      },
+      {
+        "id": "24",
+        "label": "24"
+      },
+      {
+        "id": "23",
+        "label": "23"
+      },
+      {
+        "id": "26",
+        "label": "26"
+      }
+    ],
+    "answer": "24",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "compareCombined",
+      "values": [
+        12,
+        18,
+        9,
+        15
+      ]
+    },
+    "diagram": {
+      "kind": "pictogram",
+      "title": {
+        "th": "จำนวนหนังสือที่ห้องสมุดให้ยืม",
+        "en": "Books borrowed from the library"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 4
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 6
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 3
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 5
+        }
+      ],
+      "scale": 3,
+      "alt": {
+        "th": "จำนวนหนังสือที่ห้องสมุดให้ยืม: วันจันทร์ 4; วันอังคาร 6; วันพุธ 3; วันพฤหัสบดี 5; 1 รูปแทน 3 เล่ม",
+        "en": "Books borrowed from the library: Monday 4; Tuesday 6; Wednesday 3; Thursday 5; one symbol represents 3 books"
+      }
+    },
+    "unit": {
+      "th": "เล่ม",
+      "en": "books"
+    }
+  },
+  {
+    "id": "th-p3-data-903",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "challenge: compare combined total",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "วันจันทร์ถึงวันพุธมีจำนวนหนังสือที่ยืมรวมกันมากกว่าวันพฤหัสบดีเท่าไร?",
+      "en": "How many more books were borrowed in total from Monday to Wednesday than on Thursday?"
+    },
+    "hint": {
+      "th": "รวมจำนวนสามวันแรก แล้วลบจำนวนวันพฤหัสบดี",
+      "en": "Add the first three days, then subtract Thursday."
+    },
+    "solution": {
+      "th": "20 + 28 + 16 − 16 = 48 เล่ม",
+      "en": "20 + 28 + 16 − 16 = 48 books."
+    },
+    "options": [
+      {
+        "id": "50",
+        "label": "50"
+      },
+      {
+        "id": "53",
+        "label": "53"
+      },
+      {
+        "id": "48",
+        "label": "48"
+      },
+      {
+        "id": "47",
+        "label": "47"
+      }
+    ],
+    "answer": "48",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "compareCombined",
+      "values": [
+        20,
+        28,
+        16,
+        16
+      ]
+    },
+    "diagram": {
+      "kind": "pictogram",
+      "title": {
+        "th": "จำนวนหนังสือที่ห้องสมุดให้ยืม",
+        "en": "Books borrowed from the library"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 5
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 7
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 4
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 4
+        }
+      ],
+      "scale": 4,
+      "alt": {
+        "th": "จำนวนหนังสือที่ห้องสมุดให้ยืม: วันจันทร์ 5; วันอังคาร 7; วันพุธ 4; วันพฤหัสบดี 4; 1 รูปแทน 4 เล่ม",
+        "en": "Books borrowed from the library: Monday 5; Tuesday 7; Wednesday 4; Thursday 4; one symbol represents 4 books"
+      }
+    },
+    "unit": {
+      "th": "เล่ม",
+      "en": "books"
+    }
+  },
+  {
+    "id": "th-p3-data-904",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "challenge: compare combined total",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "วันจันทร์ถึงวันพุธมีจำนวนหนังสือที่ยืมรวมกันมากกว่าวันพฤหัสบดีเท่าไร?",
+      "en": "How many more books were borrowed in total from Monday to Wednesday than on Thursday?"
+    },
+    "hint": {
+      "th": "รวมจำนวนสามวันแรก แล้วลบจำนวนวันพฤหัสบดี",
+      "en": "Add the first three days, then subtract Thursday."
+    },
+    "solution": {
+      "th": "12 + 10 + 10 − 10 = 22 เล่ม",
+      "en": "12 + 10 + 10 − 10 = 22 books."
+    },
+    "options": [
+      {
+        "id": "22",
+        "label": "22"
+      },
+      {
+        "id": "21",
+        "label": "21"
+      },
+      {
+        "id": "24",
+        "label": "24"
+      },
+      {
+        "id": "27",
+        "label": "27"
+      }
+    ],
+    "answer": "22",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "compareCombined",
+      "values": [
+        12,
+        10,
+        10,
+        10
+      ]
+    },
+    "diagram": {
+      "kind": "pictogram",
+      "title": {
+        "th": "จำนวนหนังสือที่ห้องสมุดให้ยืม",
+        "en": "Books borrowed from the library"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 6
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 5
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 5
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 5
+        }
+      ],
+      "scale": 2,
+      "alt": {
+        "th": "จำนวนหนังสือที่ห้องสมุดให้ยืม: วันจันทร์ 6; วันอังคาร 5; วันพุธ 5; วันพฤหัสบดี 5; 1 รูปแทน 2 เล่ม",
+        "en": "Books borrowed from the library: Monday 6; Tuesday 5; Wednesday 5; Thursday 5; one symbol represents 2 books"
+      }
+    },
+    "unit": {
+      "th": "เล่ม",
+      "en": "books"
+    }
+  },
+  {
+    "id": "th-p3-data-905",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "challenge: compare combined total",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "วันจันทร์ถึงวันพุธมีจำนวนหนังสือที่ยืมรวมกันมากกว่าวันพฤหัสบดีเท่าไร?",
+      "en": "How many more books were borrowed in total from Monday to Wednesday than on Thursday?"
+    },
+    "hint": {
+      "th": "รวมจำนวนสามวันแรก แล้วลบจำนวนวันพฤหัสบดี",
+      "en": "Add the first three days, then subtract Thursday."
+    },
+    "solution": {
+      "th": "9 + 18 + 18 − 12 = 33 เล่ม",
+      "en": "9 + 18 + 18 − 12 = 33 books."
+    },
+    "options": [
+      {
+        "id": "35",
+        "label": "35"
+      },
+      {
+        "id": "38",
+        "label": "38"
+      },
+      {
+        "id": "33",
+        "label": "33"
+      },
+      {
+        "id": "32",
+        "label": "32"
+      }
+    ],
+    "answer": "33",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "compareCombined",
+      "values": [
+        9,
+        18,
+        18,
+        12
+      ]
+    },
+    "diagram": {
+      "kind": "pictogram",
+      "title": {
+        "th": "จำนวนหนังสือที่ห้องสมุดให้ยืม",
+        "en": "Books borrowed from the library"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 3
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 6
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 6
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 4
+        }
+      ],
+      "scale": 3,
+      "alt": {
+        "th": "จำนวนหนังสือที่ห้องสมุดให้ยืม: วันจันทร์ 3; วันอังคาร 6; วันพุธ 6; วันพฤหัสบดี 4; 1 รูปแทน 3 เล่ม",
+        "en": "Books borrowed from the library: Monday 3; Tuesday 6; Wednesday 6; Thursday 4; one symbol represents 3 books"
+      }
+    },
+    "unit": {
+      "th": "เล่ม",
+      "en": "books"
+    }
+  },
+  {
+    "id": "th-p3-data-906",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "challenge: compare combined total",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "วันจันทร์ถึงวันพุธมีจำนวนหนังสือที่ยืมรวมกันมากกว่าวันพฤหัสบดีเท่าไร?",
+      "en": "How many more books were borrowed in total from Monday to Wednesday than on Thursday?"
+    },
+    "hint": {
+      "th": "รวมจำนวนสามวันแรก แล้วลบจำนวนวันพฤหัสบดี",
+      "en": "Add the first three days, then subtract Thursday."
+    },
+    "solution": {
+      "th": "4 + 7 + 2 − 5 = 8 เล่ม",
+      "en": "4 + 7 + 2 − 5 = 8 books."
+    },
+    "options": [
+      {
+        "id": "7",
+        "label": "7"
+      },
+      {
+        "id": "10",
+        "label": "10"
+      },
+      {
+        "id": "13",
+        "label": "13"
+      },
+      {
+        "id": "8",
+        "label": "8"
+      }
+    ],
+    "answer": "8",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "compareCombined",
+      "values": [
+        4,
+        7,
+        2,
+        5
+      ]
+    },
+    "diagram": {
+      "kind": "table",
+      "title": {
+        "th": "จำนวนหนังสือที่ห้องสมุดให้ยืม",
+        "en": "Books borrowed from the library"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 4
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 7
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 2
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 5
+        }
+      ],
+      "scale": 1,
+      "alt": {
+        "th": "จำนวนหนังสือที่ห้องสมุดให้ยืม: วันจันทร์ 4; วันอังคาร 7; วันพุธ 2; วันพฤหัสบดี 5; จำนวนเล่ม",
+        "en": "Books borrowed from the library: Monday 4; Tuesday 7; Wednesday 2; Thursday 5; number of books"
+      }
+    },
+    "unit": {
+      "th": "เล่ม",
+      "en": "books"
+    }
+  },
+  {
+    "id": "th-p3-data-907",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "challenge: compare combined total",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "วันจันทร์ถึงวันพุธมีจำนวนหนังสือที่ยืมรวมกันมากกว่าวันพฤหัสบดีเท่าไร?",
+      "en": "How many more books were borrowed in total from Monday to Wednesday than on Thursday?"
+    },
+    "hint": {
+      "th": "รวมจำนวนสามวันแรก แล้วลบจำนวนวันพฤหัสบดี",
+      "en": "Add the first three days, then subtract Thursday."
+    },
+    "solution": {
+      "th": "5 + 5 + 3 − 4 = 9 เล่ม",
+      "en": "5 + 5 + 3 − 4 = 9 books."
+    },
+    "options": [
+      {
+        "id": "14",
+        "label": "14"
+      },
+      {
+        "id": "9",
+        "label": "9"
+      },
+      {
+        "id": "8",
+        "label": "8"
+      },
+      {
+        "id": "11",
+        "label": "11"
+      }
+    ],
+    "answer": "9",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "compareCombined",
+      "values": [
+        5,
+        5,
+        3,
+        4
+      ]
+    },
+    "diagram": {
+      "kind": "table",
+      "title": {
+        "th": "จำนวนหนังสือที่ห้องสมุดให้ยืม",
+        "en": "Books borrowed from the library"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 5
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 5
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 3
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 4
+        }
+      ],
+      "scale": 1,
+      "alt": {
+        "th": "จำนวนหนังสือที่ห้องสมุดให้ยืม: วันจันทร์ 5; วันอังคาร 5; วันพุธ 3; วันพฤหัสบดี 4; จำนวนเล่ม",
+        "en": "Books borrowed from the library: Monday 5; Tuesday 5; Wednesday 3; Thursday 4; number of books"
+      }
+    },
+    "unit": {
+      "th": "เล่ม",
+      "en": "books"
+    }
+  },
+  {
+    "id": "th-p3-data-908",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "challenge: compare combined total",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "วันจันทร์ถึงวันพุธมีจำนวนหนังสือที่ยืมรวมกันมากกว่าวันพฤหัสบดีเท่าไร?",
+      "en": "How many more books were borrowed in total from Monday to Wednesday than on Thursday?"
+    },
+    "hint": {
+      "th": "รวมจำนวนสามวันแรก แล้วลบจำนวนวันพฤหัสบดี",
+      "en": "Add the first three days, then subtract Thursday."
+    },
+    "solution": {
+      "th": "6 + 6 + 4 − 5 = 11 เล่ม",
+      "en": "6 + 6 + 4 − 5 = 11 books."
+    },
+    "options": [
+      {
+        "id": "10",
+        "label": "10"
+      },
+      {
+        "id": "13",
+        "label": "13"
+      },
+      {
+        "id": "16",
+        "label": "16"
+      },
+      {
+        "id": "11",
+        "label": "11"
+      }
+    ],
+    "answer": "11",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "compareCombined",
+      "values": [
+        6,
+        6,
+        4,
+        5
+      ]
+    },
+    "diagram": {
+      "kind": "table",
+      "title": {
+        "th": "จำนวนหนังสือที่ห้องสมุดให้ยืม",
+        "en": "Books borrowed from the library"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 6
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 6
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 4
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 5
+        }
+      ],
+      "scale": 1,
+      "alt": {
+        "th": "จำนวนหนังสือที่ห้องสมุดให้ยืม: วันจันทร์ 6; วันอังคาร 6; วันพุธ 4; วันพฤหัสบดี 5; จำนวนเล่ม",
+        "en": "Books borrowed from the library: Monday 6; Tuesday 6; Wednesday 4; Thursday 5; number of books"
+      }
+    },
+    "unit": {
+      "th": "เล่ม",
+      "en": "books"
+    }
+  },
+  {
+    "id": "th-p3-data-909",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "challenge: compare combined total",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "วันจันทร์ถึงวันพุธมีจำนวนหนังสือที่ยืมรวมกันมากกว่าวันพฤหัสบดีเท่าไร?",
+      "en": "How many more books were borrowed in total from Monday to Wednesday than on Thursday?"
+    },
+    "hint": {
+      "th": "รวมจำนวนสามวันแรก แล้วลบจำนวนวันพฤหัสบดี",
+      "en": "Add the first three days, then subtract Thursday."
+    },
+    "solution": {
+      "th": "3 + 7 + 5 − 4 = 11 เล่ม",
+      "en": "3 + 7 + 5 − 4 = 11 books."
+    },
+    "options": [
+      {
+        "id": "11",
+        "label": "11"
+      },
+      {
+        "id": "10",
+        "label": "10"
+      },
+      {
+        "id": "13",
+        "label": "13"
+      },
+      {
+        "id": "16",
+        "label": "16"
+      }
+    ],
+    "answer": "11",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "compareCombined",
+      "values": [
+        3,
+        7,
+        5,
+        4
+      ]
+    },
+    "diagram": {
+      "kind": "table",
+      "title": {
+        "th": "จำนวนหนังสือที่ห้องสมุดให้ยืม",
+        "en": "Books borrowed from the library"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 3
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 7
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 5
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 4
+        }
+      ],
+      "scale": 1,
+      "alt": {
+        "th": "จำนวนหนังสือที่ห้องสมุดให้ยืม: วันจันทร์ 3; วันอังคาร 7; วันพุธ 5; วันพฤหัสบดี 4; จำนวนเล่ม",
+        "en": "Books borrowed from the library: Monday 3; Tuesday 7; Wednesday 5; Thursday 4; number of books"
+      }
+    },
+    "unit": {
+      "th": "เล่ม",
+      "en": "books"
+    }
+  },
+  {
+    "id": "th-p3-data-910",
+    "edition": "th",
+    "grade": 3,
+    "regime": "2551/2560",
+    "category": "data",
+    "subskill": "challenge: compare combined total",
+    "difficulty": "advanced",
+    "format": "mcq",
+    "stem": {
+      "th": "วันจันทร์ถึงวันพุธมีจำนวนหนังสือที่ยืมรวมกันมากกว่าวันพฤหัสบดีเท่าไร?",
+      "en": "How many more books were borrowed in total from Monday to Wednesday than on Thursday?"
+    },
+    "hint": {
+      "th": "รวมจำนวนสามวันแรก แล้วลบจำนวนวันพฤหัสบดี",
+      "en": "Add the first three days, then subtract Thursday."
+    },
+    "solution": {
+      "th": "4 + 5 + 6 − 5 = 10 เล่ม",
+      "en": "4 + 5 + 6 − 5 = 10 books."
+    },
+    "options": [
+      {
+        "id": "12",
+        "label": "12"
+      },
+      {
+        "id": "15",
+        "label": "15"
+      },
+      {
+        "id": "10",
+        "label": "10"
+      },
+      {
+        "id": "9",
+        "label": "9"
+      }
+    ],
+    "answer": "10",
+    "qaStatus": "draft",
+    "revision": 1,
+    "provenance": "Original Pocket LaoShi challenge practice; independent academic review pending; excluded from NT paper",
+    "calculation": {
+      "op": "compareCombined",
+      "values": [
+        4,
+        5,
+        6,
+        5
+      ]
+    },
+    "diagram": {
+      "kind": "table",
+      "title": {
+        "th": "จำนวนหนังสือที่ห้องสมุดให้ยืม",
+        "en": "Books borrowed from the library"
+      },
+      "rows": [
+        {
+          "label": {
+            "th": "วันจันทร์",
+            "en": "Monday"
+          },
+          "count": 4
+        },
+        {
+          "label": {
+            "th": "วันอังคาร",
+            "en": "Tuesday"
+          },
+          "count": 5
+        },
+        {
+          "label": {
+            "th": "วันพุธ",
+            "en": "Wednesday"
+          },
+          "count": 6
+        },
+        {
+          "label": {
+            "th": "วันพฤหัสบดี",
+            "en": "Thursday"
+          },
+          "count": 5
+        }
+      ],
+      "scale": 1,
+      "alt": {
+        "th": "จำนวนหนังสือที่ห้องสมุดให้ยืม: วันจันทร์ 4; วันอังคาร 5; วันพุธ 6; วันพฤหัสบดี 5; จำนวนเล่ม",
+        "en": "Books borrowed from the library: Monday 4; Tuesday 5; Wednesday 6; Thursday 5; number of books"
+      }
+    },
+    "unit": {
+      "th": "เล่ม",
+      "en": "books"
+    }
+  }
+]
