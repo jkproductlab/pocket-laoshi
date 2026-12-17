@@ -3,7 +3,7 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: ['dev/v0.2-foundation', 'dev/v0.2-remediation', 'dev/v0.3-adaptive-th', 'dev/v0.3.0.1-remediation-th', 'dev/v0.3.1-voice-integrated-th']
+    branches: ['dev/v0.2-foundation', 'dev/v0.2-remediation', 'dev/v0.3-adaptive-th', 'dev/v0.3.0.1-remediation-th', 'dev/v0.3.1-voice-integrated-th', 'dev/v0.3.2-working-pad-th']
 permissions:
   contents: read
 jobs:
@@ -30,4 +30,6 @@ jobs:
       - run: node --check shared/adaptive.mjs
       - run: node --check shared/thai-nt-result.mjs
       - run: node --check shared/voice.mjs
+      - run: node --check shared/working-pad.mjs
+      - run: node --check shared/working-pad-ui.mjs
       - run: node --test tests/*.test.mjs
