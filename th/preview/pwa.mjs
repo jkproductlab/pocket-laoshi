@@ -15,11 +15,11 @@ function installGuide(){
  const lang=()=>document.getElementById('language')?.value||'en';
  const tr=k=>{const [en,th]=words[k];return lang()==='th'?th:lang()==='bi'?th+' / '+en:en};
  function render(){title.textContent=tr('heading');intro.textContent=tr('intro');label.textContent=tr('device');native.textContent=tr('native');installed.textContent=tr('installed');for(const o of choice.options)o.textContent=tr(o.value);steps.replaceChildren(...modes[choice.value].map(k=>make('li',tr(k))));note.textContent=tr('fallback');const app=standalone();installed.hidden=!app;for(const e of [intro,label,choice,steps,note])e.hidden=app;native.hidden=app||!promptReady}
- details.append(title,intro,label,choice,steps,native,note,installed);slot.append(details);choice.onchange=render;document.getElementById('language')?.addEventListener('change',render);native.onclick=()=>install.click();window.matchMedia('(display-mode: standalone)').addEventListener?.('change',render);render();
+ details.append(title,intro,label,choice,steps,native,note,installed);slot.append(details);choice.onchange=render;document.getElementById('language')?.addEventListener('change',render);document.getElementById('language')?.addEventListener('laoshi-language-ready',render);native.onclick=()=>install.click();window.matchMedia('(display-mode: standalone)').addEventListener?.('change',render);render();
  return {ready(v){promptReady=v;render()},installed(){appInstalled=true;promptReady=false;render()}};
 }
 const guide=installGuide();
-function state(th,en){status.textContent=th+' / '+en}
+let offlineWords=['กำลังเตรียมออฟไลน์','Preparing offline access'];function paintOffline(){const lang=document.getElementById('language')?.value||'th';status.textContent=lang==='en'?offlineWords[1]:lang==='bi'?offlineWords.join(' / '):offlineWords[0]}function state(th,en){offlineWords=[th,en];paintOffline()}document.getElementById('language')?.addEventListener('change',paintOffline);document.getElementById('language')?.addEventListener('laoshi-language-ready',paintOffline);
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();promptEvent=e;install.hidden=false;guide?.ready(true)});
 window.addEventListener('appinstalled',()=>{promptEvent=null;install.hidden=true;guide?.installed()});
 install.onclick=async()=>{if(!promptEvent)return;const p=promptEvent;promptEvent=null;install.hidden=true;guide?.ready(false);try{await p.prompt();await p.userChoice}catch{}};
