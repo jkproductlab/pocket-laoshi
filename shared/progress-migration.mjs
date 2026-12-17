@@ -5,10 +5,12 @@ import {loadPoints,serializePoints} from './points.mjs';
 import {restoreMission,dayKey} from './mission.mjs';
 const PACKS={sg:'sg-p6-maths',th:'th-p3-maths'};
 export function migrationKeys(path,packId){
- const match=/^\/pocket-laoshi-staging\/(v0301|v032)\/(sg|th)\/preview(?:\/index\.html|\/)?$/.exec(path);
+ const match=/^\/pocket-laoshi-staging\/(v0301|v032|v035|v035-integrated)\/(sg|th)\/preview(?:\/index\.html|\/)?$/.exec(path);
  if(!match||PACKS[match[2]]!==packId)return null;
  const version=match[1],ed=match[2],base='/pocket-laoshi-staging/',key=v=>'pocket-laoshi-staging-'+v+'-adaptive-v1-'+packId+'-revision@'+base+v+'/'+ed+'/preview';
- return {source:key(version==='v032'?'v0301':'v030'),target:key(version),fallback:key('v030'),version,ed};
+ const prior=version==='v035-integrated'?'v035':version==='v035'?'v034':version==='v032'?'v0301':'v030';
+ const fallback=version.startsWith('v035')?prior:'v030';
+ return {source:key(prior),target:key(version),fallback:key(fallback),version,ed,prior,fallbackVersion:fallback};
 }
 export function migratePreviewProgress({storage,path,packId,targetKey,items,historyKey=null,now=Date.now()}){
  const keys=migrationKeys(path,packId);if(!keys||keys.target!==targetKey)return {status:'not-applicable',copied:0};
@@ -18,7 +20,7 @@ export function migratePreviewProgress({storage,path,packId,targetKey,items,hist
   const historyName=keys.ed==='sg'?'sg-history':'th-v2-draft-progress';
   const hk=v=>'pocket-laoshi-staging-'+v+'-'+historyName;
   if(historyKey!==null&&historyKey!==hk(keys.version))return {status:'not-applicable',copied};
-  const rawHistory=historyKey===null?null:storage.getItem(hk(keys.version==='v032'?'v0301':'v030'))??storage.getItem(hk('v030'));
+  const rawHistory=historyKey===null?null:storage.getItem(hk(keys.prior))??storage.getItem(hk(keys.fallbackVersion));
   if(storage.getItem(marker)!==null)return {status:'already-checked',copied};
   const suffixes=['','-achievement-points-v1','-mission-v1'];
   const present=rawHistory!==null||suffixes.some(s=>storage.getItem(keys.source+s)!==null||storage.getItem(keys.fallback+s)!==null);
