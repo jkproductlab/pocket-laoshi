@@ -28,3 +28,30 @@ let offlineMode='preparing';
 function showOffline(mode){offlineMode=mode;const words=messages[mode];const lang=document.getElementById('language')?.value||'en';const text=lang==='en'?words[1]:lang==='bi'?words.join(' / '):words[0];status.textContent=text;const warning=document.getElementById('offline-warning');if(warning){warning.hidden=!['update','incomplete','timeout'].includes(mode);warning.textContent=warning.hidden?'':text}}
 document.getElementById('language')?.addEventListener('change',()=>showOffline(offlineMode));document.getElementById('language')?.addEventListener('laoshi-language-ready',()=>showOffline(offlineMode));
 observeOffline(navigator.serviceWorker,showOffline);
+
+// Singapore-only QA diagnostics. No writes, unregister, cache deletion or network probes.
+const diagnostics=document.getElementById('offline-diagnostics'),diagOutput=document.getElementById('offline-diagnostics-output');
+const workerInfo=w=>w?{state:w.state,scriptURL:w.scriptURL}:null;
+const bounded=(promise,ms=3000)=>new Promise(resolve=>{const timer=setTimeout(()=>resolve({error:'Timed out'}),ms);Promise.resolve(promise).then(value=>{clearTimeout(timer);resolve({value})},e=>{clearTimeout(timer);resolve({error:String(e?.name??'Error')+': '+String(e?.message??e)})})});
+let diagSequence=0;
+async function inspectOffline(){
+ const sequence=++diagSequence;diagOutput.textContent='Checking…';
+ const sw=navigator.serviceWorker,expectedScope=new URL('./',location.href).href;
+ const result={status:offlineMode,online:navigator.onLine,secureContext:globalThis.isSecureContext,expectedScope,controller:workerInfo(sw?.controller)};
+ if(!sw){result.error='Service worker API unavailable';diagOutput.textContent=JSON.stringify(result,null,2);return}
+ const reg=await bounded(sw.getRegistration(expectedScope));
+ result.registration=reg.error??(reg.value?{scope:reg.value.scope,installing:workerInfo(reg.value.installing),waiting:workerInfo(reg.value.waiting),active:workerInfo(reg.value.active)}:null);
+ const regs=await bounded(sw.getRegistrations());result.registrationScopes=regs.error??regs.value.map(r=>r.scope);
+ const keys=await bounded(globalThis.caches?.keys());result.cacheNames=keys.error??keys.value??null;
+ const candidate=(keys.value??[]).filter(k=>k==='pl-preview-sg-v2-r30');
+ result.expectedCache=candidate[0]??'Current diagnostic cache not found';
+ if(candidate.length){const listing=await bounded(caches.open(candidate[0]).then(c=>c.keys()));result.cachedURLs=listing.error??listing.value.map(r=>r.url);result.cachedCount=listing.value?.length??null}
+ if(sw.controller&&typeof MessageChannel==='function'){
+  const worker=sw.controller;
+  const audit=await bounded(new Promise(resolve=>{const c=new MessageChannel();const timeout=setTimeout(()=>{c.port1.close();resolve({error:'No audit reply'})},2500);c.port1.onmessage=e=>{clearTimeout(timeout);c.port1.close();resolve(e.data)};try{worker.postMessage({type:'laoshi-offline-audit'},[c.port2])}catch(e){clearTimeout(timeout);c.port1.close();resolve({error:String(e)})}}));
+  result.workerAudit=audit.error??audit.value;
+ }else result.workerAudit='No controller or MessageChannel';
+ result.status=offlineMode;result.controller=workerInfo(sw.controller);
+ if(sequence===diagSequence)diagOutput.textContent=JSON.stringify(result,null,2);
+}
+if(diagnostics&&diagOutput){const run=()=>inspectOffline().catch(e=>{diagOutput.textContent='Diagnostics failed: '+String(e)});diagnostics.addEventListener('toggle',()=>{if(diagnostics.open)run()});document.getElementById('offline-diagnostics-refresh').onclick=run}
