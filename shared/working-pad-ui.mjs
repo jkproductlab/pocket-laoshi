@@ -26,3 +26,14 @@ export function mountWorkingPad(host,{language=()=> 'en',storage=()=>globalThis.
  window.addEventListener('pagehide',cancel);document.addEventListener('visibilitychange',()=>{if(document.hidden)cancel()});
  return {bind,refresh,cancel};
 }
+
+// Display submitted ink as supporting evidence only, never as an editable answer.
+export function renderSavedWorking(host,key,language='en',storage=()=>globalThis.localStorage){
+ const label=(en,th)=>language==='bi'?th+' / '+en:language==='th'?th:en;
+ let data;try{data=loadPad(storage().getItem(key))}catch{const p=document.createElement('p');p.textContent=label('Saved working unavailable.','ไม่สามารถเปิดวิธีคิดที่บันทึกไว้');host.append(p);return false}
+ if(!data.strokes.length)return false;
+ const details=document.createElement('details'),summary=document.createElement('summary'),canvas=document.createElement('canvas');summary.textContent=label('View saved handwriting (read only)','ดูวิธีคิดที่บันทึกไว้ (อ่านอย่างเดียว)');canvas.width=900;canvas.height=600;canvas.style.cssText='width:100%;height:auto;display:block;border:1px solid #a9c4c3;background:white';canvas.setAttribute('aria-label',label('Saved handwritten working','วิธีคิดที่เขียนไว้'));const ctx=canvas.getContext('2d');if(!ctx)return false;
+ ctx.fillStyle='#fff';ctx.fillRect(0,0,900,600);if(data.grid){ctx.strokeStyle='#dce7ec';ctx.lineWidth=1;ctx.beginPath();for(let x=0;x<=900;x+=30){ctx.moveTo(x,0);ctx.lineTo(x,600)}for(let y=0;y<=600;y+=30){ctx.moveTo(0,y);ctx.lineTo(900,y)}ctx.stroke()}
+ ctx.strokeStyle='#234c87';ctx.fillStyle='#234c87';ctx.lineWidth=3;ctx.lineCap='round';ctx.lineJoin='round';for(const s of data.strokes){ctx.beginPath();if(s.length===1){ctx.arc(s[0][0]*900,s[0][1]*600,1.5,0,Math.PI*2);ctx.fill()}else{s.forEach(([x,y],i)=>i?ctx.lineTo(x*900,y*600):ctx.moveTo(x*900,y*600));ctx.stroke()}}
+ details.append(summary,canvas);host.append(details);return true;
+}
