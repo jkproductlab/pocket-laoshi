@@ -1,3 +1,4 @@
+import {observeOffline} from '../../shared/offline-readiness.mjs';
 const status=document.getElementById('offline-status'),install=document.getElementById('install-app');let deferred=null;
 
 // Installation is optional. Browser capability, not the device name, determines native prompting.
@@ -22,4 +23,8 @@ const guide=installGuide();
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;install.hidden=false;guide?.ready(true)});
 window.addEventListener('appinstalled',()=>{deferred=null;install.hidden=true;guide?.installed()});
 install.onclick=async()=>{if(!deferred)return;const p=deferred;deferred=null;install.hidden=true;guide?.ready(false);try{await p.prompt();await p.userChoice}catch{}};
-if('serviceWorker' in navigator){status.textContent='Preparing offline access…';(async()=>{try{const r=await navigator.serviceWorker.register('./sw.js',{scope:'./'});const check=()=>{if(r.waiting)status.textContent='Update ready — close all Singapore preview tabs and reopen.';else if(navigator.serviceWorker.controller===r.active&&r.active?.state==='activated')status.textContent='Offline resources ready. Test an airplane-mode reload.';else status.textContent='Preparing offline access…'};navigator.serviceWorker.addEventListener('controllerchange',check);function watch(){const w=r.installing;w?.addEventListener('statechange',()=>{if(w.state==='redundant'&&!r.active)status.textContent='Offline setup incomplete.';else check()})}r.addEventListener('updatefound',watch);watch();check()}catch{status.textContent='Offline setup unavailable.'}})()}else status.textContent='Offline support unavailable in this browser.';
+const messages={preparing:['กำลังเตรียมออฟไลน์','Preparing offline access'],ready:['พร้อมใช้งานออฟไลน์','Offline resources ready'],update:['ปิดทุกแท็บแล้วเปิดใหม่เพื่ออัปเดต','Close all preview tabs and reopen to update'],incomplete:['ออฟไลน์ยังไม่พร้อม ลองโหลดใหม่เมื่อออนไลน์','Offline setup incomplete. Reload when online.'],timeout:['ออฟไลน์ยังไม่พร้อม ลองโหลดใหม่เมื่อออนไลน์','Offline setup taking longer than expected. Reload when online.'],unsupported:['เบราว์เซอร์นี้ไม่รองรับออฟไลน์','Offline support unavailable in this browser']};
+let offlineMode='preparing';
+function showOffline(mode){offlineMode=mode;const words=messages[mode];const lang=document.getElementById('language')?.value||'en';const text=lang==='en'?words[1]:lang==='bi'?words.join(' / '):words[0];status.textContent=text;const warning=document.getElementById('offline-warning');if(warning){warning.hidden=!['update','incomplete','timeout'].includes(mode);warning.textContent=warning.hidden?'':text}}
+document.getElementById('language')?.addEventListener('change',()=>showOffline(offlineMode));document.getElementById('language')?.addEventListener('laoshi-language-ready',()=>showOffline(offlineMode));
+observeOffline(navigator.serviceWorker,showOffline);
