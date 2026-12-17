@@ -1,3 +1,4 @@
+import {weeklyAchievements} from './weekly.mjs';
 // Local educational achievement ledger. Not currency, not a redemption balance.
 import {dayKey,missionProgress} from './mission.mjs';
 export const MISSION_POINTS=20;
@@ -10,7 +11,7 @@ export function loadPoints(raw){
 export function serializePoints(ledger){return JSON.stringify({schema:1,days:ledger.days})}
 export function pointsSummary(ledger,now=Date.now()){
  const days=ledger.days.filter(validDay),unique=new Set(days);
- return {points:unique.size*MISSION_POINTS,learningDays:unique.size,today:unique.has(dayKey(now))?MISSION_POINTS:0};
+ return {points:unique.size*MISSION_POINTS+weeklyAchievements([...unique],now).points,learningDays:unique.size,today:unique.has(dayKey(now))?MISSION_POINTS:0};
 }
 export function awardMission(ledger,mission,now=Date.now()){
  const today=dayKey(now);
