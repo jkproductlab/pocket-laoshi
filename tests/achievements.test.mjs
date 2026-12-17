@@ -1,0 +1,11 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {achievementProgress} from '../shared/achievements.mjs';
+import {loadPoints,serializePoints,mergePoints} from '../shared/points.mjs';
+const now=new Date(2026,11,20,12).getTime();
+const dates=['2026-12-14','2026-12-15','2026-12-16','2026-12-18','2026-12-20'];
+const ledger=days=>loadPoints(JSON.stringify({schema:1,days}));
+test('empty ledger earns no badges',()=>assert.ok(achievementProgress(ledger([]),now).every(b=>!b.earned)));
+test('first mission unlocks first steps only',()=>assert.deepEqual(achievementProgress(ledger(dates.slice(0,1)),now).filter(b=>b.earned).map(b=>b.id),['first-steps']));
+test('five nonconsecutive days unlock consistency and weekly champion once',()=>{const a=achievementProgress(ledger([...dates,...dates]),now);assert.deepEqual(a.filter(b=>b.earned).map(b=>b.id),['first-steps','consistent-learner','weekly-champion']);assert.equal(a.find(b=>b.id==='learning-star').value,150)});
+test('milestones survive reload and missed weeks',()=>{const a=ledger(dates),b=mergePoints(a,loadPoints(serializePoints(a)));assert.deepEqual(achievementProgress(b,new Date(2027,0,12,12).getTime()),achievementProgress(a,now))});
+test('long-term milestones derive from distinct days and points, not an invented event counter',()=>{const ds=Array.from({length:50},(_,i)=>new Date(Date.UTC(2026,8,1+i)).toISOString().slice(0,10));assert.ok(achievementProgress(ledger(ds),now).every(b=>b.earned))});
