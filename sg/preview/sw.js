@@ -1,5 +1,5 @@
 // Bump revision on every preview asset or bank update.
-const PREFIX='pl-preview-sg-v2-',CACHE=PREFIX+'r24';
+const PREFIX='pl-preview-sg-v2-',CACHE=PREFIX+'r25';
 const paths=['../../shared/practice-recovery.mjs','../../shared/offline-readiness.mjs','../../shared/math-typography.mjs','../../shared/working-pad.mjs','../../shared/working-pad-ui.mjs','../../shared/voice.mjs','../../shared/progress-migration.mjs','../../shared/achievements.mjs','../../shared/weekly.mjs','../../shared/points.mjs','../../shared/mission.mjs','../../shared/difficulty.mjs','../../shared/revision.mjs','../../shared/content-pack.mjs','../../shared/adaptive.mjs','./','./index.html','./preview.mjs','./pwa.mjs','./manifest.json','./icon.svg','../../shared/engine.mjs','../../shared/sg-profile.mjs','../../shared/sg-diagram.mjs','../../shared/sg-formats.mjs','../../shared/sg-papers.mjs','../../shared/sg-session.mjs','../drafts/whole-algebra-rate.json','../drafts/fractions-percentage-ratio.json','../drafts/measurement-geometry.json','../drafts/statistics.json'];
 const urls=()=>paths.map(p=>new URL(p,self.registration.scope).href);
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(urls().map(u=>new Request(u,{cache:'reload'}))))));
