@@ -15,7 +15,7 @@ function installGuide(){
  const lang=()=>document.getElementById('language')?.value||'en';
  const tr=k=>{const [en,th]=words[k];return lang()==='th'?th:lang()==='bi'?th+' / '+en:en};
  function render(){title.textContent=tr('heading');intro.textContent=tr('intro');label.textContent=tr('device');native.textContent=tr('native');installed.textContent=tr('installed');for(const o of choice.options)o.textContent=tr(o.value);steps.replaceChildren(...modes[choice.value].map(k=>make('li',tr(k))));note.textContent=tr('fallback');const app=standalone();installed.hidden=!app;for(const e of [intro,label,choice,steps,note])e.hidden=app;native.hidden=app||!promptReady}
- details.append(title,intro,label,choice,steps,native,note,installed);slot.append(details);choice.onchange=render;document.getElementById('language')?.addEventListener('change',render);native.onclick=()=>install.click();window.matchMedia('(display-mode: standalone)').addEventListener?.('change',render);render();
+ details.append(title,intro,label,choice,steps,native,note,installed);slot.append(details);choice.onchange=render;document.getElementById('language')?.addEventListener('change',render);document.getElementById('language')?.addEventListener('laoshi-language-ready',render);native.onclick=()=>install.click();window.matchMedia('(display-mode: standalone)').addEventListener?.('change',render);render();
  return {ready(v){promptReady=v;render()},installed(){appInstalled=true;promptReady=false;render()}};
 }
 const guide=installGuide();
