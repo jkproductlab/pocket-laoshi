@@ -1,0 +1,11 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {loadPoints,serializePoints,pointsSummary,awardMission,mergePoints} from '../shared/points.mjs';
+import {dayKey} from '../shared/mission.mjs';
+const now=new Date(2026,11,17,12).getTime(),tomorrow=new Date(2026,11,18,12).getTime(),yesterday=new Date(2026,11,16,12).getTime();
+const mission=(date=now,done=['q'])=>({schema:1,day:dayKey(date),review:[],practice:[{id:'q',version:'1'}],optional:[{id:'e',version:'1'}],done});
+const empty=()=>loadPoints(null);
+test('award twenty points for completed core mission, not correctness or optional work',()=>{assert.equal(awardMission(empty(),mission(now,[]),now).days.length,0);const a=awardMission(empty(),mission(),now);assert.deepEqual(pointsSummary(a,now),{points:20,learningDays:1,today:20});assert.equal(awardMission(a,mission(now,['q','e']),now),a)});
+test('one reward per local day, even after serialization or regenerated plan',()=>{const a=awardMission(empty(),mission(),now),b=loadPoints(serializePoints(a));assert.equal(awardMission(b,mission(),now),b);const c=awardMission(b,mission(tomorrow),tomorrow);assert.equal(pointsSummary(c,tomorrow).points,40);assert.equal(pointsSummary(c,tomorrow).today,20)});
+test('missed days do not erase points, stale missions and clock regression cannot earn',()=>{const a=awardMission(empty(),mission(),now);assert.equal(awardMission(a,mission(yesterday),now),a);assert.equal(awardMission(a,mission(yesterday),yesterday),a);assert.deepEqual(pointsSummary(a,tomorrow),{points:20,learningDays:1,today:0})});
+test('corrupt or duplicate events and forged amount are not counted as extra points',()=>{assert.deepEqual(loadPoints('bad'),empty());assert.deepEqual(loadPoints(JSON.stringify({schema:2,days:[dayKey(now)]})),empty());const a=loadPoints(JSON.stringify({schema:1,days:[dayKey(now),dayKey(now),'2026-02-30','invalid',null],points:999999}));assert.equal(pointsSummary(a,now).points,20)});
+test('merge is idempotent across saved copies',()=>{const a=awardMission(empty(),mission(),now),b=awardMission(empty(),mission(tomorrow),tomorrow);assert.deepEqual(mergePoints(a,a),a);assert.equal(pointsSummary(mergePoints(a,b),tomorrow).points,40)});
