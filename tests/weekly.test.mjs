@@ -1,0 +1,9 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {weekStart,weeklyAchievements} from '../shared/weekly.mjs';
+import {loadPoints,pointsSummary,mergePoints,serializePoints} from '../shared/points.mjs';
+const dates=['2026-12-14','2026-12-15','2026-12-16','2026-12-17','2026-12-18','2026-12-19','2026-12-20'],now=new Date(2026,11,20,12).getTime();
+test('five distinct days qualify once, including nonconsecutive days',()=>{const ds=[dates[0],dates[2],dates[3],dates[5],dates[6]];const w=weeklyAchievements(ds,now);assert.equal(w.days,5);assert.equal(w.bonus,50);assert.equal(w.points,50);assert.equal(w.dates.filter(d=>d.completed).length,5);assert.equal(weeklyAchievements([...ds,...ds],now).points,50);assert.equal(weeklyAchievements(dates,now).points,50)});
+test('four days and future dates cannot qualify',()=>{assert.equal(weeklyAchievements(dates.slice(0,4),now).bonus,0);assert.equal(weeklyAchievements(dates,new Date(2026,11,17,12).getTime()).bonus,0)});
+test('week boundary and year boundary follow Monday to Sunday',()=>{assert.equal(weekStart('2027-01-01'),'2026-12-28');assert.equal(weekStart('2027-01-04'),'2027-01-04');assert.equal(weekStart('2026-02-30'),null);assert.equal(weeklyAchievements(dates,new Date(2026,11,21,12).getTime()).days,0)});
+test('prior weekly bonuses survive missed days and future weeks',()=>{const w=weeklyAchievements(dates,new Date(2026,11,29,12).getTime());assert.equal(w.days,0);assert.equal(w.points,50);assert.equal(w.bonus,0)});
+test('points are derived once from distinct days, survive reload and merge',()=>{const a=loadPoints(JSON.stringify({schema:1,days:dates.slice(0,5)}));const b=mergePoints(a,loadPoints(serializePoints(a)));assert.equal(pointsSummary(b,now).points,150);assert.equal(pointsSummary(b,new Date(2026,11,21,12).getTime()).points,150)});
