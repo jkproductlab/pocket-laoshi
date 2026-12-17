@@ -12,7 +12,7 @@ export function submitPaper(s,key,now=Date.now()){const p=s.papers[key];if(p.sta
 export function startSecond(s,now=Date.now()){if(s.papers.p1.submitted===null||s.papers.p2.started!==null)return false;s.active='p2';s.papers.p2.started=now;return true}
 export function loadSGHistory(raw,bank){try{const h=JSON.parse(raw);if(!h||typeof h!=='object'||Array.isArray(h))return {};const out={};for(const q of bank){const r=h[q.id];if(r&&typeof r.correct==='boolean'&&Number.isSafeInteger(r.attempts)&&r.attempts>0)out[q.id]={correct:r.correct,attempts:r.attempts}}return out}catch{return {}}}
 export function recordSG(history,id,correct){return {...history,[id]:{correct:!!correct,attempts:(history[id]?.attempts??0)+1}}}
-export function applyPaperHistory(history,paper,responses,reviews={}){let h=history;for(const r of scoreSGPaper(paper,responses,reviews).detail)if(['correct','incorrect','blank','reviewed'].includes(r.state))h=recordSG(h,r.sourceId,r.earned===r.marks);return h}
+export function applyPaperHistory(history,paper,responses,reviews={}){let h=history;for(const r of scoreSGPaper(paper,responses,reviews).detail)if(['correct','incorrect','reviewed'].includes(r.state))h=recordSG(h,r.sourceId,r.earned===r.marks);return h}
 
 export function sessionTiming(s,key,now=Date.now()){const p=s.papers[key];if(p.started===null)throw Error('Paper not started');return paperTiming(key,p.started+(p.pauseMs??0),p.pausedAt??now)}
 export function pausePaper(s,key,now=Date.now()){const p=s.papers[key];if(s.examMode!=='flexible'||p.started===null||p.submitted!==null||p.pausedAt!==null||sessionTiming(s,key,now).expired)return false;p.pausedAt=now;return true}
