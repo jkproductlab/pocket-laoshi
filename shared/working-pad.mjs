@@ -11,3 +11,19 @@ export function createHistory(initial=emptyPad()){let current=initial,undo=[],re
 
 // Active pen mode filters pointer type, not a guarantee of hardware palm rejection.
 export function acceptsInkPointer(pointerType,button,penOnly=false){return button===0&&(!penOnly||pointerType==='pen')}
+
+// Unsaved ink is retained in memory, never evicted or written to another key.
+// Bound new dirty drawings; existing dirty drawings remain editable.
+export const MAX_PENDING_PADS=8;
+export function createInkBuffer(storage,{maxPending=MAX_PENDING_PADS}={}){
+ const pending=new Map();
+ function flush(key){if(!pending.has(key))return true;try{storage().setItem(key,JSON.stringify(pending.get(key)));pending.delete(key);return true}catch{return false}}
+ return {
+  get count(){return pending.size},
+  has:key=>pending.has(key),
+  canEdit:key=>pending.has(key)||pending.size<maxPending,
+  read(key){if(pending.has(key))return {data:pending.get(key),saved:false};try{return {data:loadPad(storage().getItem(key)),saved:true}}catch{return {data:emptyPad(),saved:false}}},
+  save(key,data){if(!key||(!pending.has(key)&&pending.size>=maxPending))return false;pending.set(key,data);return flush(key)},
+  flushAll(){for(const key of pending.keys())flush(key);return pending.size===0}
+ };
+}
