@@ -3,7 +3,7 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: ['dev/v0.2-foundation', 'dev/v0.2-sg', 'dev/v0.3-adaptive-sg', 'dev/v0.3.0.1-remediation-sg', 'dev/v0.3.1-voice-integrated-sg', 'dev/v0.3.2-working-pad-sg']
+    branches: ['dev/v0.2-foundation', 'dev/v0.2-sg', 'dev/v0.3-adaptive-sg', 'dev/v0.3.0.1-remediation-sg', 'dev/v0.3.1-voice-integrated-sg', 'dev/v0.3.2-working-pad-sg', 'dev/v0.3.3-tablet-sg']
 permissions:
   contents: read
 jobs:
