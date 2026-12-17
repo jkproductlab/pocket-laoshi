@@ -21,3 +21,5 @@ test('DOM renderer keeps source text, no HTML interpolation',()=>{
   const host=new Node('div',doc);const s='Hint: (7/9) <script> 5^2';
   renderMath(host,s);assert.equal(host.textContent,s);assert.equal(doc.head.children.length,1);
 });
+
+test('sentence-ending fractions including pi render as fractions, decimals and multi-slash dates stay literal',()=>{for(const s of ['Use π = 22/7.','Find 3/4.','ใช้ π = 22/7.']){const t=mathTokens(s);assert.equal(t.filter(x=>x.kind==='fraction').length,1);assert.equal(t.map(x=>x.raw).join(''),s)}for(const s of ['22/7.5','17/12/2026.','1.5/2.'])assert.ok(mathTokens(s).every(x=>x.kind==='text'))});

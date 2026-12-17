@@ -7,7 +7,7 @@ export function mathTokens(value) {
     const raw=m[0],start=m.index,end=start+raw.length;
     if(start>at)out.push({kind:'text',raw:text.slice(at,start)});
     let kind='text';
-    if(/^\d+\/[1-9]\d*$/.test(raw)&&!/[\d./]/.test(text[start-1]??'')&&!/[\d./]/.test(text[end]??''))kind='fraction';
+    if(/^\d+\/[1-9]\d*$/.test(raw)&&!/[\d./]/.test(text[start-1]??'')&&!/[\d/]/.test(text[end]??'')&&!(text[end]==='.'&&/\d/.test(text[end+1]??'')))kind='fraction';
     else if(/^sqrt\(/.test(raw))kind='root';
     else if(/\^[23]$/.test(raw)||/^(?:cm|mm|km|m)[23]$/.test(raw))kind='power';
     out.push({kind,raw});at=end;
