@@ -7,3 +7,13 @@ export function restoreSession(raw,paper,now=Date.now()){try{const s=JSON.parse(
 export function ntTimeLeft(s,now=Date.now()){return Math.max(0,Math.ceil((s.deadline-(s.pausedAt??now))/1000))}
 export function pauseNT(s,now=Date.now()){if(s.examMode!=='flexible'||s.pausedAt!==null||!ntTimeLeft(s,now))return false;s.pausedAt=now;return true}
 export function resumeNT(s,now=Date.now()){if(s.examMode!=='flexible'||s.pausedAt===null||now<s.pausedAt)return false;const elapsed=now-s.pausedAt;s.pauseMs+=elapsed;s.deadline+=elapsed;s.pausedAt=null;return true}
+
+// Persist transitions before switching the screen. Failed writes leave the live session unchanged.
+export function transitionNT(s,kind,persist,now=Date.now()){
+ if(!s||typeof persist!=='function')return null;
+ const next={...s,responses:{...s.responses}};
+ if(kind==='pause'){if(!pauseNT(next,now))return null}
+ else if(kind==='resume'){if(!resumeNT(next,now))return null}
+ else return null;
+ try{if(persist(next)===false)return null;return next}catch{return null}
+}
