@@ -3,7 +3,7 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: ['dev/v0.2-foundation', 'dev/v0.2-remediation', 'dev/v0.3-adaptive-th']
+    branches: ['dev/v0.2-foundation', 'dev/v0.2-remediation', 'dev/v0.3-adaptive-th', 'dev/v0.3.0.1-remediation-th']
 permissions:
   contents: read
 jobs:
@@ -28,4 +28,5 @@ jobs:
       - run: node --check shared/thai-nt-rubric.mjs
       - run: node --check shared/thai-diagram.mjs
       - run: node --check shared/adaptive.mjs
+      - run: node --check shared/thai-nt-result.mjs
       - run: node --test tests/*.test.mjs
