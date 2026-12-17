@@ -1,3 +1,4 @@
+import {migratePreviewProgress} from '../../shared/progress-migration.mjs';
 import {achievementProgress} from '../../shared/achievements.mjs';
 import {weeklyAchievements} from '../../shared/weekly.mjs';
 import {loadPoints,serializePoints,pointsSummary,awardMission,mergePoints} from '../../shared/points.mjs';
@@ -21,7 +22,8 @@ function saveHistory(){write(HISTORY_KEY,history)}
 function view(id){$('replace-exam').hidden=true;screen=id;for(const s of ['home','quiz','results'])$(s).hidden=s!==id;if(id!=='quiz')$(id).querySelector('h2').focus()}
 function revisionStorageKey(){return revisionKey(pack.meta.id)+'@'+location.pathname.replace(/index\.html$/,'').replace(/\/$/,'')}
 function rememberReview(q,correct){const item=pack.items.find(x=>x.id===q.id);if(!item)return;revisionRecords=recordRevision(revisionRecords,item,correct);try{localStorage.setItem(revisionStorageKey(),serializeRevision(revisionRecords))}catch{revisionStorageOK=false}}
-function restoreRevision(){try{revisionRecords=loadRevision(localStorage.getItem(revisionStorageKey()),pack.items)}catch{revisionStorageOK=false}}
+function migrateProgress(){const el=$('migration-status');let result;try{result=migratePreviewProgress({storage:localStorage,path:location.pathname,packId:pack.meta.id,targetKey:revisionStorageKey(),items:pack.items})}catch{result={status:'storage-error',copied:0}}el.hidden=!(result.copied||result.status==='storage-error');el.textContent=result.status==='storage-error'?"Unable to complete test-progress migration. Existing records remain available in V0.3.":"Previous V0.3 test progress copied where compatible. Existing records preserved. No redemption value."}
+function restoreRevision(){migrateProgress();try{revisionRecords=loadRevision(localStorage.getItem(revisionStorageKey()),pack.items)}catch{revisionStorageOK=false}}
 function refreshDue(){if(!pack)return;const now=Date.now(),topic=$('topic').value,n=dueReviews(pack.items,revisionRecords,topic,now).length;const upcoming=pack.items.filter(q=>(topic==='all'||q.topic===topic)&&revisionRecords[q.id]?.version===q.version&&revisionRecords[q.id]?.due>now).map(q=>revisionRecords[q.id].due).sort((a,b)=>a-b);$('scheduled').disabled=n===0;$('due-status').textContent=n+' scheduled review'+(n===1?'':'s')+' due in selected topic. '+(upcoming.length?'Next review: '+new Date(upcoming[0]).toLocaleDateString('en-SG')+'.':'No upcoming review scheduled.')+(revisionStorageOK?'':' Revision storage unavailable; progress may not persist.')}
 function startScheduled(){const items=revisionSession(pack.items,revisionRecords,$('topic').value);if(!items.length){refreshDue();return}notify('');mode='scheduled';queue=items.map(q=>q.raw);index=0;marked=false;attempts=[];view('quiz');render(true)}
 function pointsKey(){return revisionStorageKey()+'-achievement-points-v1'}
