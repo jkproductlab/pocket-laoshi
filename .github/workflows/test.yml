@@ -3,7 +3,7 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: ['dev/v0.2-foundation', 'dev/v0.2-sg']
+    branches: ['dev/v0.2-foundation', 'dev/v0.2-sg', 'dev/v0.3-adaptive-sg']
 permissions:
   contents: read
 jobs:
@@ -30,4 +30,5 @@ jobs:
       - run: node --check sg/preview/preview.mjs
       - run: node --check sg/preview/sw.js
       - run: node --check sg/preview/pwa.mjs
+      - run: node --check shared/adaptive.mjs
       - run: node --test tests/*.test.mjs
