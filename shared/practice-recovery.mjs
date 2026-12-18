@@ -80,7 +80,14 @@ export function recoverMarkJournal(storage,journalKey,allowed,validate=()=>true)
 // existing history and earned days, and contain compatible typed records.
 // Validate the entire transaction before any replay writes, including retries.
 const object=v=>!!v&&typeof v==='object'&&!Array.isArray(v);
-const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+// JSON objects are unordered; arrays (queues, responses and days) remain ordered.
+const same=(a,b)=>{
+ if(a===b)return true;
+ if(Array.isArray(a)||Array.isArray(b))return Array.isArray(a)&&Array.isArray(b)&&a.length===b.length&&a.every((v,i)=>same(v,b[i]));
+ if(!object(a)||!object(b))return false;
+ const keys=Object.keys(a);
+ return keys.length===Object.keys(b).length&&keys.every(k=>Object.hasOwn(b,k)&&same(a[k],b[k]));
+};
 export function validateMarkEntries(entries,storage,{keys,bank,items,pack,correctAnswer,now=Date.now()}){
  const [historyKey,revisionKey,missionKey,pointsKey,checkpointKey]=keys;
  const stored=new Map(keys.map(k=>[k,storage.getItem(k)]));
