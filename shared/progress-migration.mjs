@@ -5,16 +5,17 @@ import {loadPoints,serializePoints} from './points.mjs';
 import {restoreMission,dayKey} from './mission.mjs';
 const PACKS={sg:'sg-p6-maths',th:'th-p3-maths'};
 export function migrationKeys(path,packId){
- const match=/^\/pocket-laoshi-staging\/(v0301|v032|v035|v035-integrated|v0351)\/(sg|th)\/preview(?:\/index\.html|\/)?$/.exec(path);
+ const match=/^\/pocket-laoshi-staging\/(v0301|v032|v035|v035-integrated|v0351|v0353)\/(sg|th)\/preview(?:\/index\.html|\/)?$/.exec(path);
  if(!match||PACKS[match[2]]!==packId)return null;
  const version=match[1],ed=match[2],base='/pocket-laoshi-staging/',key=v=>'pocket-laoshi-staging-'+v+'-adaptive-v1-'+packId+'-revision@'+base+v+'/'+ed+'/preview';
- const prior=version==='v0351'?'v035-integrated':version==='v035-integrated'?'v035':version==='v035'?'v034':version==='v032'?'v0301':'v030';
+ const prior=version==='v0353'?'v0352':version==='v0351'?'v035-integrated':version==='v035-integrated'?'v035':version==='v035'?'v034':version==='v032'?'v0301':'v030';
  const fallback=version.startsWith('v035')?prior:'v030';
- const candidates=version==='v0351'?['v035-integrated','v035','v034']:[...new Set([prior,fallback])];
+ const candidates=version==='v0353'?['v0352','v0351','v035-integrated','v035','v034']:version==='v0351'?['v035-integrated','v035','v034']:[...new Set([prior,fallback])];
  return {source:key(prior),target:key(version),fallback:key(fallback),version,ed,prior,fallbackVersion:fallback,candidates};
 }
 export function migratePreviewProgress({storage,path,packId,targetKey,items,historyKey=null,now=Date.now()}){
  const keys=migrationKeys(path,packId);if(!keys||keys.target!==targetKey)return {status:'not-applicable',copied:0};
+ if(keys.version==='v0353')return migrateReliable({storage,keys,packId,items,historyKey,now});
  let copied=0;
  try{
   const marker=keys.target+'-migration-v2';
@@ -54,5 +55,56 @@ export function migratePreviewProgress({storage,path,packId,targetKey,items,hist
    if(Object.keys(history).length){storage.setItem(historyKey,JSON.stringify(history));copied++}
   }
   storage.setItem(marker,'1');return {status:'checked',copied};
+ }catch{return {status:'storage-error',copied}}
+}
+
+// V0353: select a usable generation, freeze validated serialized values before
+// writing anything, and resume without overwriting any destination record.
+// A fresh destination with its own progress is deliberately not merged.
+function migrateReliable({storage,keys,packId,items,historyKey,now}){
+ let copied=0;
+ try{
+  const hk=v=>'pocket-laoshi-staging-'+v+'-'+(keys.ed==='sg'?'sg-history':'th-v2-draft-progress');
+  if(historyKey!==null&&historyKey!==hk(keys.version))return {status:'not-applicable',copied};
+  const rev=v=>'pocket-laoshi-staging-'+v+'-adaptive-v1-'+packId+'-revision@/pocket-laoshi-staging/'+v+'/'+keys.ed+'/preview';
+  const suffixes=['','-achievement-points-v1','-mission-v1'];
+  const destinations=[...suffixes.map(s=>keys.target+s),...(historyKey?[historyKey]:[])];
+  const marker=keys.target+'-migration-v3',planKey=marker+'-plan';
+  if(storage.getItem(marker)==='1')return {status:'already-checked',copied};
+  const validate=(i,raw)=>{
+   if(raw===null)return null;
+   if(i===0){const v=loadRevision(raw,items,now);return Object.keys(v).length?serializeRevision(v):null}
+   if(i===1){const v=loadPoints(raw);v.days=v.days.filter(d=>d<=dayKey(now));return v.days.length?serializePoints(v):null}
+   if(i===2){const v=restoreMission(raw,items,now);return v?JSON.stringify(v):null}
+   let src;try{src=JSON.parse(raw)}catch{return null}
+   const out=Object.create(null);
+   if(src&&typeof src==='object'&&!Array.isArray(src))for(const item of items){const r=Object.hasOwn(src,item.id)?src[item.id]:null;if(r&&typeof r.correct==='boolean'&&Number.isSafeInteger(r.attempts)&&r.attempts>0)out[item.id]={correct:r.correct,attempts:r.attempts}}
+   return Object.keys(out).length?JSON.stringify(out):null;
+  };
+  let plan;const stored=storage.getItem(planKey);
+  if(stored!==null){
+   try{plan=JSON.parse(stored)}catch{return {status:'storage-error',copied}}
+   if(plan?.schema!==1||!keys.candidates.includes(plan.source)||!Array.isArray(plan.values)||plan.values.length!==destinations.length||plan.values.some(v=>v!==null&&typeof v!=='string'))return {status:'storage-error',copied};
+  }else{
+   // Never backfill a partially populated destination from an unrelated generation.
+   if(destinations.some(k=>storage.getItem(k)!==null))return {status:'destination-existing',copied};
+   for(const source of keys.candidates){
+    const values=[...suffixes.map(s=>storage.getItem(rev(source)+s)),...(historyKey?[storage.getItem(hk(source))]:[])].map((raw,i)=>validate(i,raw));
+    // A generated but untouched daily mission alone is not meaningful progress.
+    const mission=values[2]&&JSON.parse(values[2]);
+    if(!values[0]&&!values[1]&&!values[3]&&!mission?.done?.length)continue;
+    plan={schema:1,source,values};break;
+   }
+   if(!plan)return {status:'no-source',copied};
+   storage.setItem(planKey,JSON.stringify(plan));
+  }
+  for(let i=0;i<destinations.length;i++){
+   const key=destinations[i];if(storage.getItem(key)!==null||plan.values[i]===null)continue;
+   const value=validate(i,plan.values[i]);if(value!==null){storage.setItem(key,value);copied++}
+  }
+  storage.setItem(marker,'1');
+  // Retain the source identity without retaining duplicate full records after success.
+  try{storage.removeItem(planKey)}catch{}
+  return {status:'checked',copied};
  }catch{return {status:'storage-error',copied}}
 }
