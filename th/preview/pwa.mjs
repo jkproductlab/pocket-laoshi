@@ -1,4 +1,4 @@
-import {observeOffline} from '../../shared/offline-readiness.mjs';
+import {observeOffline,mountCacheCleanup} from '../../shared/offline-readiness.mjs';
 const status=document.getElementById('offline-status'),install=document.getElementById('install-app');let promptEvent=null;
 
 // Installation is optional. Browser capability, not the device name, determines native prompting.
@@ -28,3 +28,5 @@ let offlineMode='preparing';
 function showOffline(mode){offlineMode=mode;const words=messages[mode];const lang=document.getElementById('language')?.value||'th';const text=lang==='en'?words[1]:lang==='bi'?words.join(' / '):words[0];status.textContent=text;const warning=document.getElementById('offline-warning');if(warning){warning.hidden=!['update','incomplete','timeout','uncontrolled'].includes(mode);warning.textContent=warning.hidden?'':text}}
 document.getElementById('language')?.addEventListener('change',()=>showOffline(offlineMode));document.getElementById('language')?.addEventListener('laoshi-language-ready',()=>showOffline(offlineMode));
 observeOffline(navigator.serviceWorker,showOffline);
+
+mountCacheCleanup(document.getElementById('cache-cleanup-slot'),{language:()=>document.getElementById('language')?.value||'th' });
