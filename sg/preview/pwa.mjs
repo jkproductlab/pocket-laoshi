@@ -43,7 +43,7 @@ async function inspectOffline(){
  result.registration=reg.error??(reg.value?{scope:reg.value.scope,installing:workerInfo(reg.value.installing),waiting:workerInfo(reg.value.waiting),active:workerInfo(reg.value.active)}:null);
  const regs=await bounded(sw.getRegistrations());result.registrationScopes=regs.error??regs.value.map(r=>r.scope);
  const keys=await bounded(globalThis.caches?.keys());result.cacheNames=keys.error??keys.value??null;
- const candidate=(keys.value??[]).filter(k=>k==='pl-preview-sg-v2-r35');
+ const candidate=(keys.value??[]).filter(k=>k==='pl-preview-sg-v2-r36');
  result.expectedCache=candidate[0]??'Current diagnostic cache not found';
  if(candidate.length){const listing=await bounded(caches.open(candidate[0]).then(c=>c.keys()));result.cachedURLs=listing.error??listing.value.map(r=>r.url);result.cachedCount=listing.value?.length??null}
  if(sw.controller&&typeof MessageChannel==='function'){
