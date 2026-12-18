@@ -1,4 +1,4 @@
-import {emptyPad,loadPad,appendStroke,eraseStroke,createHistory,MAX_POINTS,MAX_STROKES,acceptsInkPointer,createInkBuffer} from './working-pad.mjs';
+import {emptyPad,loadPad,appendStroke,eraseStroke,createHistory,MAX_POINTS,MAX_STROKES,acceptsInkPointer,createInkBuffer,listSavedInk,deleteSavedInk,MAX_INK_BYTES,MAX_SAVED_PADS} from './working-pad.mjs';
 const words={expand:['Expand writing area','ขยายพื้นที่เขียน'],collapse:['Return to question','กลับไปที่โจทย์'],penOnly:['Active pen only','เฉพาะปากกาดิจิทัล'],penNote:['Active pen mode ignores touch and mouse. Turn it off for a passive stylus.','โหมดปากกาดิจิทัลไม่รับนิ้วหรือเมาส์ ปิดโหมดนี้เพื่อใช้ปากกาทั่วไป'],title:['My working','วิธีคิดของฉัน'],pen:['Pen','ปากกา'],eraser:['Stroke eraser','ลบเส้น'],undo:['Undo','ย้อนกลับ'],redo:['Redo','ทำซ้ำ'],clear:['Clear','ล้าง'],grid:['Maths grid','ตาราง'],confirm:['Clear this question’s working?','ล้างวิธีคิดของข้อนี้หรือไม่?'],yes:['Clear working','ล้างวิธีคิด'],no:['Keep working','เก็บวิธีคิด'],saved:['Saved on this device. Not automatically marked.','บันทึกในอุปกรณ์นี้ ไม่ตรวจคะแนนอัตโนมัติ'],error:['Working is not saved to this device. Keep this page open and retry saving.','ยังไม่ได้บันทึกวิธีคิดลงอุปกรณ์ โปรดเปิดหน้านี้ไว้และลองบันทึกอีกครั้ง'],retry:['Retry saving','ลองบันทึกอีกครั้ง'],budget:['Saved handwriting limit reached. Your new working is unsaved. Clear unneeded working yourself, then retry. Existing drawings will not be deleted automatically.','พื้นที่เก็บวิธีคิดเต็ม วิธีคิดใหม่ยังไม่ได้บันทึก โปรดล้างวิธีคิดที่ไม่ต้องการแล้วลองบันทึกอีกครั้ง ระบบจะไม่ลบภาพเดิมอัตโนมัติ'],bufferFull:['Unsaved drawings limit reached. Retry saving before drawing on another question.','ถึงขีดจำกัดภาพที่ยังไม่บันทึก โปรดลองบันทึกก่อนเขียนข้ออื่น'],limit:['Ink limit reached. Erase or clear some strokes.','ถึงขีดจำกัดเส้นแล้ว โปรดลบบางเส้น'],unsupported:['Drawing unavailable. Use written working instead.','วาดไม่ได้ โปรดใช้วิธีเขียนอื่น'],note:['Draw with finger, mouse or stylus. Eraser removes whole strokes.','วาดด้วยนิ้ว เมาส์ หรือปากกา ยางลบจะลบทั้งเส้น']};
 export function mountWorkingPad(host,{language=()=> 'en',storage=()=>globalThis.localStorage,allowEdit=()=>true}={}){
  const el=(tag,props={})=>Object.assign(document.createElement(tag),props),buttons={},tr=k=>{const w=words[k];return language()==='bi'?w[1]+' / '+w[0]:w[language()==='th'?1:0]};
@@ -30,7 +30,7 @@ export function mountWorkingPad(host,{language=()=> 'en',storage=()=>globalThis.
  buttons.clear.onclick=()=>{if(canEdit()){cancel();confirm.hidden=false;buttons.no.focus()}};buttons.no.onclick=()=>{confirm.hidden=true;buttons.clear.focus()};buttons.yes.onclick=()=>{if(!canEdit())return;confirm.hidden=true;limit=false;commit({...h.value,strokes:[]});buttons.clear.focus()};
  function finishPointer(){if(pointer===null)return;const next=tool==='pen'?appendStroke(h.value,points):erased??h.value;cancel();if(canEdit())commit(next)}
  window.addEventListener('pagehide',()=>{finishPointer();buffer.flushAll()});document.addEventListener('visibilitychange',()=>{if(document.hidden){finishPointer();buffer.flushAll()}else retrySave()});window.addEventListener('beforeunload',e=>{if(buffer.count){e.preventDefault();e.returnValue=''}});
- return {bind,refresh,cancel};
+ return {bind,refresh,cancel,get pendingCount(){return buffer.count},get currentKey(){return key}};
 }
 
 // Display submitted ink as supporting evidence only, never as an editable answer.
@@ -42,4 +42,33 @@ export function renderSavedWorking(host,key,language='en',storage=()=>globalThis
  ctx.fillStyle='#fff';ctx.fillRect(0,0,900,600);if(data.grid){ctx.strokeStyle='#dce7ec';ctx.lineWidth=1;ctx.beginPath();for(let x=0;x<=900;x+=30){ctx.moveTo(x,0);ctx.lineTo(x,600)}for(let y=0;y<=600;y+=30){ctx.moveTo(0,y);ctx.lineTo(900,y)}ctx.stroke()}
  ctx.strokeStyle='#234c87';ctx.fillStyle='#234c87';ctx.lineWidth=3;ctx.lineCap='round';ctx.lineJoin='round';for(const s of data.strokes){ctx.beginPath();if(s.length===1){ctx.arc(s[0][0]*900,s[0][1]*600,1.5,0,Math.PI*2);ctx.fill()}else{s.forEach(([x,y],i)=>i?ctx.lineTo(x*900,y*600):ctx.moveTo(x*900,y*600));ctx.stroke()}}
  details.append(summary,canvas);host.append(details);return true;
+}
+
+// Settings-only manager. One explicit confirmation per saved drawing; no automatic eviction.
+export function mountInkManager(host,{path,pack,language=()=> 'en',storage=()=>globalThis.localStorage,canDelete=()=>false,protect=()=>true,onDelete=()=>{}}={}){
+ const el=(tag,text)=>{const e=document.createElement(tag);if(text)e.textContent=text;return e};
+ const tr=(en,th)=>language()==='th'?th:language()==='bi'?th+' / '+en:en;
+ const panel=el('details'),title=el('summary'),note=el('p'),usage=el('p'),refresh=el('button'),status=el('p'),list=el('div');
+ refresh.type='button';refresh.className='secondary';status.setAttribute('role','status');list.style.cssText='display:grid;gap:8px;max-height:26rem;overflow:auto';panel.append(title,note,usage,refresh,status,list);host.replaceChildren(panel);
+ function render(){
+  title.textContent=tr('Manage saved handwriting','จัดการวิธีคิดที่บันทึกไว้');
+  note.textContent=tr('Only this edition and preview. Current practice, saved examinations and unsaved drawings are protected. Deletion is permanent and does not change marks or points.','เฉพาะรุ่นนี้ แบบฝึกและข้อสอบที่บันทึกอยู่ รวมถึงภาพที่ยังไม่ได้บันทึกจะได้รับการป้องกัน การลบถาวรไม่เปลี่ยนคะแนน');
+  refresh.textContent=tr('Refresh storage','ตรวจสอบพื้นที่อีกครั้ง');list.replaceChildren();
+  let rows;try{rows=listSavedInk(storage(),path,pack)}catch{usage.textContent=tr('Storage unavailable.','ไม่สามารถเข้าถึงพื้นที่จัดเก็บ');return}
+  const kb=n=>(n/1024).toFixed(1);
+  usage.textContent=rows.length+' / '+MAX_SAVED_PADS+' '+tr('drawings','ภาพ')+' · '+kb(rows.reduce((sum,r)=>sum+r.bytes,0))+' / '+kb(MAX_INK_BYTES)+' KiB';
+  if(!canDelete())status.textContent=tr('Cleanup is unavailable until pending drawings are saved and exclusive editing is available.','ยังลบไม่ได้จนกว่าจะบันทึกภาพและใช้งานในแท็บเดียว');
+  if(!rows.length)list.append(el('p',tr('No saved drawings.','ไม่มีภาพที่บันทึกไว้')));
+  for(const row of rows){
+   const item=el('div'),label=el('p',row.context+' · '+row.id+' · v'+row.version+' · '+kb(row.bytes)+' KiB');item.style.cssText='border:1px solid #b9d0ce;border-radius:8px;padding:8px';label.style.overflowWrap='anywhere';item.append(label);
+   const preview=el('details'),previewTitle=el('summary',tr('Preview drawing','ดูภาพ'));preview.append(previewTitle);let opened=false;preview.addEventListener('toggle',()=>{if(preview.open&&!opened){opened=true;renderSavedWorking(preview,row.key,language(),storage)}});item.append(preview);
+   const remove=el('button',tr('Delete drawing','ลบภาพ'));remove.type='button';remove.className='secondary';let locked=true;try{locked=!canDelete()||protect(row)}catch{}remove.disabled=locked;
+   if(locked)item.append(el('p',tr('Protected','ได้รับการป้องกัน')));
+   const confirm=el('div'),prompt=el('p',tr('Permanently delete this saved drawing?','ลบภาพที่บันทึกไว้นี้ถาวรหรือไม่?')),yes=el('button',tr('Delete permanently','ลบถาวร')),no=el('button',tr('Cancel','ยกเลิก'));confirm.hidden=true;yes.type=no.type='button';yes.className=no.className='secondary';confirm.append(prompt,yes,no);
+   remove.onclick=()=>{confirm.hidden=false;remove.hidden=true;no.focus()};no.onclick=()=>{confirm.hidden=true;remove.hidden=false;remove.focus()};
+   yes.onclick=()=>{let ok=false;try{if(canDelete())ok=deleteSavedInk(storage(),path,pack,row,protect)}catch{}if(ok)onDelete();render();status.textContent=ok?tr('Drawing deleted.','ลบภาพแล้ว'):tr('Drawing changed or is protected. Nothing deleted.','ภาพเปลี่ยนแปลงหรือได้รับการป้องกัน ไม่ได้ลบภาพ')};
+   item.append(remove,confirm);list.append(item);
+  }
+ }
+ refresh.onclick=()=>{status.textContent='';render()};panel.addEventListener('toggle',()=>{if(panel.open)render()});return {refresh:()=>{if(panel.open)render();else title.textContent=tr('Manage saved handwriting','จัดการวิธีคิดที่บันทึกไว้')}};
 }

@@ -1,7 +1,7 @@
 import {practiceKey,questionVersion,restorePractice,savePractice,clearPractice,commitMark,replayMark,acquirePracticeWriter,recoverMarkJournal,readPracticeBaseline,practiceBaselineMatches} from '../../shared/practice-recovery.mjs';
 import {renderMath} from '../../shared/math-typography.mjs';
 import {padKey} from '../../shared/working-pad.mjs';
-import {mountWorkingPad,renderSavedWorking} from '../../shared/working-pad-ui.mjs';
+import {mountWorkingPad,renderSavedWorking,mountInkManager} from '../../shared/working-pad-ui.mjs';
 import {createVoiceTutor} from '../../shared/voice.mjs';
 import {migratePreviewProgress} from '../../shared/progress-migration.mjs';
 import {achievementProgress} from '../../shared/achievements.mjs';
@@ -70,10 +70,23 @@ function persistMark(q,correct,rows,nextHistory){
 function recoverPractice(){let r;try{r=restorePractice(localStorage.getItem(practiceStorageKey),bank,'sg-p6-maths')}catch{return}if(!r)return;practiceDay=r.day??dayKey();mode=r.mode;queue=r.queue;index=r.index;attempts=r.responses.map(a=>({q:queue.find(q=>q.id===a.id),correct:a.correct,answer:a.answer}));view('quiz');render(true);$('answer').value=r.answer;marked=r.marked;if(marked){const q=queue[index],correct=attempts.at(-1).correct;$('answer').disabled=true;$('check').hidden=true;$('hint').hidden=true;$('next').hidden=false;$('next').textContent=index===queue.length-1?'View results':'Next question';$('feedback').className=correct?'correct':'incorrect';renderMath($('feedback'),(correct?'Correct!':'Not quite. Correct answer: '+q.answer)+'\nWorked solution:\n'+q.steps.join('\n'))}else if(r.hint)renderMath($('feedback'),'Hint: '+queue[index].hint);refreshVoice();checkpoint()}
 function bindPad(q){pad.bind(padKey(location.pathname,'sg-p6-maths',isExam()?'exam-'+session.created+'-'+session.active:'practice',q.id,q.revision??1))}
 
+
+// Only release abandoned working; preserve current and saved assessment evidence.
+function protectInk(row){
+ if(row.key===pad.currentKey||pad.pendingCount||screen!=='home'||!pack)return true;
+ if(localStorage.getItem(journalKey)!==null)return true;
+ if(row.context==='practice')return localStorage.getItem(practiceStorageKey)!==null;
+ if(!/^exam-\d+-p[12]$/.test(row.context))return true;
+ const raw=localStorage.getItem(SESSION_KEY);if(raw===null)return !!session;
+ const saved=JSON.parse(raw);if(!Number.isFinite(saved?.created)||!saved.papers)return true;
+ return row.context.startsWith('exam-'+saved.created+'-')||!!session&&row.context.startsWith('exam-'+session.created+'-');
+}
+const inkManager=mountInkManager($('ink-storage-slot'),{path:location.pathname,pack:'sg-p6-maths',canDelete:()=>writer.status==='acquired'&&screen==='home'&&!pad.pendingCount&&!!pack,protect:protectInk});
+
 let uxPage='today';
 const uxCopy={firstTitle:['Welcome to Pocket LaoShi!','ยินดีต้อนรับสู่ Pocket LaoShi!'],firstText:["Start with today's mission. Listen to questions and write your working on screen.",'เริ่มจากภารกิจวันนี้ ฟังโจทย์และเขียนวิธีคิดบนหน้าจอได้เลย'],firstStart:["Let's learn",'เริ่มเรียนกันเลย'],firstInstall:['How to install the app','วิธีติดตั้งแอป'],firstSkip:['Not now','ไว้ทีหลัง'],firstAgain:['Show welcome guide again','ดูคำแนะนำเริ่มต้นอีกครั้ง'],languageLabel:['Language','ภาษา'],challengeNotice:['Challenge draft questions await independent review.','โจทย์ระดับท้าทายฉบับร่าง รอการตรวจสอบอิสระ'],today:['Home','หน้าหลัก'],learn:['Learn','ฝึกโจทย์'],progress:['Progress','ความก้าวหน้า'],settings:['Settings','ตั้งค่า'],welcome:['Ready to learn today?','วันนี้มาเรียนกันเถอะ!'],more:['Explore more practice','ฝึกโจทย์เพิ่มเติม'],practiceHeading:['Choose what to practise','เลือกเรื่องที่อยากฝึก'],examHeading:['Practice examinations','ฝึกทำข้อสอบ'],settingsHeading:['Settings & help','ตั้งค่าและวิธีใช้']};
 function uxText(k){const [en,th]=uxCopy[k];return en}
-function uxSelect(page,focus=false){if(!['today','learn','progress','settings'].includes(page))return;uxPage=page;$('first-welcome').hidden=welcomeSeen;for(const p of document.querySelectorAll('[data-page]'))p.hidden=p.dataset.page!==page;for(const b of document.querySelectorAll('[data-tab]')){if(b.dataset.tab===page)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')}for(const e of document.querySelectorAll('[data-nav-label]'))e.textContent=uxText(e.dataset.navLabel);for(const e of document.querySelectorAll('[data-copy]'))e.textContent=uxText(e.dataset.copy);if(focus)document.querySelector('[data-tab="'+page+'"]')?.focus()}
+function uxSelect(page,focus=false){if(!['today','learn','progress','settings'].includes(page))return;uxPage=page;$('first-welcome').hidden=welcomeSeen;for(const p of document.querySelectorAll('[data-page]'))p.hidden=p.dataset.page!==page;for(const b of document.querySelectorAll('[data-tab]')){if(b.dataset.tab===page)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')}for(const e of document.querySelectorAll('[data-nav-label]'))e.textContent=uxText(e.dataset.navLabel);for(const e of document.querySelectorAll('[data-copy]'))e.textContent=uxText(e.dataset.copy);if(page==='settings')inkManager.refresh();if(focus)document.querySelector('[data-tab="'+page+'"]')?.focus()}
 const welcomeKey='pocket-laoshi-sg-welcome-v034:'+location.pathname.replace(/index\.html$/,'');let welcomeSeen=false;try{welcomeSeen=localStorage.getItem(welcomeKey)==='yes'}catch{}
 function welcomeDismiss(){welcomeSeen=true;try{localStorage.setItem(welcomeKey,'yes')}catch{}$('first-welcome').hidden=true}
 $('welcome-start').onclick=()=>{welcomeDismiss();$('mission-start').focus()};
