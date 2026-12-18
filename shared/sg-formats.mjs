@@ -9,7 +9,7 @@ export function misconceptionOptions(q){
  convert:()=>[[c.a*10,'Multiply by 10 instead of 100'],[c.a/100,'Reverse conversion'],[c.a*1000,'Multiply by 1000']],
  linear:()=>[[c.c/c.a,'Ignore constant'],[c.c-c.b,'Omit division by coefficient'],[(c.c+c.b)/c.a,'Add instead of subtract']],
  product:()=>[[c.a/c.b,'Divide by denominator'],[c.a+c.b,'Add operands'],[c.b,'Count only one whole']],
- divide:()=>[[c.a*c.b,'Multiply instead of divide'],[c.a-c.b,'Subtract instead of divide'],[c.a,'Use dividend alone']],
+ divide:()=>c.fractionOperands ? [[c.a*c.b,'Multiply instead of divide'],[c.a+c.b,'Add instead of divide'],[c.a,'Use dividend alone']] : [[c.a*c.b,'Multiply instead of divide'],[c.a-c.b,'Subtract instead of divide'],[c.a,'Use dividend alone']],
  multiply:()=>[[c.a+c.b,'Add rather than multiply'],[c.a,'Use first factor only'],[c.b,'Use second factor only']],
  fractionRemaining:()=>[[c.n*c.k/c.d,'Find used amount'],[c.n/c.d,'Find one unit only'],[c.n-c.k,'Subtract numerator directly']],
  whole:()=>[[c.n/c.k,'Find only one part'],[c.n*c.k/c.d,'Find fraction of given part'],[c.n*c.d,'Forget to divide by numerator']],
