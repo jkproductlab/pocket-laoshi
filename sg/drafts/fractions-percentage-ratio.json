@@ -760,21 +760,21 @@
     "marks": 2,
     "ao": "AO2",
     "difficulty": "intermediate",
-    "stem": "There are 48 metres of ribbon. 2/6 of the amount is cut off. How many metres remain?",
-    "answer": 32,
-    "hint": "Find one equal part, then the remaining parts.",
+    "stem": "A tailor had 84 metres of cloth. She used 3/7 of it to make curtains. How many metres of cloth were left?",
+    "answer": 48,
+    "hint": "What fraction of the cloth was not used?",
     "steps": [
-      "One part = 48 ÷ 6 = 8",
-      "Remaining 4 parts = 8 × 4 = 32"
+      "Fraction left = 1 − 3/7 = 4/7",
+      "4/7 of 84 m = 84 ÷ 7 × 4 = 48 m"
     ],
     "calculation": {
       "op": "fractionRemaining",
-      "n": 48,
-      "d": 6,
-      "k": 2
+      "n": 84,
+      "d": 7,
+      "k": 3
     },
-    "provenance": "Original Pocket LaoShi draft; independent review pending",
-    "revision": "1",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2b revised; independent review pending",
+    "revision": "2",
     "qaStatus": "draft"
   },
   {
@@ -912,21 +912,21 @@
     "marks": 2,
     "ao": "AO2",
     "difficulty": "intermediate",
-    "stem": "There are 96 kilograms of rice. 3/6 of the amount is sold. How many kilograms remain?",
-    "answer": 48,
-    "hint": "Find one equal part, then the remaining parts.",
+    "stem": "A shop had 96 kilograms of rice. It sold 5/12 of the rice in the morning. How many kilograms of rice remained?",
+    "answer": 56,
+    "hint": "Compare the fraction sold with the whole amount first.",
     "steps": [
-      "One part = 96 ÷ 6 = 16",
-      "Remaining 3 parts = 16 × 3 = 48"
+      "One part = 96 ÷ 12 = 8 kg",
+      "Remaining 7 parts = 8 × 7 = 56 kg"
     ],
     "calculation": {
       "op": "fractionRemaining",
       "n": 96,
-      "d": 6,
-      "k": 3
+      "d": 12,
+      "k": 5
     },
-    "provenance": "Original Pocket LaoShi draft; independent review pending",
-    "revision": "1",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2b revised; independent review pending",
+    "revision": "2",
     "qaStatus": "draft"
   },
   {
@@ -988,21 +988,21 @@
     "marks": 2,
     "ao": "AO2",
     "difficulty": "intermediate",
-    "stem": "There are 160 metres of ribbon. 2/8 of the amount is cut off. How many metres remain?",
-    "answer": 120,
-    "hint": "Find one equal part, then the remaining parts.",
+    "stem": "A tank contained 160 litres of water. 3/10 of the water was used for watering plants. How many litres of water were left in the tank?",
+    "answer": 112,
+    "hint": "Work out the amount used, or the fraction left — either route works.",
     "steps": [
-      "One part = 160 ÷ 8 = 20",
-      "Remaining 6 parts = 20 × 6 = 120"
+      "Water used = 160 ÷ 10 × 3 = 48 litres",
+      "Water left = 160 − 48 = 112 litres"
     ],
     "calculation": {
       "op": "fractionRemaining",
       "n": 160,
-      "d": 8,
-      "k": 2
+      "d": 10,
+      "k": 3
     },
-    "provenance": "Original Pocket LaoShi draft; independent review pending",
-    "revision": "1",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2b revised; independent review pending",
+    "revision": "2",
     "qaStatus": "draft"
   },
   {
@@ -1103,22 +1103,22 @@
     "marks": 2,
     "ao": "AO2",
     "difficulty": "intermediate",
-    "stem": "A pupil has completed 3/6 of a collection of stickers. The completed part contains 27 stickers. How many stickers are in the full collection?",
-    "answer": 54,
-    "hint": "Find one part first.",
+    "stem": "Mei has read 4/9 of a storybook. She has read 36 pages. How many pages are there in the whole storybook?",
+    "answer": 81,
+    "hint": "The 36 pages match only part of the denominator.",
     "steps": [
-      "3 parts = 27",
-      "1 part = 9",
-      "6 parts = 54"
+      "4 parts = 36 pages",
+      "1 part = 36 ÷ 4 = 9 pages",
+      "9 parts = 9 × 9 = 81 pages"
     ],
     "calculation": {
       "op": "whole",
-      "n": 27,
-      "k": 3,
-      "d": 6
+      "n": 36,
+      "k": 4,
+      "d": 9
     },
-    "provenance": "Original Pocket LaoShi draft; independent review pending",
-    "revision": "1",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2b revised; independent review pending",
+    "revision": "2",
     "qaStatus": "draft"
   },
   {
@@ -1259,22 +1259,22 @@
     "marks": 2,
     "ao": "AO2",
     "difficulty": "intermediate",
-    "stem": "A pupil has completed 3/6 of a collection of stickers. The completed part contains 51 stickers. How many stickers are in the full collection?",
-    "answer": 102,
-    "hint": "Find one part first.",
+    "stem": "A gardener has planted 3/7 of a flower bed. The planted part has 42 seedlings. How many seedlings will the whole flower bed have?",
+    "answer": 98,
+    "hint": "Find what one of the equal parts represents.",
     "steps": [
-      "3 parts = 51",
-      "1 part = 17",
-      "6 parts = 102"
+      "3 parts = 42 seedlings",
+      "1 part = 42 ÷ 3 = 14 seedlings",
+      "7 parts = 14 × 7 = 98 seedlings"
     ],
     "calculation": {
       "op": "whole",
-      "n": 51,
+      "n": 42,
       "k": 3,
-      "d": 6
+      "d": 7
     },
-    "provenance": "Original Pocket LaoShi draft; independent review pending",
-    "revision": "1",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2b revised; independent review pending",
+    "revision": "2",
     "qaStatus": "draft"
   },
   {
@@ -1541,25 +1541,25 @@
     "marks": 2,
     "ao": "AO3",
     "difficulty": "advanced",
-    "stem": "A library donated 2/4 of a collection of books to one school, then 1/3 of the remaining books to another school. It had 44 books left. How many books were in the original collection?",
-    "answer": 132,
-    "hint": "Work backwards from the final remainder.",
+    "stem": "A library donated 3/8 of a collection of books to one school, then 2/5 of the remaining books to another school. It had 54 books left. How many books were in the original collection?",
+    "answer": 144,
+    "hint": "Start from the books left and undo each donation in reverse order.",
     "steps": [
-      "After the second donation, 2/3 of the first remainder is 44.",
-      "First remainder = 44 ÷ 2 × 3 = 66.",
-      "The first remainder is 2/4 of the original.",
-      "Original = 66 ÷ 2 × 4 = 132."
+      "After the second donation, 3/5 of the first remainder is 54.",
+      "First remainder = 54 ÷ 3 × 5 = 90.",
+      "The first remainder is 5/8 of the original.",
+      "Original = 90 ÷ 5 × 8 = 144."
     ],
     "calculation": {
       "op": "reverseRemainder",
-      "left": 44,
-      "d": 4,
-      "k": 2,
-      "e": 3,
-      "l": 1
+      "left": 54,
+      "d": 8,
+      "k": 3,
+      "e": 5,
+      "l": 2
     },
-    "provenance": "Original Pocket LaoShi draft; independent review pending",
-    "revision": "1",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2b revised; independent review pending",
+    "revision": "2",
     "qaStatus": "draft"
   },
   {
@@ -1625,25 +1625,25 @@
     "marks": 2,
     "ao": "AO3",
     "difficulty": "advanced",
-    "stem": "A library donated 2/6 of a collection of books to one school, then 1/5 of the remaining books to another school. It had 240 books left. How many books were in the original collection?",
-    "answer": 450,
-    "hint": "Work backwards from the final remainder.",
+    "stem": "A charity gave away 2/7 of a stock of food parcels, then 3/10 of the remaining parcels. It had 210 parcels left. How many parcels were there at first?",
+    "answer": 420,
+    "hint": "Which fraction of each remainder was kept, rather than given away?",
     "steps": [
-      "After the second donation, 4/5 of the first remainder is 240.",
-      "First remainder = 240 ÷ 4 × 5 = 300.",
-      "The first remainder is 4/6 of the original.",
-      "Original = 300 ÷ 4 × 6 = 450."
+      "After the second giveaway, 7/10 of the first remainder is 210.",
+      "First remainder = 210 ÷ 7 × 10 = 300.",
+      "The first remainder is 5/7 of the original.",
+      "Original = 300 ÷ 5 × 7 = 420."
     ],
     "calculation": {
       "op": "reverseRemainder",
-      "left": 240,
-      "d": 6,
+      "left": 210,
+      "d": 7,
       "k": 2,
-      "e": 5,
-      "l": 1
+      "e": 10,
+      "l": 3
     },
-    "provenance": "Original Pocket LaoShi draft; independent review pending",
-    "revision": "1",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2b revised; independent review pending",
+    "revision": "2",
     "qaStatus": "draft"
   },
   {
@@ -3172,21 +3172,21 @@
     "marks": 2,
     "ao": "AO1",
     "difficulty": "basic",
-    "stem": "The ratio of red beads to blue beads is 3:6. There are 15 red beads. How many blue beads are there?",
-    "answer": 30,
-    "hint": "Find the value of one ratio unit.",
+    "stem": "The ratio of boys to girls in a choir is 4:9. There are 20 boys. How many girls are there?",
+    "answer": 45,
+    "hint": "Scale both terms of the ratio by the same number.",
     "steps": [
-      "1 unit = 15 ÷ 3 = 5",
-      "6 units = 30"
+      "4 units = 20 boys, so 1 unit = 5",
+      "9 units = 9 × 5 = 45 girls"
     ],
     "calculation": {
       "op": "ratioMissing",
-      "a": 3,
-      "b": 6,
-      "known": 15
+      "a": 4,
+      "b": 9,
+      "known": 20
     },
-    "provenance": "Original Pocket LaoShi draft; independent review pending",
-    "revision": "1",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2b revised; independent review pending",
+    "revision": "2",
     "qaStatus": "draft"
   },
   {
@@ -3248,21 +3248,21 @@
     "marks": 2,
     "ao": "AO1",
     "difficulty": "basic",
-    "stem": "The ratio of red beads to blue beads is 5:5. There are 35 red beads. How many blue beads are there?",
-    "answer": 35,
-    "hint": "Find the value of one ratio unit.",
+    "stem": "In a box, the ratio of red pens to blue pens is 5:9. There are 35 red pens. How many blue pens are there?",
+    "answer": 63,
+    "hint": "How many pens does each ratio unit stand for?",
     "steps": [
-      "1 unit = 35 ÷ 5 = 7",
-      "5 units = 35"
+      "5 units = 35 red pens, so 1 unit = 7",
+      "9 units = 9 × 7 = 63 blue pens"
     ],
     "calculation": {
       "op": "ratioMissing",
       "a": 5,
-      "b": 5,
+      "b": 9,
       "known": 35
     },
-    "provenance": "Original Pocket LaoShi draft; independent review pending",
-    "revision": "1",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2b revised; independent review pending",
+    "revision": "2",
     "qaStatus": "draft"
   },
   {
@@ -3286,21 +3286,21 @@
     "marks": 2,
     "ao": "AO1",
     "difficulty": "basic",
-    "stem": "The ratio of red beads to blue beads is 2:6. There are 16 red beads. How many blue beads are there?",
-    "answer": 48,
-    "hint": "Find the value of one ratio unit.",
+    "stem": "The ratio of flour to sugar in a recipe is 4:11 by mass. A baker uses 16 units of flour. How many units of sugar does the recipe need?",
+    "answer": 44,
+    "hint": "Keep the two quantities in the same proportion.",
     "steps": [
-      "1 unit = 16 ÷ 2 = 8",
-      "6 units = 48"
+      "4 units of flour = 16, so 1 unit = 4",
+      "11 units of sugar = 11 × 4 = 44"
     ],
     "calculation": {
       "op": "ratioMissing",
-      "a": 2,
-      "b": 6,
+      "a": 4,
+      "b": 11,
       "known": 16
     },
-    "provenance": "Original Pocket LaoShi draft; independent review pending",
-    "revision": "1",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2b revised; independent review pending",
+    "revision": "2",
     "qaStatus": "draft"
   },
   {
@@ -3714,23 +3714,23 @@
     "marks": 2,
     "ao": "AO2",
     "difficulty": "intermediate",
-    "stem": "Three classes collected 120 cans for recycling in the ratio 4:4:4. How many cans did the second class collect?",
+    "stem": "Three classes collected 120 cans for recycling in the ratio 3:4:5. How many cans did the second class collect?",
     "answer": 40,
-    "hint": "Add all three ratio terms first.",
+    "hint": "Share the total according to all three terms together.",
     "steps": [
-      "Total units = 4+4+4 = 12",
-      "1 unit = 120 ÷ 12 = 10",
-      "Second class = 4 × 10 = 40"
+      "Total units = 3 + 4 + 5 = 12",
+      "1 unit = 120 ÷ 12 = 10 cans",
+      "Second class = 4 × 10 = 40 cans"
     ],
     "calculation": {
       "op": "ratioShare",
       "n": 120,
-      "a": 4,
+      "a": 3,
       "b": 4,
-      "c": 4
+      "c": 5
     },
-    "provenance": "Original Pocket LaoShi draft; independent review pending",
-    "revision": "1",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2b revised; independent review pending",
+    "revision": "2",
     "qaStatus": "draft"
   },
   {
@@ -3794,23 +3794,22 @@
     "marks": 2,
     "ao": "AO2",
     "difficulty": "intermediate",
-    "stem": "Three classes collected 180 cans for recycling in the ratio 3:6:6. How many cans did the second class collect?",
-    "answer": 72,
-    "hint": "Add all three ratio terms first.",
+    "stem": "A sum of 180 stickers is shared among three pupils in the ratio 2:5:3. How many stickers does the second pupil receive?",
+    "answer": 90,
+    "hint": "What fraction of the whole share belongs to the second pupil?",
     "steps": [
-      "Total units = 3+6+6 = 15",
-      "1 unit = 180 ÷ 15 = 12",
-      "Second class = 6 × 12 = 72"
+      "Total units = 2 + 5 + 3 = 10",
+      "Second pupil's share = 5/10 of 180 = 90 stickers"
     ],
     "calculation": {
       "op": "ratioShare",
       "n": 180,
-      "a": 3,
-      "b": 6,
-      "c": 6
+      "a": 2,
+      "b": 5,
+      "c": 3
     },
-    "provenance": "Original Pocket LaoShi draft; independent review pending",
-    "revision": "1",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2b revised; independent review pending",
+    "revision": "2",
     "qaStatus": "draft"
   },
   {
@@ -3874,23 +3873,23 @@
     "marks": 2,
     "ao": "AO2",
     "difficulty": "intermediate",
-    "stem": "Three classes collected 196 cans for recycling in the ratio 2:4:8. How many cans did the second class collect?",
-    "answer": 56,
-    "hint": "Add all three ratio terms first.",
+    "stem": "Three teams scored 196 points in total. Their scores were in the ratio 3:5:6. How many points did the second team score?",
+    "answer": 70,
+    "hint": "Find the value of one part of the total score.",
     "steps": [
-      "Total units = 2+4+8 = 14",
-      "1 unit = 196 ÷ 14 = 14",
-      "Second class = 4 × 14 = 56"
+      "Total units = 3 + 5 + 6 = 14",
+      "1 unit = 196 ÷ 14 = 14 points",
+      "Second team = 5 × 14 = 70 points"
     ],
     "calculation": {
       "op": "ratioShare",
       "n": 196,
-      "a": 2,
-      "b": 4,
-      "c": 8
+      "a": 3,
+      "b": 5,
+      "c": 6
     },
-    "provenance": "Original Pocket LaoShi draft; independent review pending",
-    "revision": "1",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2b revised; independent review pending",
+    "revision": "2",
     "qaStatus": "draft"
   },
   {
@@ -3916,7 +3915,7 @@
     "difficulty": "advanced",
     "stem": "Mei and Ravi originally had stickers in the ratio 1:3. After each received 5 more stickers, Ravi had 16 more stickers than Mei. How many stickers did they have altogether then?",
     "answer": 42,
-    "hint": "When the same amount is added to both quantities, their difference stays the same. Use the difference to find one original ratio unit.",
+    "hint": "Compare the gap between the two amounts before and after the equal additions.",
     "steps": [
       "The difference is unchanged because both quantities increased by 5.",
       "2 units = 16, so 1 unit = 8.",
@@ -3943,8 +3942,8 @@
       ],
       "alt": "Before the equal additions, Mei and Ravi had 1 and 3 equal ratio units respectively."
     },
-    "provenance": "Original Pocket LaoShi draft; PL-027 A2a revised; independent review pending",
-    "revision": "2",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2a/A2b revised; independent review pending",
+    "revision": "3",
     "qaStatus": "draft"
   },
   {
@@ -3970,7 +3969,7 @@
     "difficulty": "advanced",
     "stem": "Aisha and Ben had marbles in the ratio 2:5 at first. Both were given 4 extra marbles. Ben then had 21 more marbles than Aisha. How many marbles did they have in total after the gifts?",
     "answer": 57,
-    "hint": "When the same amount is added to both quantities, their difference stays the same. Use the difference to find one original ratio unit.",
+    "hint": "What happens to the difference when both sides grow by the same amount?",
     "steps": [
       "The difference is unchanged because both quantities increased by 4.",
       "3 units = 21, so 1 unit = 7.",
@@ -3997,8 +3996,8 @@
       ],
       "alt": "Before the equal additions, Aisha and Ben had 2 and 5 equal ratio units respectively."
     },
-    "provenance": "Original Pocket LaoShi draft; PL-027 A2a revised; independent review pending",
-    "revision": "2",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2a/A2b revised; independent review pending",
+    "revision": "3",
     "qaStatus": "draft"
   },
   {
@@ -4024,7 +4023,7 @@
     "difficulty": "advanced",
     "stem": "After Liam and Siti each bought 9 beads, Siti had 24 more beads than Liam. Before the purchase, their numbers of beads were in the ratio 3:7. Find their combined number of beads after the purchase.",
     "answer": 78,
-    "hint": "When the same amount is added to both quantities, their difference stays the same. Use the difference to find one original ratio unit.",
+    "hint": "Use the final gap to work back to the size of one original part.",
     "steps": [
       "The difference is unchanged because both quantities increased by 9.",
       "4 units = 24, so 1 unit = 6.",
@@ -4051,8 +4050,8 @@
       ],
       "alt": "Before the equal additions, Liam and Siti had 3 and 7 equal ratio units respectively."
     },
-    "provenance": "Original Pocket LaoShi draft; PL-027 A2a revised; independent review pending",
-    "revision": "2",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2a/A2b revised; independent review pending",
+    "revision": "3",
     "qaStatus": "draft"
   },
   {
@@ -4078,10 +4077,10 @@
     "difficulty": "advanced",
     "stem": "The numbers of pencils in Box A and Box B were originally in the ratio 2:3. Eight pencils were added to each box. Box B then contained 11 more pencils than Box A. How many pencils were in the two boxes after the addition?",
     "answer": 71,
-    "hint": "When the same amount is added to both quantities, their difference stays the same. Use the difference to find one original ratio unit.",
+    "hint": "Track how each box changes, then compare the two boxes.",
     "steps": [
       "The difference is unchanged because both quantities increased by 8.",
-      "1 units = 11, so 1 unit = 11.",
+      "1 unit = 11.",
       "Original combined amount = (2 + 3) × 11 = 55.",
       "New combined amount = 55 + 8 + 8 = 71 pencils."
     ],
@@ -4105,8 +4104,8 @@
       ],
       "alt": "Before the equal additions, Box A and Box B had 2 and 3 equal ratio units respectively."
     },
-    "provenance": "Original Pocket LaoShi draft; PL-027 A2a revised; independent review pending",
-    "revision": "2",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2a/A2b revised; independent review pending",
+    "revision": "3",
     "qaStatus": "draft"
   },
   {
@@ -4132,7 +4131,7 @@
     "difficulty": "advanced",
     "stem": "Class A and Class B each received 6 donated books. Afterwards Class B had 18 more books than Class A. Their original numbers of books were in the ratio 3:5. How many books did both classes have altogether after the donation?",
     "answer": 84,
-    "hint": "When the same amount is added to both quantities, their difference stays the same. Use the difference to find one original ratio unit.",
+    "hint": "The additions are equal — what does that tell you about the gap?",
     "steps": [
       "The difference is unchanged because both quantities increased by 6.",
       "2 units = 18, so 1 unit = 9.",
@@ -4159,8 +4158,8 @@
       ],
       "alt": "Before the equal additions, Class A and Class B had 3 and 5 equal ratio units respectively."
     },
-    "provenance": "Original Pocket LaoShi draft; PL-027 A2a revised; independent review pending",
-    "revision": "2",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2a/A2b revised; independent review pending",
+    "revision": "3",
     "qaStatus": "draft"
   },
   {
@@ -4186,7 +4185,7 @@
     "difficulty": "advanced",
     "stem": "Jia and Noah originally had cards in the ratio 4:7. A friend gave each of them 3 cards. Noah's collection was then larger by 15 cards. How many cards did they have altogether after receiving the cards?",
     "answer": 61,
-    "hint": "When the same amount is added to both quantities, their difference stays the same. Use the difference to find one original ratio unit.",
+    "hint": "Relate the final difference to the original ratio parts.",
     "steps": [
       "The difference is unchanged because both quantities increased by 3.",
       "3 units = 15, so 1 unit = 5.",
@@ -4213,8 +4212,8 @@
       ],
       "alt": "Before the equal additions, Jia and Noah had 4 and 7 equal ratio units respectively."
     },
-    "provenance": "Original Pocket LaoShi draft; PL-027 A2a revised; independent review pending",
-    "revision": "2",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2a/A2b revised; independent review pending",
+    "revision": "3",
     "qaStatus": "draft"
   },
   {
@@ -4240,7 +4239,7 @@
     "difficulty": "advanced",
     "stem": "Basket A and Basket B initially contained oranges in the ratio 3:8. Seven oranges were placed in each basket. Basket B then contained 20 more oranges than Basket A. Find the total number of oranges in both baskets now.",
     "answer": 58,
-    "hint": "When the same amount is added to both quantities, their difference stays the same. Use the difference to find one original ratio unit.",
+    "hint": "Think about the difference, not just the two separate totals.",
     "steps": [
       "The difference is unchanged because both quantities increased by 7.",
       "5 units = 20, so 1 unit = 4.",
@@ -4267,8 +4266,8 @@
       ],
       "alt": "Before the equal additions, Basket A and Basket B had 3 and 8 equal ratio units respectively."
     },
-    "provenance": "Original Pocket LaoShi draft; PL-027 A2a revised; independent review pending",
-    "revision": "2",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2a/A2b revised; independent review pending",
+    "revision": "3",
     "qaStatus": "draft"
   },
   {
@@ -4294,7 +4293,7 @@
     "difficulty": "advanced",
     "stem": "Team A and Team B had scores in the ratio 4:9 before a bonus round. Each team earned 5 bonus points. After the bonus, Team B led by 15 points. What was their combined score after the bonus?",
     "answer": 49,
-    "hint": "When the same amount is added to both quantities, their difference stays the same. Use the difference to find one original ratio unit.",
+    "hint": "Compare the quantities before and after; which quantity is easiest to use?",
     "steps": [
       "The difference is unchanged because both quantities increased by 5.",
       "5 units = 15, so 1 unit = 3.",
@@ -4321,8 +4320,8 @@
       ],
       "alt": "Before the equal additions, Team A and Team B had 4 and 9 equal ratio units respectively."
     },
-    "provenance": "Original Pocket LaoShi draft; PL-027 A2a revised; independent review pending",
-    "revision": "2",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2a/A2b revised; independent review pending",
+    "revision": "3",
     "qaStatus": "draft"
   },
   {
@@ -4348,7 +4347,7 @@
     "difficulty": "advanced",
     "stem": "Tray A and Tray B originally held muffins in the ratio 5:8. Four muffins were added to each tray. Tray B then held 18 more muffins than Tray A. How many muffins were on the two trays altogether then?",
     "answer": 86,
-    "hint": "When the same amount is added to both quantities, their difference stays the same. Use the difference to find one original ratio unit.",
+    "hint": "Equal additions affect both amounts — examine their difference.",
     "steps": [
       "The difference is unchanged because both quantities increased by 4.",
       "3 units = 18, so 1 unit = 6.",
@@ -4375,8 +4374,8 @@
       ],
       "alt": "Before the equal additions, Tray A and Tray B had 5 and 8 equal ratio units respectively."
     },
-    "provenance": "Original Pocket LaoShi draft; PL-027 A2a revised; independent review pending",
-    "revision": "2",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2a/A2b revised; independent review pending",
+    "revision": "3",
     "qaStatus": "draft"
   },
   {
@@ -4402,7 +4401,7 @@
     "difficulty": "advanced",
     "stem": "Farah and Daniel each received 6 extra tokens. Daniel then had 20 more tokens than Farah. Before receiving the extra tokens, their numbers of tokens were in the ratio 5:9. How many tokens did they have altogether afterwards?",
     "answer": 82,
-    "hint": "When the same amount is added to both quantities, their difference stays the same. Use the difference to find one original ratio unit.",
+    "hint": "Work from the final gap back to one original ratio unit.",
     "steps": [
       "The difference is unchanged because both quantities increased by 6.",
       "4 units = 20, so 1 unit = 5.",
@@ -4429,8 +4428,8 @@
       ],
       "alt": "Before the equal additions, Farah and Daniel had 5 and 9 equal ratio units respectively."
     },
-    "provenance": "Original Pocket LaoShi draft; PL-027 A2a revised; independent review pending",
-    "revision": "2",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2a/A2b revised; independent review pending",
+    "revision": "3",
     "qaStatus": "draft"
   }
 ]

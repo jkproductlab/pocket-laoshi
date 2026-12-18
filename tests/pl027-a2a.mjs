@@ -16,7 +16,7 @@ for(let i=102;i<=111;i++){
  assert.equal(second-first,delta);
  assert.equal(first+second,q.answer);
  keys.add(q.answer);
- assert.equal(q.revision,'2');assert.equal(q.qaStatus,'draft');
+ assert.ok(Number(q.revision)>=2);assert.equal(q.qaStatus,'draft');
  assert.deepEqual(q.diagram.units,[a,b]);
  assert.equal(markObjective(q,String(q.answer)).earned,2);
  assert.equal(makeMCQ(q),null);
