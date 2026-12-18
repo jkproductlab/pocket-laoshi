@@ -43,3 +43,18 @@ export function createInkBuffer(storage,{maxPending=MAX_PENDING_PADS,maxBytes=MA
   flushAll(){for(const key of pending.keys())flush(key);return pending.size===0}
  };
 }
+
+// Inventory and explicit deletion only within this exact preview and edition.
+export function listSavedInk(store,path,pack){
+ const scope=inkScope(padKey(path,pack,'practice','_',1)),rows=[];
+ for(let i=0;i<store.length;i++){const key=store.key(i);if(inkScope(key??'')!==scope)continue;const raw=store.getItem(key);if(raw===null)continue;const [, ,context,id,version]=JSON.parse(key.slice('pocket-laoshi-ink-v1@'.length));rows.push({key,context,id,version,raw,bytes:2*(key.length+raw.length)})}
+ return rows.sort((a,b)=>a.context.localeCompare(b.context)||a.id.localeCompare(b.id)||a.version.localeCompare(b.version));
+}
+export function deleteSavedInk(store,path,pack,row,protect=()=>true){
+ try{
+  if(!row||inkScope(row.key??'')!==inkScope(padKey(path,pack,'practice','_',1)))return false;
+  const current=listSavedInk(store,path,pack).find(r=>r.key===row.key);
+  if(!current||current.raw!==row.raw||protect(current))return false;
+  store.removeItem(current.key);return store.getItem(current.key)===null;
+ }catch{return false}
+}

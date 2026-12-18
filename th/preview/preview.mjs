@@ -1,7 +1,9 @@
+import {SESSION_KEY as NT_SESSION_KEY} from '../../shared/thai-nt-session.mjs';
+import {RESULT_KEY as NT_RESULT_KEY} from '../../shared/thai-nt-result.mjs';
 import {practiceKey,questionVersion,restorePractice,savePractice,clearPractice,commitMark,replayMark,acquirePracticeWriter,recoverMarkJournal,readPracticeBaseline,practiceBaselineMatches} from '../../shared/practice-recovery.mjs';
 import {renderMath} from '../../shared/math-typography.mjs';
 import {padKey} from '../../shared/working-pad.mjs';
-import {mountWorkingPad} from '../../shared/working-pad-ui.mjs';
+import {mountWorkingPad,mountInkManager} from '../../shared/working-pad-ui.mjs';
 import {createVoiceTutor} from '../../shared/voice.mjs';
 import {migratePreviewProgress} from '../../shared/progress-migration.mjs';
 import {achievementProgress} from '../../shared/achievements.mjs';
@@ -71,10 +73,22 @@ function persistMark(q,correct,rows,nextHistory){
 function recoverPractice(){let r;try{r=restorePractice(localStorage.getItem(practiceStorageKey),bank,'th-p3-maths')}catch{return}if(!r)return;practiceDay=r.day??dayKey();mode=r.mode;queue=r.queue;i=r.index;responses=r.responses;selected=r.answer||null;marked=r.marked;showHint=r.hint;show('quiz');render(true)}
 function bindPad(q){pad.bind(padKey(location.pathname,'th-p3-maths','practice',q.id,q.revision??1))}
 
+
+// Only release abandoned working; preserve current and saved assessment evidence.
+function protectInk(row){
+ if(row.key===pad.currentKey||pad.pendingCount||screen!=='home'||!pack)return true;
+ if(localStorage.getItem(journalKey)!==null)return true;
+ if(row.context==='practice')return localStorage.getItem(practiceStorageKey)!==null;
+ if(!/^nt-\d+$/.test(row.context))return true;
+ for(const [key,isResult] of [[NT_SESSION_KEY,false],[NT_RESULT_KEY,true]]){const raw=localStorage.getItem(key);if(raw===null)continue;const value=JSON.parse(raw),started=isResult?value?.session?.started:value?.started;if(!Number.isFinite(started))return true;if(row.context==='nt-'+started)return true}
+ return false;
+}
+const inkManager=mountInkManager($('ink-storage-slot'),{path:location.pathname,pack:'th-p3-maths',language:()=>lang,canDelete:()=>writer.status==='acquired'&&screen==='home'&&!pad.pendingCount&&!!pack,protect:protectInk});
+
 let uxPage='today';
 const uxCopy={firstTitle:['Welcome to Pocket LaoShi!','ยินดีต้อนรับสู่ Pocket LaoShi!'],firstText:["Start with today's mission. Listen to questions and write your working on screen.",'เริ่มจากภารกิจวันนี้ ฟังโจทย์และเขียนวิธีคิดบนหน้าจอได้เลย'],firstStart:["Let's learn",'เริ่มเรียนกันเลย'],firstInstall:['How to install the app','วิธีติดตั้งแอป'],firstSkip:['Not now','ไว้ทีหลัง'],firstAgain:['Show welcome guide again','ดูคำแนะนำเริ่มต้นอีกครั้ง'],languageLabel:['Language','ภาษา'],challengeNotice:['Challenge draft questions await independent review.','โจทย์ระดับท้าทายฉบับร่าง รอการตรวจสอบอิสระ'],today:['Home','หน้าหลัก'],learn:['Learn','ฝึกโจทย์'],progress:['Progress','ความก้าวหน้า'],settings:['Settings','ตั้งค่า'],welcome:['Ready to learn today?','วันนี้มาเรียนกันเถอะ!'],more:['Explore more practice','ฝึกโจทย์เพิ่มเติม'],practiceHeading:['Choose what to practise','เลือกเรื่องที่อยากฝึก'],examHeading:['Practice examinations','ฝึกทำข้อสอบ'],settingsHeading:['Settings & help','ตั้งค่าและวิธีใช้']};
 function uxText(k){const [en,th]=uxCopy[k];return lang==='en'?en:lang==='bi'?th+' / '+en:th}
-function uxSelect(page,focus=false){if(!['today','learn','progress','settings'].includes(page))return;uxPage=page;$('first-welcome').hidden=welcomeSeen;for(const p of document.querySelectorAll('[data-page]'))p.hidden=p.dataset.page!==page;for(const b of document.querySelectorAll('[data-tab]')){if(b.dataset.tab===page)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')}for(const e of document.querySelectorAll('[data-nav-label]'))e.textContent=uxText(e.dataset.navLabel);for(const e of document.querySelectorAll('[data-copy]'))e.textContent=uxText(e.dataset.copy);$('nt-link').textContent=lang==='en'?'Practise NT (draft)':lang==='bi'?'ฝึกทำข้อสอบ NT / Practise NT (draft)':'ฝึกทำข้อสอบ NT (ฉบับร่าง)';if(focus)document.querySelector('[data-tab="'+page+'"]')?.focus()}
+function uxSelect(page,focus=false){if(!['today','learn','progress','settings'].includes(page))return;uxPage=page;$('first-welcome').hidden=welcomeSeen;for(const p of document.querySelectorAll('[data-page]'))p.hidden=p.dataset.page!==page;for(const b of document.querySelectorAll('[data-tab]')){if(b.dataset.tab===page)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')}for(const e of document.querySelectorAll('[data-nav-label]'))e.textContent=uxText(e.dataset.navLabel);for(const e of document.querySelectorAll('[data-copy]'))e.textContent=uxText(e.dataset.copy);$('nt-link').textContent=lang==='en'?'Practise NT (draft)':lang==='bi'?'ฝึกทำข้อสอบ NT / Practise NT (draft)':'ฝึกทำข้อสอบ NT (ฉบับร่าง)';if(page==='settings')inkManager.refresh();if(focus)document.querySelector('[data-tab="'+page+'"]')?.focus()}
 const welcomeKey='pocket-laoshi-th-welcome-v034:'+location.pathname.replace(/index\.html$/,'');let welcomeSeen=false;try{welcomeSeen=localStorage.getItem(welcomeKey)==='yes'}catch{}
 function welcomeDismiss(){welcomeSeen=true;try{localStorage.setItem(welcomeKey,'yes')}catch{}$('first-welcome').hidden=true}
 $('welcome-start').onclick=()=>{welcomeDismiss();$('mission-start').focus()};
