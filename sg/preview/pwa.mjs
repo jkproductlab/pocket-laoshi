@@ -23,9 +23,9 @@ const guide=installGuide();
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;install.hidden=false;guide?.ready(true)});
 window.addEventListener('appinstalled',()=>{deferred=null;install.hidden=true;guide?.installed()});
 install.onclick=async()=>{if(!deferred)return;const p=deferred;deferred=null;install.hidden=true;guide?.ready(false);try{await p.prompt();await p.userChoice}catch{}};
-const messages={preparing:['กำลังเตรียมออฟไลน์','Preparing offline access'],ready:['พร้อมใช้งานออฟไลน์','Offline resources ready'],update:['ปิดทุกแท็บแล้วเปิดใหม่เพื่ออัปเดต','Close all preview tabs and reopen to update'],incomplete:['ออฟไลน์ยังไม่พร้อม ลองโหลดใหม่เมื่อออนไลน์','Offline setup incomplete. Reload when online.'],timeout:['ออฟไลน์ยังไม่พร้อม ลองโหลดใหม่เมื่อออนไลน์','Offline setup taking longer than expected. Reload when online.'],unsupported:['เบราว์เซอร์นี้ไม่รองรับออฟไลน์','Offline support unavailable in this browser']};
+const messages={preparing:['กำลังเตรียมออฟไลน์','Preparing offline access'],ready:['พร้อมใช้งานออฟไลน์','Offline resources ready'],update:['ปิดทุกแท็บแล้วเปิดใหม่เพื่ออัปเดต','Close all preview tabs and reopen to update'],incomplete:['ออฟไลน์ยังไม่พร้อม ลองโหลดใหม่เมื่อออนไลน์','Offline setup incomplete. Reload when online.'],timeout:['ออฟไลน์ยังไม่พร้อม ลองโหลดใหม่เมื่อออนไลน์','Offline setup taking longer than expected. Reload when online.'],uncontrolled:['ดาวน์โหลดแล้ว แต่หน้านี้ยังไม่พร้อมเปิดออฟไลน์ กรุณาเปิดใหม่ผ่านเบราว์เซอร์ปกติขณะออนไลน์','Resources downloaded, but this page is not controlled for offline reopening. Open in your regular browser while online.'],unsupported:['เบราว์เซอร์นี้ไม่รองรับออฟไลน์','Offline support unavailable in this browser']};
 let offlineMode='preparing';
-function showOffline(mode){offlineMode=mode;const words=messages[mode];const lang=document.getElementById('language')?.value||'en';const text=lang==='en'?words[1]:lang==='bi'?words.join(' / '):words[0];status.textContent=text;const warning=document.getElementById('offline-warning');if(warning){warning.hidden=!['update','incomplete','timeout'].includes(mode);warning.textContent=warning.hidden?'':text}}
+function showOffline(mode){offlineMode=mode;const words=messages[mode];const lang=document.getElementById('language')?.value||'en';const text=lang==='en'?words[1]:lang==='bi'?words.join(' / '):words[0];status.textContent=text;const warning=document.getElementById('offline-warning');if(warning){warning.hidden=!['update','incomplete','timeout','uncontrolled'].includes(mode);warning.textContent=warning.hidden?'':text}}
 document.getElementById('language')?.addEventListener('change',()=>showOffline(offlineMode));document.getElementById('language')?.addEventListener('laoshi-language-ready',()=>showOffline(offlineMode));
 observeOffline(navigator.serviceWorker,showOffline);
 
@@ -43,7 +43,7 @@ async function inspectOffline(){
  result.registration=reg.error??(reg.value?{scope:reg.value.scope,installing:workerInfo(reg.value.installing),waiting:workerInfo(reg.value.waiting),active:workerInfo(reg.value.active)}:null);
  const regs=await bounded(sw.getRegistrations());result.registrationScopes=regs.error??regs.value.map(r=>r.scope);
  const keys=await bounded(globalThis.caches?.keys());result.cacheNames=keys.error??keys.value??null;
- const candidate=(keys.value??[]).filter(k=>k==='pl-preview-sg-v2-r30');
+ const candidate=(keys.value??[]).filter(k=>k==='pl-preview-sg-v2-r31');
  result.expectedCache=candidate[0]??'Current diagnostic cache not found';
  if(candidate.length){const listing=await bounded(caches.open(candidate[0]).then(c=>c.keys()));result.cachedURLs=listing.error??listing.value.map(r=>r.url);result.cachedCount=listing.value?.length??null}
  if(sw.controller&&typeof MessageChannel==='function'){
