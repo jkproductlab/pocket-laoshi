@@ -1,3 +1,4 @@
+import {practiceKey,acquirePracticeWriter} from '../../shared/practice-recovery.mjs';
 import {renderMath} from '../../shared/math-typography.mjs';
 import {padKey} from '../../shared/working-pad.mjs';
 import {mountWorkingPad,renderSavedWorking} from '../../shared/working-pad-ui.mjs';
@@ -9,6 +10,9 @@ import {SESSION_KEY,createSession,restoreSession,ntTimeLeft,transitionNT} from '
 import {rubricFor,provisionalScore} from '../../shared/thai-nt-rubric.mjs';
 let reviews=Object.create(null),completed=null,resultStorageOK=true;
 let savedRevision=true,session=null,storageOK=true,staleTab=false;
+const writer=await acquirePracticeWriter(navigator.locks,practiceKey(location.pathname.replace(/nt\.html$/,'index.html'),'th-p3-maths')+'-writer');
+if(['busy','unavailable'].includes(writer.status)){const p=document.createElement('p');p.setAttribute('role','alert');p.textContent='กรุณาปิดแท็บอื่นแล้วโหลดใหม่ / Close the other LaoShi tab and reload.';document.body.replaceChildren(p);throw Error('Practice writer unavailable')}
+if(writer.status==='acquired'){window.addEventListener('pagehide',()=>writer.release(),{once:true});window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()})}
 const $=id=>document.getElementById(id);let lang='th',paper=[],responses={},i=0,deadline=0,timer=null,stage='intro';const t=(th,en)=>bilingualText({th,en},lang);
 const pad=mountWorkingPad($('working-pad'),{language:()=>lang,allowEdit:()=>stage==='exam'&&!staleTab&&!!session&&session.pausedAt===null&&ntTimeLeft(session)>0});
 function inkKey(q,s){return padKey(location.pathname,'th-p3-maths','nt-'+s.started,q.id,q.revision??1)}
