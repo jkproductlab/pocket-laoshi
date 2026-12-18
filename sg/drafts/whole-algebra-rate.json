@@ -435,20 +435,21 @@
     "marks": 2,
     "ao": "AO2",
     "difficulty": "intermediate",
-    "stem": "A ribbon is 2 metres long. What is its length in centimetres?",
-    "answer": 200,
+    "stem": "A ribbon is 2.35 metres long. What is its length in centimetres?",
+    "answer": 235,
     "hint": "Multiply metres by 100.",
     "steps": [
       "1 m = 100 cm",
-      "2 × 100 = 200"
+      "2.35 × 100 = 235"
     ],
     "calculation": {
       "op": "convert",
-      "a": 2,
-      "f": 100
+      "a": 2.35,
+      "f": 100,
+      "placeValueOptions": true
     },
     "provenance": "Original Pocket LaoShi draft; independent review pending",
-    "revision": "1",
+    "revision": "2",
     "qaStatus": "draft"
   },
   {
@@ -887,20 +888,21 @@
     "marks": 2,
     "ao": "AO2",
     "difficulty": "intermediate",
-    "stem": "A ribbon is 3 metres long. What is its length in centimetres?",
-    "answer": 300,
+    "stem": "A ribbon is 3.64 metres long. What is its length in centimetres?",
+    "answer": 364,
     "hint": "Multiply metres by 100.",
     "steps": [
       "1 m = 100 cm",
-      "3 × 100 = 300"
+      "3.64 × 100 = 364"
     ],
     "calculation": {
       "op": "convert",
-      "a": 3,
-      "f": 100
+      "a": 3.64,
+      "f": 100,
+      "placeValueOptions": true
     },
     "provenance": "Original Pocket LaoShi draft; independent review pending",
-    "revision": "1",
+    "revision": "2",
     "qaStatus": "draft"
   },
   {

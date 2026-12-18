@@ -19,6 +19,8 @@ for(const q of chosen)test('A6 exact and explainable options: '+q.id,()=>{
   if(q.calculation.op==='convert'){
     const m=Number(q.stem.match(/ribbon is ([\d.]+) metres/)[1]);
     const integer=Math.trunc(m), fraction=m-integer;
+    const decimal=q.stem.match(/ribbon is \d+\.(\d{2}) metres/);
+    const t=decimal?Number(decimal[1][0]):0, u=decimal?Number(decimal[1][1]):0;
     whole=m*100;
     formulas={
       'Confuse centimetres with decimetres':m*10,
@@ -28,17 +30,21 @@ for(const q of chosen)test('A6 exact and explainable options: '+q.id,()=>{
       'Ignore fractional metres':integer*100,
       'Round metres before converting':Math.round(m)*100,
       'Ignore whole metres':fraction*100,
-      'Convert whole metres but leave fractional metres unconverted':integer*100+fraction
+      'Convert whole metres but leave fractional metres unconverted':integer*100+fraction,
+      'Ignore the hundredths digit before converting':integer*100+t*10,
+      'Ignore the tenths digit before converting':integer*100+u,
+      'Swap tenths and hundredths digits before converting':integer*100+u*10+t
     };
   }else{
     const part=Number(q.stem.match(/has (\d+) pupils/)[1]);
     const percent=Number(q.stem.match(/This is (\d+)%/)[1])/100;
     whole=part/percent;
     formulas={
-      'Find the percentage of the given part':part*percent,
-      'Find 1% only':part/(100*percent),
-      'Use given part as whole':part,
+      'Find non-bus pupils instead of the whole':whole-part,
+      'Add remaining percentage points as pupil count':part+100*(1-percent),
+      'Add stated percentage points as pupil count':part+100*percent,
       'Increase the given part by the stated percentage':part+part*percent,
+      'Increase the given part by the complementary percentage':part+part*(1-percent),
       'Treat the given part as the complementary percentage':part/(1-percent),
       'Count the given part again after finding the whole':whole+part,
       'Count the remaining pupils again after finding the whole':whole+(whole-part)
