@@ -1,0 +1,4435 @@
+[
+ {
+  "id": "sg-p6-fpr-001",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "divide whole number by unit fraction",
+  "objectiveRef": "PL-001 P5/P6 divide whole number by unit fraction",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Calculate 2 ÷ (1/3).",
+  "answer": 6,
+  "hint": "How many unit fractions fit in each whole?",
+  "steps": [
+   "2 × 3 = 6"
+  ],
+  "calculation": {
+   "op": "product",
+   "a": 2,
+   "b": 3
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-002",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "divide whole number by unit fraction",
+  "objectiveRef": "PL-001 P5/P6 divide whole number by unit fraction",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Calculate 3 ÷ (1/4).",
+  "answer": 12,
+  "hint": "How many unit fractions fit in each whole?",
+  "steps": [
+   "3 × 4 = 12"
+  ],
+  "calculation": {
+   "op": "product",
+   "a": 3,
+   "b": 4
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-003",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "divide whole number by unit fraction",
+  "objectiveRef": "PL-001 P5/P6 divide whole number by unit fraction",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Calculate 4 ÷ (1/5).",
+  "answer": 20,
+  "hint": "How many unit fractions fit in each whole?",
+  "steps": [
+   "4 × 5 = 20"
+  ],
+  "calculation": {
+   "op": "product",
+   "a": 4,
+   "b": 5
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-004",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "divide whole number by unit fraction",
+  "objectiveRef": "PL-001 P5/P6 divide whole number by unit fraction",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Calculate 5 ÷ (1/6).",
+  "answer": 30,
+  "hint": "How many unit fractions fit in each whole?",
+  "steps": [
+   "5 × 6 = 30"
+  ],
+  "calculation": {
+   "op": "product",
+   "a": 5,
+   "b": 6
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-005",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "divide whole number by unit fraction",
+  "objectiveRef": "PL-001 P5/P6 divide whole number by unit fraction",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Calculate 6 ÷ (1/7).",
+  "answer": 42,
+  "hint": "How many unit fractions fit in each whole?",
+  "steps": [
+   "6 × 7 = 42"
+  ],
+  "calculation": {
+   "op": "product",
+   "a": 6,
+   "b": 7
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-006",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "divide whole number by unit fraction",
+  "objectiveRef": "PL-001 P5/P6 divide whole number by unit fraction",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Calculate 7 ÷ (1/8).",
+  "answer": 56,
+  "hint": "How many unit fractions fit in each whole?",
+  "steps": [
+   "7 × 8 = 56"
+  ],
+  "calculation": {
+   "op": "product",
+   "a": 7,
+   "b": 8
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-007",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "divide whole number by unit fraction",
+  "objectiveRef": "PL-001 P5/P6 divide whole number by unit fraction",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Calculate 8 ÷ (1/9).",
+  "answer": 72,
+  "hint": "How many unit fractions fit in each whole?",
+  "steps": [
+   "8 × 9 = 72"
+  ],
+  "calculation": {
+   "op": "product",
+   "a": 8,
+   "b": 9
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-008",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "divide whole number by unit fraction",
+  "objectiveRef": "PL-001 P5/P6 divide whole number by unit fraction",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Calculate 9 ÷ (1/10).",
+  "answer": 90,
+  "hint": "How many unit fractions fit in each whole?",
+  "steps": [
+   "9 × 10 = 90"
+  ],
+  "calculation": {
+   "op": "product",
+   "a": 9,
+   "b": 10
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-009",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "divide whole number by unit fraction",
+  "objectiveRef": "PL-001 P5/P6 divide whole number by unit fraction",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Calculate 10 ÷ (1/12).",
+  "answer": 120,
+  "hint": "How many unit fractions fit in each whole?",
+  "steps": [
+   "10 × 12 = 120"
+  ],
+  "calculation": {
+   "op": "product",
+   "a": 10,
+   "b": 12
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-010",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "divide proper fraction by proper fraction",
+  "objectiveRef": "PL-001 P5/P6 divide proper fraction by proper fraction",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Calculate (3/4) ÷ (3/5). Give your answer as a decimal.",
+  "answer": 1.25,
+  "hint": "Multiply by the reciprocal of the divisor, then express the result as a decimal.",
+  "steps": [
+   "3/4 × 5/3 = 15/12 = 1.25"
+  ],
+  "calculation": {
+   "op": "divide",
+   "a": 0.75,
+   "b": 0.6,
+   "fractionOperands": [
+    3,
+    4,
+    3,
+    5
+   ]
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A1 revised; independent review pending",
+  "revision": "2",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-011",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "divide proper fraction by proper fraction",
+  "objectiveRef": "PL-001 P5/P6 divide proper fraction by proper fraction",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Calculate (2/5) ÷ (1/2). Give your answer as a decimal.",
+  "answer": 0.8,
+  "hint": "Multiply by the reciprocal of the divisor, then express the result as a decimal.",
+  "steps": [
+   "2/5 × 2/1 = 4/5 = 0.8"
+  ],
+  "calculation": {
+   "op": "divide",
+   "a": 0.4,
+   "b": 0.5,
+   "fractionOperands": [
+    2,
+    5,
+    1,
+    2
+   ]
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A1 revised; independent review pending",
+  "revision": "2",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-012",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "divide proper fraction by proper fraction",
+  "objectiveRef": "PL-001 P5/P6 divide proper fraction by proper fraction",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Calculate (3/5) ÷ (1/2). Give your answer as a decimal.",
+  "answer": 1.2,
+  "hint": "Multiply by the reciprocal of the divisor, then express the result as a decimal.",
+  "steps": [
+   "3/5 × 2/1 = 6/5 = 1.2"
+  ],
+  "calculation": {
+   "op": "divide",
+   "a": 0.6,
+   "b": 0.5,
+   "fractionOperands": [
+    3,
+    5,
+    1,
+    2
+   ]
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A1 revised; independent review pending",
+  "revision": "2",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-013",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "divide proper fraction by proper fraction",
+  "objectiveRef": "PL-001 P5/P6 divide proper fraction by proper fraction",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Calculate (4/5) ÷ (1/2). Give your answer as a decimal.",
+  "answer": 1.6,
+  "hint": "Multiply by the reciprocal of the divisor, then express the result as a decimal.",
+  "steps": [
+   "4/5 × 2/1 = 8/5 = 1.6"
+  ],
+  "calculation": {
+   "op": "divide",
+   "a": 0.8,
+   "b": 0.5,
+   "fractionOperands": [
+    4,
+    5,
+    1,
+    2
+   ]
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A1 revised; independent review pending",
+  "revision": "2",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-014",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "divide proper fraction by proper fraction",
+  "objectiveRef": "PL-001 P5/P6 divide proper fraction by proper fraction",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Calculate (3/10) ÷ (1/2). Give your answer as a decimal.",
+  "answer": 0.6,
+  "hint": "Multiply by the reciprocal of the divisor, then express the result as a decimal.",
+  "steps": [
+   "3/10 × 2/1 = 6/10 = 0.6"
+  ],
+  "calculation": {
+   "op": "divide",
+   "a": 0.3,
+   "b": 0.5,
+   "fractionOperands": [
+    3,
+    10,
+    1,
+    2
+   ]
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A1 revised; independent review pending",
+  "revision": "2",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-015",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "divide proper fraction by proper fraction",
+  "objectiveRef": "PL-001 P5/P6 divide proper fraction by proper fraction",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Calculate (3/10) ÷ (2/5). Give your answer as a decimal.",
+  "answer": 0.75,
+  "hint": "Multiply by the reciprocal of the divisor, then express the result as a decimal.",
+  "steps": [
+   "3/10 × 5/2 = 15/20 = 0.75"
+  ],
+  "calculation": {
+   "op": "divide",
+   "a": 0.3,
+   "b": 0.4,
+   "fractionOperands": [
+    3,
+    10,
+    2,
+    5
+   ]
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A1 revised; independent review pending",
+  "revision": "2",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-016",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "divide proper fraction by proper fraction",
+  "objectiveRef": "PL-001 P5/P6 divide proper fraction by proper fraction",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Calculate (3/10) ÷ (3/5). Give your answer as a decimal.",
+  "answer": 0.5,
+  "hint": "Multiply by the reciprocal of the divisor, then express the result as a decimal.",
+  "steps": [
+   "3/10 × 5/3 = 15/30 = 0.5"
+  ],
+  "calculation": {
+   "op": "divide",
+   "a": 0.3,
+   "b": 0.6,
+   "fractionOperands": [
+    3,
+    10,
+    3,
+    5
+   ]
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A1 revised; independent review pending",
+  "revision": "2",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-017",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "divide proper fraction by proper fraction",
+  "objectiveRef": "PL-001 P5/P6 divide proper fraction by proper fraction",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Calculate (7/10) ÷ (2/5). Give your answer as a decimal.",
+  "answer": 1.75,
+  "hint": "Multiply by the reciprocal of the divisor, then express the result as a decimal.",
+  "steps": [
+   "7/10 × 5/2 = 35/20 = 1.75"
+  ],
+  "calculation": {
+   "op": "divide",
+   "a": 0.7,
+   "b": 0.4,
+   "fractionOperands": [
+    7,
+    10,
+    2,
+    5
+   ]
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A1 revised; independent review pending",
+  "revision": "2",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-018",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "divide proper fraction by proper fraction",
+  "objectiveRef": "PL-001 P5/P6 divide proper fraction by proper fraction",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Calculate (9/10) ÷ (2/5). Give your answer as a decimal.",
+  "answer": 2.25,
+  "hint": "Multiply by the reciprocal of the divisor, then express the result as a decimal.",
+  "steps": [
+   "9/10 × 5/2 = 45/20 = 2.25"
+  ],
+  "calculation": {
+   "op": "divide",
+   "a": 0.9,
+   "b": 0.4,
+   "fractionOperands": [
+    9,
+    10,
+    2,
+    5
+   ]
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A1 revised; independent review pending",
+  "revision": "2",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-019",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "fraction of a quantity and remainder",
+  "objectiveRef": "PL-001 P5/P6 fraction of a quantity and remainder",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "There are 30 litres of water. 1/5 of the amount is used. How many litres remain?",
+  "answer": 24,
+  "hint": "Find one equal part, then the remaining parts.",
+  "steps": [
+   "One part = 30 ÷ 5 = 6",
+   "Remaining 4 parts = 6 × 4 = 24"
+  ],
+  "calculation": {
+   "op": "fractionRemaining",
+   "n": 30,
+   "d": 5,
+   "k": 1
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-020",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "fraction of a quantity and remainder",
+  "objectiveRef": "PL-001 P5/P6 fraction of a quantity and remainder",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A tailor had 84 metres of cloth. She used 3/7 of it to make curtains. How many metres of cloth were left?",
+  "answer": 48,
+  "hint": "What fraction of the cloth was not used?",
+  "steps": [
+   "Fraction left = 1 − 3/7 = 4/7",
+   "4/7 of 84 m = 84 ÷ 7 × 4 = 48 m"
+  ],
+  "calculation": {
+   "op": "fractionRemaining",
+   "n": 84,
+   "d": 7,
+   "k": 3
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A2b revised; independent review pending",
+  "revision": "2",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-021",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "fraction of a quantity and remainder",
+  "objectiveRef": "PL-001 P5/P6 fraction of a quantity and remainder",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "There are 70 kilograms of rice. 3/7 of the amount is sold. How many kilograms remain?",
+  "answer": 40,
+  "hint": "Find one equal part, then the remaining parts.",
+  "steps": [
+   "One part = 70 ÷ 7 = 10",
+   "Remaining 4 parts = 10 × 4 = 40"
+  ],
+  "calculation": {
+   "op": "fractionRemaining",
+   "n": 70,
+   "d": 7,
+   "k": 3
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-022",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "fraction of a quantity and remainder",
+  "objectiveRef": "PL-001 P5/P6 fraction of a quantity and remainder",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "There are 96 litres of water. 1/8 of the amount is used. How many litres remain?",
+  "answer": 84,
+  "hint": "Find one equal part, then the remaining parts.",
+  "steps": [
+   "One part = 96 ÷ 8 = 12",
+   "Remaining 7 parts = 12 × 7 = 84"
+  ],
+  "calculation": {
+   "op": "fractionRemaining",
+   "n": 96,
+   "d": 8,
+   "k": 1
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-023",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "fraction of a quantity and remainder",
+  "objectiveRef": "PL-001 P5/P6 fraction of a quantity and remainder",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "There are 70 metres of ribbon. 2/5 of the amount is cut off. How many metres remain?",
+  "answer": 42,
+  "hint": "Find one equal part, then the remaining parts.",
+  "steps": [
+   "One part = 70 ÷ 5 = 14",
+   "Remaining 3 parts = 14 × 3 = 42"
+  ],
+  "calculation": {
+   "op": "fractionRemaining",
+   "n": 70,
+   "d": 5,
+   "k": 2
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-024",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "fraction of a quantity and remainder",
+  "objectiveRef": "PL-001 P5/P6 fraction of a quantity and remainder",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A shop had 96 kilograms of rice. It sold 5/12 of the rice in the morning. How many kilograms of rice remained?",
+  "answer": 56,
+  "hint": "Compare the fraction sold with the whole amount first.",
+  "steps": [
+   "One part = 96 ÷ 12 = 8 kg",
+   "Remaining 7 parts = 8 × 7 = 56 kg"
+  ],
+  "calculation": {
+   "op": "fractionRemaining",
+   "n": 96,
+   "d": 12,
+   "k": 5
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A2b revised; independent review pending",
+  "revision": "2",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-025",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "fraction of a quantity and remainder",
+  "objectiveRef": "PL-001 P5/P6 fraction of a quantity and remainder",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "There are 126 litres of water. 1/7 of the amount is used. How many litres remain?",
+  "answer": 108,
+  "hint": "Find one equal part, then the remaining parts.",
+  "steps": [
+   "One part = 126 ÷ 7 = 18",
+   "Remaining 6 parts = 18 × 6 = 108"
+  ],
+  "calculation": {
+   "op": "fractionRemaining",
+   "n": 126,
+   "d": 7,
+   "k": 1
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-026",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "fraction of a quantity and remainder",
+  "objectiveRef": "PL-001 P5/P6 fraction of a quantity and remainder",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A tank contained 160 litres of water. 3/10 of the water was used for watering plants. How many litres of water were left in the tank?",
+  "answer": 112,
+  "hint": "Work out the amount used, or the fraction left — either route works.",
+  "steps": [
+   "Water used = 160 ÷ 10 × 3 = 48 litres",
+   "Water left = 160 − 48 = 112 litres"
+  ],
+  "calculation": {
+   "op": "fractionRemaining",
+   "n": 160,
+   "d": 10,
+   "k": 3
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A2b revised; independent review pending",
+  "revision": "2",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-027",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "fraction of a quantity and remainder",
+  "objectiveRef": "PL-001 P5/P6 fraction of a quantity and remainder",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "There are 110 kilograms of rice. 3/5 of the amount is sold. How many kilograms remain?",
+  "answer": 44,
+  "hint": "Find one equal part, then the remaining parts.",
+  "steps": [
+   "One part = 110 ÷ 5 = 22",
+   "Remaining 2 parts = 22 × 2 = 44"
+  ],
+  "calculation": {
+   "op": "fractionRemaining",
+   "n": 110,
+   "d": 5,
+   "k": 3
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-028",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "find whole from fractional part",
+  "objectiveRef": "PL-001 P5/P6 find whole from fractional part",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A pupil has completed 2/5 of a collection of stickers. The completed part contains 14 stickers. How many stickers are in the full collection?",
+  "answer": 35,
+  "hint": "Find one part first.",
+  "steps": [
+   "2 parts = 14",
+   "1 part = 7",
+   "5 parts = 35"
+  ],
+  "calculation": {
+   "op": "whole",
+   "n": 14,
+   "k": 2,
+   "d": 5
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-029",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "find whole from fractional part",
+  "objectiveRef": "PL-001 P5/P6 find whole from fractional part",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "Mei has read 4/9 of a storybook. She has read 36 pages. How many pages are there in the whole storybook?",
+  "answer": 81,
+  "hint": "The 36 pages match only part of the denominator.",
+  "steps": [
+   "4 parts = 36 pages",
+   "1 part = 36 ÷ 4 = 9 pages",
+   "9 parts = 9 × 9 = 81 pages"
+  ],
+  "calculation": {
+   "op": "whole",
+   "n": 36,
+   "k": 4,
+   "d": 9
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A2b revised; independent review pending",
+  "revision": "2",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-030",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "find whole from fractional part",
+  "objectiveRef": "PL-001 P5/P6 find whole from fractional part",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A pupil has completed 2/7 of a collection of stickers. The completed part contains 22 stickers. How many stickers are in the full collection?",
+  "answer": 77,
+  "hint": "Find one part first.",
+  "steps": [
+   "2 parts = 22",
+   "1 part = 11",
+   "7 parts = 77"
+  ],
+  "calculation": {
+   "op": "whole",
+   "n": 22,
+   "k": 2,
+   "d": 7
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-031",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "find whole from fractional part",
+  "objectiveRef": "PL-001 P5/P6 find whole from fractional part",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A pupil has completed 3/8 of a collection of stickers. The completed part contains 39 stickers. How many stickers are in the full collection?",
+  "answer": 104,
+  "hint": "Find one part first.",
+  "steps": [
+   "3 parts = 39",
+   "1 part = 13",
+   "8 parts = 104"
+  ],
+  "calculation": {
+   "op": "whole",
+   "n": 39,
+   "k": 3,
+   "d": 8
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-032",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "find whole from fractional part",
+  "objectiveRef": "PL-001 P5/P6 find whole from fractional part",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A pupil has completed 2/5 of a collection of stickers. The completed part contains 30 stickers. How many stickers are in the full collection?",
+  "answer": 75,
+  "hint": "Find one part first.",
+  "steps": [
+   "2 parts = 30",
+   "1 part = 15",
+   "5 parts = 75"
+  ],
+  "calculation": {
+   "op": "whole",
+   "n": 30,
+   "k": 2,
+   "d": 5
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-033",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "find whole from fractional part",
+  "objectiveRef": "PL-001 P5/P6 find whole from fractional part",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A gardener planted seedlings in 3/7 of a flower bed. The planted 3/7 contains exactly 42 seedlings. Assuming seedlings are planted at the same density throughout, how many seedlings will the whole flower bed contain?",
+  "answer": 98,
+  "hint": "Find what one of the equal parts represents.",
+  "steps": [
+   "3 parts = 42 seedlings",
+   "1 part = 42 ÷ 3 = 14 seedlings",
+   "7 parts = 14 × 7 = 98 seedlings"
+  ],
+  "calculation": {
+   "op": "whole",
+   "n": 42,
+   "k": 3,
+   "d": 7
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A3 revised; independent review pending",
+  "revision": "3",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-034",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "find whole from fractional part",
+  "objectiveRef": "PL-001 P5/P6 find whole from fractional part",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A pupil has completed 2/7 of a collection of stickers. The completed part contains 38 stickers. How many stickers are in the full collection?",
+  "answer": 133,
+  "hint": "Find one part first.",
+  "steps": [
+   "2 parts = 38",
+   "1 part = 19",
+   "7 parts = 133"
+  ],
+  "calculation": {
+   "op": "whole",
+   "n": 38,
+   "k": 2,
+   "d": 7
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-035",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "find whole from fractional part",
+  "objectiveRef": "PL-001 P5/P6 find whole from fractional part",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A pupil has completed 3/8 of a collection of stickers. The completed part contains 63 stickers. How many stickers are in the full collection?",
+  "answer": 168,
+  "hint": "Find one part first.",
+  "steps": [
+   "3 parts = 63",
+   "1 part = 21",
+   "8 parts = 168"
+  ],
+  "calculation": {
+   "op": "whole",
+   "n": 63,
+   "k": 3,
+   "d": 8
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-036",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "find whole from fractional part",
+  "objectiveRef": "PL-001 P5/P6 find whole from fractional part",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A pupil has completed 2/5 of a collection of stickers. The completed part contains 46 stickers. How many stickers are in the full collection?",
+  "answer": 115,
+  "hint": "Find one part first.",
+  "steps": [
+   "2 parts = 46",
+   "1 part = 23",
+   "5 parts = 115"
+  ],
+  "calculation": {
+   "op": "whole",
+   "n": 46,
+   "k": 2,
+   "d": 5
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-037",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "fraction of remainder reverse problem",
+  "objectiveRef": "PL-001 P5/P6 fraction of remainder reverse problem",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "A library donated 1/4 of a collection of books to one school, then 1/3 of the remaining books to another school. It had 30 books left. How many books were in the original collection?",
+  "answer": 60,
+  "hint": "Work backwards from the final remainder.",
+  "steps": [
+   "After the second donation, 2/3 of the first remainder is 30.",
+   "First remainder = 30 ÷ 2 × 3 = 45.",
+   "The first remainder is 3/4 of the original.",
+   "Original = 45 ÷ 3 × 4 = 60."
+  ],
+  "calculation": {
+   "op": "reverseRemainder",
+   "left": 30,
+   "d": 4,
+   "k": 1,
+   "e": 3,
+   "l": 1
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-038",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "fraction of remainder reverse problem",
+  "objectiveRef": "PL-001 P5/P6 fraction of remainder reverse problem",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "A library donated 2/5 of a collection of books to one school, then 1/4 of the remaining books to another school. It had 63 books left. How many books were in the original collection?",
+  "answer": 140,
+  "hint": "Work backwards from the final remainder.",
+  "steps": [
+   "After the second donation, 3/4 of the first remainder is 63.",
+   "First remainder = 63 ÷ 3 × 4 = 84.",
+   "The first remainder is 3/5 of the original.",
+   "Original = 84 ÷ 3 × 5 = 140."
+  ],
+  "calculation": {
+   "op": "reverseRemainder",
+   "left": 63,
+   "d": 5,
+   "k": 2,
+   "e": 4,
+   "l": 1
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-039",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "fraction of remainder reverse problem",
+  "objectiveRef": "PL-001 P5/P6 fraction of remainder reverse problem",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "A library donated 1/6 of a collection of books to one school, then 1/5 of the remaining books to another school. It had 180 books left. How many books were in the original collection?",
+  "answer": 270,
+  "hint": "Work backwards from the final remainder.",
+  "steps": [
+   "After the second donation, 4/5 of the first remainder is 180.",
+   "First remainder = 180 ÷ 4 × 5 = 225.",
+   "The first remainder is 5/6 of the original.",
+   "Original = 225 ÷ 5 × 6 = 270."
+  ],
+  "calculation": {
+   "op": "reverseRemainder",
+   "left": 180,
+   "d": 6,
+   "k": 1,
+   "e": 5,
+   "l": 1
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-040",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "fraction of remainder reverse problem",
+  "objectiveRef": "PL-001 P5/P6 fraction of remainder reverse problem",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "A library donated 3/8 of a collection of books to one school, then 2/5 of the remaining books to another school. It had 54 books left. How many books were in the original collection?",
+  "answer": 144,
+  "hint": "Start from the books left and undo each donation in reverse order.",
+  "steps": [
+   "After the second donation, 3/5 of the first remainder is 54.",
+   "First remainder = 54 ÷ 3 × 5 = 90.",
+   "The first remainder is 5/8 of the original.",
+   "Original = 90 ÷ 5 × 8 = 144."
+  ],
+  "calculation": {
+   "op": "reverseRemainder",
+   "left": 54,
+   "d": 8,
+   "k": 3,
+   "e": 5,
+   "l": 2
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A2b revised; independent review pending",
+  "revision": "2",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-041",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "fraction of remainder reverse problem",
+  "objectiveRef": "PL-001 P5/P6 fraction of remainder reverse problem",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "A library donated 1/5 of a collection of books to one school, then 1/4 of the remaining books to another school. It had 156 books left. How many books were in the original collection?",
+  "answer": 260,
+  "hint": "Work backwards from the final remainder.",
+  "steps": [
+   "After the second donation, 3/4 of the first remainder is 156.",
+   "First remainder = 156 ÷ 3 × 4 = 208.",
+   "The first remainder is 4/5 of the original.",
+   "Original = 208 ÷ 4 × 5 = 260."
+  ],
+  "calculation": {
+   "op": "reverseRemainder",
+   "left": 156,
+   "d": 5,
+   "k": 1,
+   "e": 4,
+   "l": 1
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-042",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "fraction of remainder reverse problem",
+  "objectiveRef": "PL-001 P5/P6 fraction of remainder reverse problem",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "A charity gave away 2/7 of a stock of food parcels, then 3/10 of the remaining parcels. It had 210 parcels left. How many parcels were there at first?",
+  "answer": 420,
+  "hint": "Which fraction of each remainder was kept, rather than given away?",
+  "steps": [
+   "After the second giveaway, 7/10 of the first remainder is 210.",
+   "First remainder = 210 ÷ 7 × 10 = 300.",
+   "The first remainder is 5/7 of the original.",
+   "Original = 300 ÷ 5 × 7 = 420."
+  ],
+  "calculation": {
+   "op": "reverseRemainder",
+   "left": 210,
+   "d": 7,
+   "k": 2,
+   "e": 10,
+   "l": 3
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A2b revised; independent review pending",
+  "revision": "2",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-043",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "fraction of remainder reverse problem",
+  "objectiveRef": "PL-001 P5/P6 fraction of remainder reverse problem",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "A library donated 1/4 of a collection of books to one school, then 1/3 of the remaining books to another school. It had 102 books left. How many books were in the original collection?",
+  "answer": 204,
+  "hint": "Work backwards from the final remainder.",
+  "steps": [
+   "After the second donation, 2/3 of the first remainder is 102.",
+   "First remainder = 102 ÷ 2 × 3 = 153.",
+   "The first remainder is 3/4 of the original.",
+   "Original = 153 ÷ 3 × 4 = 204."
+  ],
+  "calculation": {
+   "op": "reverseRemainder",
+   "left": 102,
+   "d": 4,
+   "k": 1,
+   "e": 3,
+   "l": 1
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-044",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "fraction of remainder reverse problem",
+  "objectiveRef": "PL-001 P5/P6 fraction of remainder reverse problem",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "A library donated 2/5 of a collection of books to one school, then 1/4 of the remaining books to another school. It had 171 books left. How many books were in the original collection?",
+  "answer": 380,
+  "hint": "Work backwards from the final remainder.",
+  "steps": [
+   "After the second donation, 3/4 of the first remainder is 171.",
+   "First remainder = 171 ÷ 3 × 4 = 228.",
+   "The first remainder is 3/5 of the original.",
+   "Original = 228 ÷ 3 × 5 = 380."
+  ],
+  "calculation": {
+   "op": "reverseRemainder",
+   "left": 171,
+   "d": 5,
+   "k": 2,
+   "e": 4,
+   "l": 1
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-045",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Fractions",
+  "subskill": "fraction of remainder reverse problem",
+  "objectiveRef": "PL-001 P5/P6 fraction of remainder reverse problem",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "A library donated 1/6 of a collection of books to one school, then 1/5 of the remaining books to another school. It had 420 books left. How many books were in the original collection?",
+  "answer": 630,
+  "hint": "Work backwards from the final remainder.",
+  "steps": [
+   "After the second donation, 4/5 of the first remainder is 420.",
+   "First remainder = 420 ÷ 4 × 5 = 525.",
+   "The first remainder is 5/6 of the original.",
+   "Original = 525 ÷ 5 × 6 = 630."
+  ],
+  "calculation": {
+   "op": "reverseRemainder",
+   "left": 420,
+   "d": 6,
+   "k": 1,
+   "e": 5,
+   "l": 1
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-046",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "percentage of whole",
+  "objectiveRef": "PL-001 P5/P6 percentage of whole",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Find 10% of 100.",
+  "answer": 10,
+  "hint": "Convert the percentage to a fraction of 100.",
+  "steps": [
+   "10/100 × 100 = 10"
+  ],
+  "calculation": {
+   "op": "percent",
+   "n": 100,
+   "p": 10
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-047",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "percentage of whole",
+  "objectiveRef": "PL-001 P5/P6 percentage of whole",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Find 20% of 120.",
+  "answer": 24,
+  "hint": "Convert the percentage to a fraction of 100.",
+  "steps": [
+   "20/100 × 120 = 24"
+  ],
+  "calculation": {
+   "op": "percent",
+   "n": 120,
+   "p": 20
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-048",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "percentage of whole",
+  "objectiveRef": "PL-001 P5/P6 percentage of whole",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Find 25% of 140.",
+  "answer": 35,
+  "hint": "Convert the percentage to a fraction of 100.",
+  "steps": [
+   "25/100 × 140 = 35"
+  ],
+  "calculation": {
+   "op": "percent",
+   "n": 140,
+   "p": 25
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-049",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "percentage of whole",
+  "objectiveRef": "PL-001 P5/P6 percentage of whole",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Find 30% of 160.",
+  "answer": 48,
+  "hint": "Convert the percentage to a fraction of 100.",
+  "steps": [
+   "30/100 × 160 = 48"
+  ],
+  "calculation": {
+   "op": "percent",
+   "n": 160,
+   "p": 30
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-050",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "percentage of whole",
+  "objectiveRef": "PL-001 P5/P6 percentage of whole",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Find 40% of 180.",
+  "answer": 72,
+  "hint": "Convert the percentage to a fraction of 100.",
+  "steps": [
+   "40/100 × 180 = 72"
+  ],
+  "calculation": {
+   "op": "percent",
+   "n": 180,
+   "p": 40
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-051",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "percentage of whole",
+  "objectiveRef": "PL-001 P5/P6 percentage of whole",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Find 50% of 200.",
+  "answer": 100,
+  "hint": "Convert the percentage to a fraction of 100.",
+  "steps": [
+   "50/100 × 200 = 100"
+  ],
+  "calculation": {
+   "op": "percent",
+   "n": 200,
+   "p": 50
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-052",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "percentage of whole",
+  "objectiveRef": "PL-001 P5/P6 percentage of whole",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Find 60% of 220.",
+  "answer": 132,
+  "hint": "Convert the percentage to a fraction of 100.",
+  "steps": [
+   "60/100 × 220 = 132"
+  ],
+  "calculation": {
+   "op": "percent",
+   "n": 220,
+   "p": 60
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-053",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "percentage of whole",
+  "objectiveRef": "PL-001 P5/P6 percentage of whole",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Find 75% of 240.",
+  "answer": 180,
+  "hint": "Convert the percentage to a fraction of 100.",
+  "steps": [
+   "75/100 × 240 = 180"
+  ],
+  "calculation": {
+   "op": "percent",
+   "n": 240,
+   "p": 75
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-054",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "percentage of whole",
+  "objectiveRef": "PL-001 P5/P6 percentage of whole",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "Find 80% of 260.",
+  "answer": 208,
+  "hint": "Convert the percentage to a fraction of 100.",
+  "steps": [
+   "80/100 × 260 = 208"
+  ],
+  "calculation": {
+   "op": "percent",
+   "n": 260,
+   "p": 80
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-055",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "find whole from percentage",
+  "objectiveRef": "PL-001 P5/P6 find whole from percentage",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A school has 20 pupils who travel by bus. This is 10% of its pupils. How many pupils are there altogether?",
+  "answer": 200,
+  "hint": "Find 1% or use an equivalent fraction.",
+  "steps": [
+   "10% = 20",
+   "100% = 20 ÷ 10 × 100 = 200"
+  ],
+  "calculation": {
+   "op": "percentWhole",
+   "part": 20,
+   "p": 10
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-056",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "find whole from percentage",
+  "objectiveRef": "PL-001 P5/P6 find whole from percentage",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A school has 48 pupils who travel by bus. This is 20% of its pupils. How many pupils are there altogether?",
+  "answer": 240,
+  "hint": "Find 1% or use an equivalent fraction.",
+  "steps": [
+   "20% = 48",
+   "100% = 48 ÷ 20 × 100 = 240"
+  ],
+  "calculation": {
+   "op": "percentWhole",
+   "part": 48,
+   "p": 20
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-057",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "find whole from percentage",
+  "objectiveRef": "PL-001 P5/P6 find whole from percentage",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A school has 70 pupils who travel by bus. This is 25% of its pupils. How many pupils are there altogether?",
+  "answer": 280,
+  "hint": "Find 1% or use an equivalent fraction.",
+  "steps": [
+   "25% = 70",
+   "100% = 70 ÷ 25 × 100 = 280"
+  ],
+  "calculation": {
+   "op": "percentWhole",
+   "part": 70,
+   "p": 25
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-058",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "find whole from percentage",
+  "objectiveRef": "PL-001 P5/P6 find whole from percentage",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A school has 96 pupils who travel by bus. This is 30% of its pupils. How many pupils are there altogether?",
+  "answer": 320,
+  "hint": "Find 1% or use an equivalent fraction.",
+  "steps": [
+   "30% = 96",
+   "100% = 96 ÷ 30 × 100 = 320"
+  ],
+  "calculation": {
+   "op": "percentWhole",
+   "part": 96,
+   "p": 30
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-059",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "find whole from percentage",
+  "objectiveRef": "PL-001 P5/P6 find whole from percentage",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A school has 144 pupils who travel by bus. This is 40% of its pupils. How many pupils are there altogether?",
+  "answer": 360,
+  "hint": "Find 1% or use an equivalent fraction.",
+  "steps": [
+   "40% = 144",
+   "100% = 144 ÷ 40 × 100 = 360"
+  ],
+  "calculation": {
+   "op": "percentWhole",
+   "part": 144,
+   "p": 40
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-060",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "find whole from percentage",
+  "objectiveRef": "PL-001 P5/P6 find whole from percentage",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A school has 200 pupils who travel by bus. This is 50% of its pupils. How many pupils are there altogether?",
+  "answer": 400,
+  "hint": "Find 1% or use an equivalent fraction.",
+  "steps": [
+   "50% = 200",
+   "100% = 200 ÷ 50 × 100 = 400"
+  ],
+  "calculation": {
+   "op": "percentWhole",
+   "part": 200,
+   "p": 50
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-061",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "find whole from percentage",
+  "objectiveRef": "PL-001 P5/P6 find whole from percentage",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A school has 264 pupils who travel by bus. This is 60% of its pupils. How many pupils are there altogether?",
+  "answer": 440,
+  "hint": "Find 1% or use an equivalent fraction.",
+  "steps": [
+   "60% = 264",
+   "100% = 264 ÷ 60 × 100 = 440"
+  ],
+  "calculation": {
+   "op": "percentWhole",
+   "part": 264,
+   "p": 60
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-062",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "find whole from percentage",
+  "objectiveRef": "PL-001 P5/P6 find whole from percentage",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A school has 360 pupils who travel by bus. This is 75% of its pupils. How many pupils are there altogether?",
+  "answer": 480,
+  "hint": "Find 1% or use an equivalent fraction.",
+  "steps": [
+   "75% = 360",
+   "100% = 360 ÷ 75 × 100 = 480"
+  ],
+  "calculation": {
+   "op": "percentWhole",
+   "part": 360,
+   "p": 75
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-063",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "find whole from percentage",
+  "objectiveRef": "PL-001 P5/P6 find whole from percentage",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A school has 416 pupils who travel by bus. This is 80% of its pupils. How many pupils are there altogether?",
+  "answer": 520,
+  "hint": "Find 1% or use an equivalent fraction.",
+  "steps": [
+   "80% = 416",
+   "100% = 416 ÷ 80 × 100 = 520"
+  ],
+  "calculation": {
+   "op": "percentWhole",
+   "part": 416,
+   "p": 80
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-064",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "percentage increase",
+  "objectiveRef": "PL-001 P5/P6 percentage increase",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A shop sold 40 notebooks last week. This week it sold 10% more. How many notebooks did it sell this week?",
+  "answer": 44,
+  "hint": "Find the change, then add or subtract.",
+  "steps": [
+   "10% of 40 = 4",
+   "40 + 4 = 44"
+  ],
+  "calculation": {
+   "op": "percentChange",
+   "n": 40,
+   "p": 10
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-065",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "percentage decrease",
+  "objectiveRef": "PL-001 P5/P6 percentage decrease",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A bag originally costs $60. Its price is reduced by 15%. What is its new price in dollars?",
+  "answer": 51,
+  "hint": "Find the change, then add or subtract.",
+  "steps": [
+   "15% of 60 = 9",
+   "60 − 9 = 51"
+  ],
+  "calculation": {
+   "op": "percentChange",
+   "n": 60,
+   "p": -15
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-066",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "percentage increase",
+  "objectiveRef": "PL-001 P5/P6 percentage increase",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A shop sold 80 notebooks last week. This week it sold 20% more. How many notebooks did it sell this week?",
+  "answer": 96,
+  "hint": "Find the change, then add or subtract.",
+  "steps": [
+   "20% of 80 = 16",
+   "80 + 16 = 96"
+  ],
+  "calculation": {
+   "op": "percentChange",
+   "n": 80,
+   "p": 20
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-067",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "percentage decrease",
+  "objectiveRef": "PL-001 P5/P6 percentage decrease",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A bag originally costs $100. Its price is reduced by 25%. What is its new price in dollars?",
+  "answer": 75,
+  "hint": "Find the change, then add or subtract.",
+  "steps": [
+   "25% of 100 = 25",
+   "100 − 25 = 75"
+  ],
+  "calculation": {
+   "op": "percentChange",
+   "n": 100,
+   "p": -25
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-068",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "percentage increase",
+  "objectiveRef": "PL-001 P5/P6 percentage increase",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A shop sold 120 notebooks last week. This week it sold 30% more. How many notebooks did it sell this week?",
+  "answer": 156,
+  "hint": "Find the change, then add or subtract.",
+  "steps": [
+   "30% of 120 = 36",
+   "120 + 36 = 156"
+  ],
+  "calculation": {
+   "op": "percentChange",
+   "n": 120,
+   "p": 30
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-069",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "percentage decrease",
+  "objectiveRef": "PL-001 P5/P6 percentage decrease",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A bag originally costs $140. Its price is reduced by 35%. What is its new price in dollars?",
+  "answer": 91,
+  "hint": "Find the change, then add or subtract.",
+  "steps": [
+   "35% of 140 = 49",
+   "140 − 49 = 91"
+  ],
+  "calculation": {
+   "op": "percentChange",
+   "n": 140,
+   "p": -35
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-070",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "percentage increase",
+  "objectiveRef": "PL-001 P5/P6 percentage increase",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A shop sold 160 notebooks last week. This week it sold 40% more. How many notebooks did it sell this week?",
+  "answer": 224,
+  "hint": "Find the change, then add or subtract.",
+  "steps": [
+   "40% of 160 = 64",
+   "160 + 64 = 224"
+  ],
+  "calculation": {
+   "op": "percentChange",
+   "n": 160,
+   "p": 40
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-071",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "percentage decrease",
+  "objectiveRef": "PL-001 P5/P6 percentage decrease",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A bag originally costs $180. Its price is reduced by 45%. What is its new price in dollars?",
+  "answer": 99,
+  "hint": "Find the change, then add or subtract.",
+  "steps": [
+   "45% of 180 = 81",
+   "180 − 81 = 99"
+  ],
+  "calculation": {
+   "op": "percentChange",
+   "n": 180,
+   "p": -45
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-072",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "percentage increase",
+  "objectiveRef": "PL-001 P5/P6 percentage increase",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A shop sold 200 notebooks last week. This week it sold 50% more. How many notebooks did it sell this week?",
+  "answer": 300,
+  "hint": "Find the change, then add or subtract.",
+  "steps": [
+   "50% of 200 = 100",
+   "200 + 100 = 300"
+  ],
+  "calculation": {
+   "op": "percentChange",
+   "n": 200,
+   "p": 50
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-073",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "successive percentage changes",
+  "objectiveRef": "PL-001 P5/P6 successive percentage changes",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "A store reduces the price of a bicycle by 10%. It later increases the reduced price by 5%. The final price is $378. What was the original price in dollars?",
+  "answer": 400,
+  "hint": "Reverse the two changes in the opposite order.",
+  "steps": [
+   "After the increase, 105% of the reduced price is 378.",
+   "Reduced price = 378 × 100 ÷ 105 = 360.",
+   "Original price = 360 × 100 ÷ 90 = 400."
+  ],
+  "calculation": {
+   "op": "reversePercent",
+   "end": 378,
+   "p": 10,
+   "q": 5
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-074",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "successive percentage changes",
+  "objectiveRef": "PL-001 P5/P6 successive percentage changes",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "A store reduces the price of a bicycle by 20%. It later increases the reduced price by 5%. The final price is $672. What was the original price in dollars?",
+  "answer": 800,
+  "hint": "Reverse the two changes in the opposite order.",
+  "steps": [
+   "After the increase, 105% of the reduced price is 672.",
+   "Reduced price = 672 × 100 ÷ 105 = 640.",
+   "Original price = 640 × 100 ÷ 80 = 800."
+  ],
+  "calculation": {
+   "op": "reversePercent",
+   "end": 672,
+   "p": 20,
+   "q": 5
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-075",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "successive percentage changes",
+  "objectiveRef": "PL-001 P5/P6 successive percentage changes",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "A store reduces the price of a bicycle by 25%. It later increases the reduced price by 5%. The final price is $945. What was the original price in dollars?",
+  "answer": 1200,
+  "hint": "Reverse the two changes in the opposite order.",
+  "steps": [
+   "After the increase, 105% of the reduced price is 945.",
+   "Reduced price = 945 × 100 ÷ 105 = 900.",
+   "Original price = 900 × 100 ÷ 75 = 1200."
+  ],
+  "calculation": {
+   "op": "reversePercent",
+   "end": 945,
+   "p": 25,
+   "q": 5
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-076",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "successive percentage changes",
+  "objectiveRef": "PL-001 P5/P6 successive percentage changes",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "A store reduces the price of a bicycle by 10%. It later increases the reduced price by 10%. The final price is $1584. What was the original price in dollars?",
+  "answer": 1600,
+  "hint": "Reverse the two changes in the opposite order.",
+  "steps": [
+   "After the increase, 110% of the reduced price is 1584.",
+   "Reduced price = 1584 × 100 ÷ 110 = 1440.",
+   "Original price = 1440 × 100 ÷ 90 = 1600."
+  ],
+  "calculation": {
+   "op": "reversePercent",
+   "end": 1584,
+   "p": 10,
+   "q": 10
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-077",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "successive percentage changes",
+  "objectiveRef": "PL-001 P5/P6 successive percentage changes",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "A store reduces the price of a bicycle by 20%. It later increases the reduced price by 10%. The final price is $1760. What was the original price in dollars?",
+  "answer": 2000,
+  "hint": "Reverse the two changes in the opposite order.",
+  "steps": [
+   "After the increase, 110% of the reduced price is 1760.",
+   "Reduced price = 1760 × 100 ÷ 110 = 1600.",
+   "Original price = 1600 × 100 ÷ 80 = 2000."
+  ],
+  "calculation": {
+   "op": "reversePercent",
+   "end": 1760,
+   "p": 20,
+   "q": 10
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-078",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "successive percentage changes",
+  "objectiveRef": "PL-001 P5/P6 successive percentage changes",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "A store reduces the price of a bicycle by 25%. It later increases the reduced price by 10%. The final price is $1980. What was the original price in dollars?",
+  "answer": 2400,
+  "hint": "Reverse the two changes in the opposite order.",
+  "steps": [
+   "After the increase, 110% of the reduced price is 1980.",
+   "Reduced price = 1980 × 100 ÷ 110 = 1800.",
+   "Original price = 1800 × 100 ÷ 75 = 2400."
+  ],
+  "calculation": {
+   "op": "reversePercent",
+   "end": 1980,
+   "p": 25,
+   "q": 10
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-079",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "successive percentage changes",
+  "objectiveRef": "PL-001 P5/P6 successive percentage changes",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "A store reduces the price of a bicycle by 10%. It later increases the reduced price by 20%. The final price is $3024. What was the original price in dollars?",
+  "answer": 2800,
+  "hint": "Reverse the two changes in the opposite order.",
+  "steps": [
+   "After the increase, 120% of the reduced price is 3024.",
+   "Reduced price = 3024 × 100 ÷ 120 = 2520.",
+   "Original price = 2520 × 100 ÷ 90 = 2800."
+  ],
+  "calculation": {
+   "op": "reversePercent",
+   "end": 3024,
+   "p": 10,
+   "q": 20
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-080",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "successive percentage changes",
+  "objectiveRef": "PL-001 P5/P6 successive percentage changes",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "A store reduces the price of a bicycle by 20%. It later increases the reduced price by 20%. The final price is $3072. What was the original price in dollars?",
+  "answer": 3200,
+  "hint": "Reverse the two changes in the opposite order.",
+  "steps": [
+   "After the increase, 120% of the reduced price is 3072.",
+   "Reduced price = 3072 × 100 ÷ 120 = 2560.",
+   "Original price = 2560 × 100 ÷ 80 = 3200."
+  ],
+  "calculation": {
+   "op": "reversePercent",
+   "end": 3072,
+   "p": 20,
+   "q": 20
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-081",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Percentage",
+  "subskill": "successive percentage changes",
+  "objectiveRef": "PL-001 P5/P6 successive percentage changes",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "A store reduces the price of a bicycle by 25%. It later increases the reduced price by 20%. The final price is $3240. What was the original price in dollars?",
+  "answer": 3600,
+  "hint": "Reverse the two changes in the opposite order.",
+  "steps": [
+   "After the increase, 120% of the reduced price is 3240.",
+   "Reduced price = 3240 × 100 ÷ 120 = 2700.",
+   "Original price = 2700 × 100 ÷ 75 = 3600."
+  ],
+  "calculation": {
+   "op": "reversePercent",
+   "end": 3240,
+   "p": 25,
+   "q": 20
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-082",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "equivalent ratios",
+  "objectiveRef": "PL-001 P5/P6 equivalent ratios",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "The ratio of red beads to blue beads is 2:5. There are 8 red beads. How many blue beads are there?",
+  "answer": 20,
+  "hint": "Find the value of one ratio unit.",
+  "steps": [
+   "1 unit = 8 ÷ 2 = 4",
+   "5 units = 20"
+  ],
+  "calculation": {
+   "op": "ratioMissing",
+   "a": 2,
+   "b": 5,
+   "known": 8
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-083",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "equivalent ratios",
+  "objectiveRef": "PL-001 P5/P6 equivalent ratios",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "The ratio of boys to girls in a choir is 4:9. There are 20 boys. How many girls are there?",
+  "answer": 45,
+  "hint": "Scale both terms of the ratio by the same number.",
+  "steps": [
+   "4 units = 20 boys, so 1 unit = 5",
+   "9 units = 9 × 5 = 45 girls"
+  ],
+  "calculation": {
+   "op": "ratioMissing",
+   "a": 4,
+   "b": 9,
+   "known": 20
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A3 revised; independent review pending",
+  "revision": "3",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-084",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "equivalent ratios",
+  "objectiveRef": "PL-001 P5/P6 equivalent ratios",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "The ratio of red beads to blue beads is 4:7. There are 24 red beads. How many blue beads are there?",
+  "answer": 42,
+  "hint": "Find the value of one ratio unit.",
+  "steps": [
+   "1 unit = 24 ÷ 4 = 6",
+   "7 units = 42"
+  ],
+  "calculation": {
+   "op": "ratioMissing",
+   "a": 4,
+   "b": 7,
+   "known": 24
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-085",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "equivalent ratios",
+  "objectiveRef": "PL-001 P5/P6 equivalent ratios",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "In a box, the ratio of red pens to blue pens is 5:9. There are 35 red pens. How many blue pens are there?",
+  "answer": 63,
+  "hint": "How many pens does each ratio unit stand for?",
+  "steps": [
+   "5 units = 35 red pens, so 1 unit = 7",
+   "9 units = 9 × 7 = 63 blue pens"
+  ],
+  "calculation": {
+   "op": "ratioMissing",
+   "a": 5,
+   "b": 9,
+   "known": 35
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A3 revised; independent review pending",
+  "revision": "3",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-086",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "equivalent ratios",
+  "objectiveRef": "PL-001 P5/P6 equivalent ratios",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "The ratio of flour to sugar in a recipe is 4:11 by mass. A baker uses 16 g of flour. How many grams of sugar does the recipe need?",
+  "answer": 44,
+  "hint": "Keep the two quantities in the same proportion.",
+  "steps": [
+   "4 units of flour = 16 g, so 1 unit = 4 g",
+   "11 units of sugar = 11 × 4 g = 44 g"
+  ],
+  "calculation": {
+   "op": "ratioMissing",
+   "a": 4,
+   "b": 11,
+   "known": 16
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A3 revised; independent review pending",
+  "revision": "3",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-087",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "equivalent ratios",
+  "objectiveRef": "PL-001 P5/P6 equivalent ratios",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "The ratio of red beads to blue beads is 3:7. There are 27 red beads. How many blue beads are there?",
+  "answer": 63,
+  "hint": "Find the value of one ratio unit.",
+  "steps": [
+   "1 unit = 27 ÷ 3 = 9",
+   "7 units = 63"
+  ],
+  "calculation": {
+   "op": "ratioMissing",
+   "a": 3,
+   "b": 7,
+   "known": 27
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-088",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "equivalent ratios",
+  "objectiveRef": "PL-001 P5/P6 equivalent ratios",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "The ratio of red beads to blue beads is 4:5. There are 40 red beads. How many blue beads are there?",
+  "answer": 50,
+  "hint": "Find the value of one ratio unit.",
+  "steps": [
+   "1 unit = 40 ÷ 4 = 10",
+   "5 units = 50"
+  ],
+  "calculation": {
+   "op": "ratioMissing",
+   "a": 4,
+   "b": 5,
+   "known": 40
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-089",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "equivalent ratios",
+  "objectiveRef": "PL-001 P5/P6 equivalent ratios",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "The ratio of red beads to blue beads is 5:6. There are 55 red beads. How many blue beads are there?",
+  "answer": 66,
+  "hint": "Find the value of one ratio unit.",
+  "steps": [
+   "1 unit = 55 ÷ 5 = 11",
+   "6 units = 66"
+  ],
+  "calculation": {
+   "op": "ratioMissing",
+   "a": 5,
+   "b": 6,
+   "known": 55
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-090",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "equivalent ratios",
+  "objectiveRef": "PL-001 P5/P6 equivalent ratios",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "The ratio of red beads to blue beads is 2:7. There are 24 red beads. How many blue beads are there?",
+  "answer": 84,
+  "hint": "Find the value of one ratio unit.",
+  "steps": [
+   "1 unit = 24 ÷ 2 = 12",
+   "7 units = 84"
+  ],
+  "calculation": {
+   "op": "ratioMissing",
+   "a": 2,
+   "b": 7,
+   "known": 24
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-091",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "equivalent ratios",
+  "objectiveRef": "PL-001 P5/P6 equivalent ratios",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO1",
+  "difficulty": "basic",
+  "stem": "The ratio of red beads to blue beads is 3:5. There are 39 red beads. How many blue beads are there?",
+  "answer": 65,
+  "hint": "Find the value of one ratio unit.",
+  "steps": [
+   "1 unit = 39 ÷ 3 = 13",
+   "5 units = 65"
+  ],
+  "calculation": {
+   "op": "ratioMissing",
+   "a": 3,
+   "b": 5,
+   "known": 39
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-092",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "divide quantity in three-part ratio",
+  "objectiveRef": "PL-001 P5/P6 divide quantity in three-part ratio",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "Three classes collected 45 cans for recycling in the ratio 2:3:4. How many cans did the second class collect?",
+  "answer": 15,
+  "hint": "Add all three ratio terms first.",
+  "steps": [
+   "Total units = 2+3+4 = 9",
+   "1 unit = 45 ÷ 9 = 5",
+   "Second class = 3 × 5 = 15"
+  ],
+  "calculation": {
+   "op": "ratioShare",
+   "n": 45,
+   "a": 2,
+   "b": 3,
+   "c": 4
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-093",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "divide quantity in three-part ratio",
+  "objectiveRef": "PL-001 P5/P6 divide quantity in three-part ratio",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "Three classes collected 72 cans for recycling in the ratio 3:4:5. How many cans did the second class collect?",
+  "answer": 24,
+  "hint": "Add all three ratio terms first.",
+  "steps": [
+   "Total units = 3+4+5 = 12",
+   "1 unit = 72 ÷ 12 = 6",
+   "Second class = 4 × 6 = 24"
+  ],
+  "calculation": {
+   "op": "ratioShare",
+   "n": 72,
+   "a": 3,
+   "b": 4,
+   "c": 5
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-094",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "divide quantity in three-part ratio",
+  "objectiveRef": "PL-001 P5/P6 divide quantity in three-part ratio",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "Three classes collected 105 cans for recycling in the ratio 4:5:6. How many cans did the second class collect?",
+  "answer": 35,
+  "hint": "Add all three ratio terms first.",
+  "steps": [
+   "Total units = 4+5+6 = 15",
+   "1 unit = 105 ÷ 15 = 7",
+   "Second class = 5 × 7 = 35"
+  ],
+  "calculation": {
+   "op": "ratioShare",
+   "n": 105,
+   "a": 4,
+   "b": 5,
+   "c": 6
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-095",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "divide quantity in three-part ratio",
+  "objectiveRef": "PL-001 P5/P6 divide quantity in three-part ratio",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "Three classes collected 120 cans for recycling in the ratio 2:6:7. How many cans did the second class collect?",
+  "answer": 48,
+  "hint": "Add all three ratio terms first.",
+  "steps": [
+   "Total units = 2+6+7 = 15",
+   "1 unit = 120 ÷ 15 = 8",
+   "Second class = 6 × 8 = 48"
+  ],
+  "calculation": {
+   "op": "ratioShare",
+   "n": 120,
+   "a": 2,
+   "b": 6,
+   "c": 7
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-096",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "divide quantity in three-part ratio",
+  "objectiveRef": "PL-001 P5/P6 divide quantity in three-part ratio",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "Three classes collected 126 cans for recycling in the ratio 3:3:8. How many cans did the second class collect?",
+  "answer": 27,
+  "hint": "Add all three ratio terms first.",
+  "steps": [
+   "Total units = 3+3+8 = 14",
+   "1 unit = 126 ÷ 14 = 9",
+   "Second class = 3 × 9 = 27"
+  ],
+  "calculation": {
+   "op": "ratioShare",
+   "n": 126,
+   "a": 3,
+   "b": 3,
+   "c": 8
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-097",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "divide quantity in three-part ratio",
+  "objectiveRef": "PL-001 P5/P6 divide quantity in three-part ratio",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "Three classes collected 120 cans for recycling in the ratio 3:4:5. How many cans did the second class collect?",
+  "answer": 40,
+  "hint": "Share the total according to all three terms together.",
+  "steps": [
+   "Total units = 3 + 4 + 5 = 12",
+   "1 unit = 120 ÷ 12 = 10 cans",
+   "Second class = 4 × 10 = 40 cans"
+  ],
+  "calculation": {
+   "op": "ratioShare",
+   "n": 120,
+   "a": 3,
+   "b": 4,
+   "c": 5
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A2b revised; independent review pending",
+  "revision": "2",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-098",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "divide quantity in three-part ratio",
+  "objectiveRef": "PL-001 P5/P6 divide quantity in three-part ratio",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "Three classes collected 132 cans for recycling in the ratio 2:5:5. How many cans did the second class collect?",
+  "answer": 55,
+  "hint": "Add all three ratio terms first.",
+  "steps": [
+   "Total units = 2+5+5 = 12",
+   "1 unit = 132 ÷ 12 = 11",
+   "Second class = 5 × 11 = 55"
+  ],
+  "calculation": {
+   "op": "ratioShare",
+   "n": 132,
+   "a": 2,
+   "b": 5,
+   "c": 5
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-099",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "divide quantity in three-part ratio",
+  "objectiveRef": "PL-001 P5/P6 divide quantity in three-part ratio",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "A sum of 180 stickers is shared among three pupils in the ratio 2:5:3. How many stickers does the second pupil receive?",
+  "answer": 90,
+  "hint": "What fraction of the whole share belongs to the second pupil?",
+  "steps": [
+   "Total units = 2 + 5 + 3 = 10",
+   "Second pupil's share = 5/10 of 180 = 90 stickers"
+  ],
+  "calculation": {
+   "op": "ratioShare",
+   "n": 180,
+   "a": 2,
+   "b": 5,
+   "c": 3
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A2b revised; independent review pending",
+  "revision": "2",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-100",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "divide quantity in three-part ratio",
+  "objectiveRef": "PL-001 P5/P6 divide quantity in three-part ratio",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "Three classes collected 182 cans for recycling in the ratio 4:3:7. How many cans did the second class collect?",
+  "answer": 39,
+  "hint": "Add all three ratio terms first.",
+  "steps": [
+   "Total units = 4+3+7 = 14",
+   "1 unit = 182 ÷ 14 = 13",
+   "Second class = 3 × 13 = 39"
+  ],
+  "calculation": {
+   "op": "ratioShare",
+   "n": 182,
+   "a": 4,
+   "b": 3,
+   "c": 7
+  },
+  "provenance": "Original Pocket LaoShi draft; independent review pending",
+  "revision": "1",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-101",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "divide quantity in three-part ratio",
+  "objectiveRef": "PL-001 P5/P6 divide quantity in three-part ratio",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO2",
+  "difficulty": "intermediate",
+  "stem": "Three teams scored 196 points in total. Their scores were in the ratio 3:5:6. How many points did the second team score?",
+  "answer": 70,
+  "hint": "Find the value of one part of the total score.",
+  "steps": [
+   "Total units = 3 + 5 + 6 = 14",
+   "1 unit = 196 ÷ 14 = 14 points",
+   "Second team = 5 × 14 = 70 points"
+  ],
+  "calculation": {
+   "op": "ratioShare",
+   "n": 196,
+   "a": 3,
+   "b": 5,
+   "c": 6
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A2b revised; independent review pending",
+  "revision": "2",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-102",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "unchanged difference after equal addition",
+  "objectiveRef": "PL-001 P5/P6 unchanged difference after equal addition",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "Mei and Ravi originally had stickers in the ratio 1:3. After each received 5 more stickers, Ravi had 16 more stickers than Mei. How many stickers did they have altogether then?",
+  "answer": 42,
+  "hint": "Compare the gap between the two amounts before and after the equal additions.",
+  "steps": [
+   "The difference is unchanged because both quantities increased by 5.",
+   "2 units = 16, so 1 unit = 8.",
+   "Original combined amount = (1 + 3) × 8 = 32.",
+   "New combined amount = 32 + 5 + 5 = 42 stickers."
+  ],
+  "calculation": {
+   "op": "ratioAdd",
+   "a": 1,
+   "b": 3,
+   "delta": 16,
+   "k": 5,
+   "differenceAfter": true
+  },
+  "diagram": {
+   "kind": "ratioBars",
+   "labels": [
+    "Mei",
+    "Ravi"
+   ],
+   "units": [
+    1,
+    3
+   ],
+   "alt": "Before the equal additions, Mei and Ravi had 1 and 3 equal ratio units respectively."
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A2a/A2b revised; independent review pending",
+  "revision": "3",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-103",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "unchanged difference after equal addition",
+  "objectiveRef": "PL-001 P5/P6 unchanged difference after equal addition",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "Aisha and Ben had marbles in the ratio 2:5 at first. Both were given 4 extra marbles. Ben then had 21 more marbles than Aisha. How many marbles did they have in total after the gifts?",
+  "answer": 57,
+  "hint": "What happens to the difference when both sides grow by the same amount?",
+  "steps": [
+   "The difference is unchanged because both quantities increased by 4.",
+   "3 units = 21, so 1 unit = 7.",
+   "Original combined amount = (2 + 5) × 7 = 49.",
+   "New combined amount = 49 + 4 + 4 = 57 marbles."
+  ],
+  "calculation": {
+   "op": "ratioAdd",
+   "a": 2,
+   "b": 5,
+   "delta": 21,
+   "k": 4,
+   "differenceAfter": true
+  },
+  "diagram": {
+   "kind": "ratioBars",
+   "labels": [
+    "Aisha",
+    "Ben"
+   ],
+   "units": [
+    2,
+    5
+   ],
+   "alt": "Before the equal additions, Aisha and Ben had 2 and 5 equal ratio units respectively."
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A2a/A2b revised; independent review pending",
+  "revision": "3",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-104",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "unchanged difference after equal addition",
+  "objectiveRef": "PL-001 P5/P6 unchanged difference after equal addition",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "After Liam and Siti each bought 9 beads, Siti had 24 more beads than Liam. Before the purchase, their numbers of beads were in the ratio 3:7. Find their combined number of beads after the purchase.",
+  "answer": 78,
+  "hint": "Use the final gap to work back to the size of one original part.",
+  "steps": [
+   "The difference is unchanged because both quantities increased by 9.",
+   "4 units = 24, so 1 unit = 6.",
+   "Original combined amount = (3 + 7) × 6 = 60.",
+   "New combined amount = 60 + 9 + 9 = 78 beads."
+  ],
+  "calculation": {
+   "op": "ratioAdd",
+   "a": 3,
+   "b": 7,
+   "delta": 24,
+   "k": 9,
+   "differenceAfter": true
+  },
+  "diagram": {
+   "kind": "ratioBars",
+   "labels": [
+    "Liam",
+    "Siti"
+   ],
+   "units": [
+    3,
+    7
+   ],
+   "alt": "Before the equal additions, Liam and Siti had 3 and 7 equal ratio units respectively."
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A2a/A2b revised; independent review pending",
+  "revision": "3",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-105",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "unchanged difference after equal addition",
+  "objectiveRef": "PL-001 P5/P6 unchanged difference after equal addition",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "The numbers of pencils in Box A and Box B were originally in the ratio 2:3. Eight pencils were added to each box. Box B then contained 11 more pencils than Box A. How many pencils were in the two boxes after the addition?",
+  "answer": 71,
+  "hint": "Track how each box changes, then compare the two boxes.",
+  "steps": [
+   "The difference is unchanged because both quantities increased by 8.",
+   "1 unit = 11.",
+   "Original combined amount = (2 + 3) × 11 = 55.",
+   "New combined amount = 55 + 8 + 8 = 71 pencils."
+  ],
+  "calculation": {
+   "op": "ratioAdd",
+   "a": 2,
+   "b": 3,
+   "delta": 11,
+   "k": 8,
+   "differenceAfter": true
+  },
+  "diagram": {
+   "kind": "ratioBars",
+   "labels": [
+    "Box A",
+    "Box B"
+   ],
+   "units": [
+    2,
+    3
+   ],
+   "alt": "Before the equal additions, Box A and Box B had 2 and 3 equal ratio units respectively."
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A3 revised; independent review pending",
+  "revision": "4",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-106",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "unchanged difference after equal addition",
+  "objectiveRef": "PL-001 P5/P6 unchanged difference after equal addition",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "Class A and Class B each received 6 donated books. Afterwards Class B had 18 more books than Class A. Their original numbers of books were in the ratio 3:5. How many books did both classes have altogether after the donation?",
+  "answer": 84,
+  "hint": "The additions are equal — what does that tell you about the gap?",
+  "steps": [
+   "The difference is unchanged because both quantities increased by 6.",
+   "2 units = 18, so 1 unit = 9.",
+   "Original combined amount = (3 + 5) × 9 = 72.",
+   "New combined amount = 72 + 6 + 6 = 84 books."
+  ],
+  "calculation": {
+   "op": "ratioAdd",
+   "a": 3,
+   "b": 5,
+   "delta": 18,
+   "k": 6,
+   "differenceAfter": true
+  },
+  "diagram": {
+   "kind": "ratioBars",
+   "labels": [
+    "Class A",
+    "Class B"
+   ],
+   "units": [
+    3,
+    5
+   ],
+   "alt": "Before the equal additions, Class A and Class B had 3 and 5 equal ratio units respectively."
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A2a/A2b revised; independent review pending",
+  "revision": "3",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-107",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "unchanged difference after equal addition",
+  "objectiveRef": "PL-001 P5/P6 unchanged difference after equal addition",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "Jia and Noah originally had cards in the ratio 4:7. A friend gave each of them 3 cards. Noah's collection was then larger by 15 cards. How many cards did they have altogether after receiving the cards?",
+  "answer": 61,
+  "hint": "Relate the final difference to the original ratio parts.",
+  "steps": [
+   "The difference is unchanged because both quantities increased by 3.",
+   "3 units = 15, so 1 unit = 5.",
+   "Original combined amount = (4 + 7) × 5 = 55.",
+   "New combined amount = 55 + 3 + 3 = 61 cards."
+  ],
+  "calculation": {
+   "op": "ratioAdd",
+   "a": 4,
+   "b": 7,
+   "delta": 15,
+   "k": 3,
+   "differenceAfter": true
+  },
+  "diagram": {
+   "kind": "ratioBars",
+   "labels": [
+    "Jia",
+    "Noah"
+   ],
+   "units": [
+    4,
+    7
+   ],
+   "alt": "Before the equal additions, Jia and Noah had 4 and 7 equal ratio units respectively."
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A2a/A2b revised; independent review pending",
+  "revision": "3",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-108",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "unchanged difference after equal addition",
+  "objectiveRef": "PL-001 P5/P6 unchanged difference after equal addition",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "Basket A and Basket B initially contained oranges in the ratio 3:8. Seven oranges were placed in each basket. Basket B then contained 20 more oranges than Basket A. Find the total number of oranges in both baskets now.",
+  "answer": 58,
+  "hint": "Think about the difference, not just the two separate totals.",
+  "steps": [
+   "The difference is unchanged because both quantities increased by 7.",
+   "5 units = 20, so 1 unit = 4.",
+   "Original combined amount = (3 + 8) × 4 = 44.",
+   "New combined amount = 44 + 7 + 7 = 58 oranges."
+  ],
+  "calculation": {
+   "op": "ratioAdd",
+   "a": 3,
+   "b": 8,
+   "delta": 20,
+   "k": 7,
+   "differenceAfter": true
+  },
+  "diagram": {
+   "kind": "ratioBars",
+   "labels": [
+    "Basket A",
+    "Basket B"
+   ],
+   "units": [
+    3,
+    8
+   ],
+   "alt": "Before the equal additions, Basket A and Basket B had 3 and 8 equal ratio units respectively."
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A2a/A2b revised; independent review pending",
+  "revision": "3",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-109",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "unchanged difference after equal addition",
+  "objectiveRef": "PL-001 P5/P6 unchanged difference after equal addition",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "Team A and Team B had scores in the ratio 4:9 before a bonus round. Each team earned 5 bonus points. After the bonus, Team B led by 15 points. What was their combined score after the bonus?",
+  "answer": 49,
+  "hint": "Compare the quantities before and after; which quantity is easiest to use?",
+  "steps": [
+   "The difference is unchanged because both quantities increased by 5.",
+   "5 units = 15, so 1 unit = 3.",
+   "Original combined amount = (4 + 9) × 3 = 39.",
+   "New combined amount = 39 + 5 + 5 = 49 points."
+  ],
+  "calculation": {
+   "op": "ratioAdd",
+   "a": 4,
+   "b": 9,
+   "delta": 15,
+   "k": 5,
+   "differenceAfter": true
+  },
+  "diagram": {
+   "kind": "ratioBars",
+   "labels": [
+    "Team A",
+    "Team B"
+   ],
+   "units": [
+    4,
+    9
+   ],
+   "alt": "Before the equal additions, Team A and Team B had 4 and 9 equal ratio units respectively."
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A2a/A2b revised; independent review pending",
+  "revision": "3",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-110",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "unchanged difference after equal addition",
+  "objectiveRef": "PL-001 P5/P6 unchanged difference after equal addition",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "Tray A and Tray B originally held muffins in the ratio 5:8. Four muffins were added to each tray. Tray B then held 18 more muffins than Tray A. How many muffins were on the two trays altogether then?",
+  "answer": 86,
+  "hint": "Equal additions affect both amounts — examine their difference.",
+  "steps": [
+   "The difference is unchanged because both quantities increased by 4.",
+   "3 units = 18, so 1 unit = 6.",
+   "Original combined amount = (5 + 8) × 6 = 78.",
+   "New combined amount = 78 + 4 + 4 = 86 muffins."
+  ],
+  "calculation": {
+   "op": "ratioAdd",
+   "a": 5,
+   "b": 8,
+   "delta": 18,
+   "k": 4,
+   "differenceAfter": true
+  },
+  "diagram": {
+   "kind": "ratioBars",
+   "labels": [
+    "Tray A",
+    "Tray B"
+   ],
+   "units": [
+    5,
+    8
+   ],
+   "alt": "Before the equal additions, Tray A and Tray B had 5 and 8 equal ratio units respectively."
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A2a/A2b revised; independent review pending",
+  "revision": "3",
+  "qaStatus": "draft"
+ },
+ {
+  "id": "sg-p6-fpr-111",
+  "edition": "sg",
+  "locale": "en-SG",
+  "grade": 6,
+  "subject": "Mathematics",
+  "curriculumVersion": "2021-primary-cohort",
+  "strand": "numberAlgebra",
+  "topic": "Ratio",
+  "subskill": "unchanged difference after equal addition",
+  "objectiveRef": "PL-001 P5/P6 unchanged difference after equal addition",
+  "track": "Standard",
+  "paperEligibility": [
+   "p1",
+   "p2"
+  ],
+  "calculatorPolicy": "not required",
+  "format": "numeric",
+  "marks": 2,
+  "ao": "AO3",
+  "difficulty": "advanced",
+  "stem": "Farah and Daniel each received 6 extra tokens. Daniel then had 20 more tokens than Farah. Before receiving the extra tokens, their numbers of tokens were in the ratio 5:9. How many tokens did they have altogether afterwards?",
+  "answer": 82,
+  "hint": "Work from the final gap back to one original ratio unit.",
+  "steps": [
+   "The difference is unchanged because both quantities increased by 6.",
+   "4 units = 20, so 1 unit = 5.",
+   "Original combined amount = (5 + 9) × 5 = 70.",
+   "New combined amount = 70 + 6 + 6 = 82 tokens."
+  ],
+  "calculation": {
+   "op": "ratioAdd",
+   "a": 5,
+   "b": 9,
+   "delta": 20,
+   "k": 6,
+   "differenceAfter": true
+  },
+  "diagram": {
+   "kind": "ratioBars",
+   "labels": [
+    "Farah",
+    "Daniel"
+   ],
+   "units": [
+    5,
+    9
+   ],
+   "alt": "Before the equal additions, Farah and Daniel had 5 and 9 equal ratio units respectively."
+  },
+  "provenance": "Original Pocket LaoShi draft; PL-027 A2a/A2b revised; independent review pending",
+  "revision": "3",
+  "qaStatus": "draft"
+ }
+]
