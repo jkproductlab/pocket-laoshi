@@ -3914,21 +3914,22 @@
     "marks": 2,
     "ao": "AO3",
     "difficulty": "advanced",
-    "stem": "Mei and Ravi have stickers in the ratio 2:4. Ravi has 16 more stickers than Mei. Each receives 3 additional stickers. How many stickers do they have altogether now?",
-    "answer": 54,
-    "hint": "Use the difference in ratio units to find the original amounts.",
+    "stem": "Mei and Ravi originally had stickers in the ratio 1:3. After each received 5 more stickers, Ravi had 16 more stickers than Mei. How many stickers did they have altogether then?",
+    "answer": 42,
+    "hint": "When the same amount is added to both quantities, their difference stays the same. Use the difference to find one original ratio unit.",
     "steps": [
-      "Difference = 2 units = 16",
-      "1 unit = 8",
-      "Original total = 6 × 8 = 48",
-      "New total = 48 + 3 + 3 = 54"
+      "The difference is unchanged because both quantities increased by 5.",
+      "2 units = 16, so 1 unit = 8.",
+      "Original combined amount = (1 + 3) × 8 = 32.",
+      "New combined amount = 32 + 5 + 5 = 42 stickers."
     ],
     "calculation": {
       "op": "ratioAdd",
-      "a": 2,
-      "b": 4,
+      "a": 1,
+      "b": 3,
       "delta": 16,
-      "k": 3
+      "k": 5,
+      "differenceAfter": true
     },
     "diagram": {
       "kind": "ratioBars",
@@ -3937,13 +3938,13 @@
         "Ravi"
       ],
       "units": [
-        2,
-        4
+        1,
+        3
       ],
-      "alt": "Mei has 2 equal units and Ravi has 4 equal units before receiving more stickers."
+      "alt": "Before the equal additions, Mei and Ravi had 1 and 3 equal ratio units respectively."
     },
-    "provenance": "Original Pocket LaoShi draft; independent review pending",
-    "revision": "1",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2a revised; independent review pending",
+    "revision": "2",
     "qaStatus": "draft"
   },
   {
@@ -3967,36 +3968,37 @@
     "marks": 2,
     "ao": "AO3",
     "difficulty": "advanced",
-    "stem": "Mei and Ravi have stickers in the ratio 3:6. Ravi has 27 more stickers than Mei. Each receives 4 additional stickers. How many stickers do they have altogether now?",
-    "answer": 89,
-    "hint": "Use the difference in ratio units to find the original amounts.",
+    "stem": "Aisha and Ben had marbles in the ratio 2:5 at first. Both were given 4 extra marbles. Ben then had 21 more marbles than Aisha. How many marbles did they have in total after the gifts?",
+    "answer": 57,
+    "hint": "When the same amount is added to both quantities, their difference stays the same. Use the difference to find one original ratio unit.",
     "steps": [
-      "Difference = 3 units = 27",
-      "1 unit = 9",
-      "Original total = 9 × 9 = 81",
-      "New total = 81 + 4 + 4 = 89"
+      "The difference is unchanged because both quantities increased by 4.",
+      "3 units = 21, so 1 unit = 7.",
+      "Original combined amount = (2 + 5) × 7 = 49.",
+      "New combined amount = 49 + 4 + 4 = 57 marbles."
     ],
     "calculation": {
       "op": "ratioAdd",
-      "a": 3,
-      "b": 6,
-      "delta": 27,
-      "k": 4
+      "a": 2,
+      "b": 5,
+      "delta": 21,
+      "k": 4,
+      "differenceAfter": true
     },
     "diagram": {
       "kind": "ratioBars",
       "labels": [
-        "Mei",
-        "Ravi"
+        "Aisha",
+        "Ben"
       ],
       "units": [
-        3,
-        6
+        2,
+        5
       ],
-      "alt": "Mei has 3 equal units and Ravi has 6 equal units before receiving more stickers."
+      "alt": "Before the equal additions, Aisha and Ben had 2 and 5 equal ratio units respectively."
     },
-    "provenance": "Original Pocket LaoShi draft; independent review pending",
-    "revision": "1",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2a revised; independent review pending",
+    "revision": "2",
     "qaStatus": "draft"
   },
   {
@@ -4020,36 +4022,37 @@
     "marks": 2,
     "ao": "AO3",
     "difficulty": "advanced",
-    "stem": "Mei and Ravi have stickers in the ratio 4:6. Ravi has 20 more stickers than Mei. Each receives 5 additional stickers. How many stickers do they have altogether now?",
-    "answer": 110,
-    "hint": "Use the difference in ratio units to find the original amounts.",
+    "stem": "After Liam and Siti each bought 9 beads, Siti had 24 more beads than Liam. Before the purchase, their numbers of beads were in the ratio 3:7. Find their combined number of beads after the purchase.",
+    "answer": 78,
+    "hint": "When the same amount is added to both quantities, their difference stays the same. Use the difference to find one original ratio unit.",
     "steps": [
-      "Difference = 2 units = 20",
-      "1 unit = 10",
-      "Original total = 10 × 10 = 100",
-      "New total = 100 + 5 + 5 = 110"
+      "The difference is unchanged because both quantities increased by 9.",
+      "4 units = 24, so 1 unit = 6.",
+      "Original combined amount = (3 + 7) × 6 = 60.",
+      "New combined amount = 60 + 9 + 9 = 78 beads."
     ],
     "calculation": {
       "op": "ratioAdd",
-      "a": 4,
-      "b": 6,
-      "delta": 20,
-      "k": 5
+      "a": 3,
+      "b": 7,
+      "delta": 24,
+      "k": 9,
+      "differenceAfter": true
     },
     "diagram": {
       "kind": "ratioBars",
       "labels": [
-        "Mei",
-        "Ravi"
+        "Liam",
+        "Siti"
       ],
       "units": [
-        4,
-        6
+        3,
+        7
       ],
-      "alt": "Mei has 4 equal units and Ravi has 6 equal units before receiving more stickers."
+      "alt": "Before the equal additions, Liam and Siti had 3 and 7 equal ratio units respectively."
     },
-    "provenance": "Original Pocket LaoShi draft; independent review pending",
-    "revision": "1",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2a revised; independent review pending",
+    "revision": "2",
     "qaStatus": "draft"
   },
   {
@@ -4073,36 +4076,37 @@
     "marks": 2,
     "ao": "AO3",
     "difficulty": "advanced",
-    "stem": "Mei and Ravi have stickers in the ratio 2:5. Ravi has 33 more stickers than Mei. Each receives 6 additional stickers. How many stickers do they have altogether now?",
-    "answer": 89,
-    "hint": "Use the difference in ratio units to find the original amounts.",
+    "stem": "The numbers of pencils in Box A and Box B were originally in the ratio 2:3. Eight pencils were added to each box. Box B then contained 11 more pencils than Box A. How many pencils were in the two boxes after the addition?",
+    "answer": 71,
+    "hint": "When the same amount is added to both quantities, their difference stays the same. Use the difference to find one original ratio unit.",
     "steps": [
-      "Difference = 3 units = 33",
-      "1 unit = 11",
-      "Original total = 7 × 11 = 77",
-      "New total = 77 + 6 + 6 = 89"
+      "The difference is unchanged because both quantities increased by 8.",
+      "1 units = 11, so 1 unit = 11.",
+      "Original combined amount = (2 + 3) × 11 = 55.",
+      "New combined amount = 55 + 8 + 8 = 71 pencils."
     ],
     "calculation": {
       "op": "ratioAdd",
       "a": 2,
-      "b": 5,
-      "delta": 33,
-      "k": 6
+      "b": 3,
+      "delta": 11,
+      "k": 8,
+      "differenceAfter": true
     },
     "diagram": {
       "kind": "ratioBars",
       "labels": [
-        "Mei",
-        "Ravi"
+        "Box A",
+        "Box B"
       ],
       "units": [
         2,
-        5
+        3
       ],
-      "alt": "Mei has 2 equal units and Ravi has 5 equal units before receiving more stickers."
+      "alt": "Before the equal additions, Box A and Box B had 2 and 3 equal ratio units respectively."
     },
-    "provenance": "Original Pocket LaoShi draft; independent review pending",
-    "revision": "1",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2a revised; independent review pending",
+    "revision": "2",
     "qaStatus": "draft"
   },
   {
@@ -4126,36 +4130,37 @@
     "marks": 2,
     "ao": "AO3",
     "difficulty": "advanced",
-    "stem": "Mei and Ravi have stickers in the ratio 3:5. Ravi has 24 more stickers than Mei. Each receives 7 additional stickers. How many stickers do they have altogether now?",
-    "answer": 110,
-    "hint": "Use the difference in ratio units to find the original amounts.",
+    "stem": "Class A and Class B each received 6 donated books. Afterwards Class B had 18 more books than Class A. Their original numbers of books were in the ratio 3:5. How many books did both classes have altogether after the donation?",
+    "answer": 84,
+    "hint": "When the same amount is added to both quantities, their difference stays the same. Use the difference to find one original ratio unit.",
     "steps": [
-      "Difference = 2 units = 24",
-      "1 unit = 12",
-      "Original total = 8 × 12 = 96",
-      "New total = 96 + 7 + 7 = 110"
+      "The difference is unchanged because both quantities increased by 6.",
+      "2 units = 18, so 1 unit = 9.",
+      "Original combined amount = (3 + 5) × 9 = 72.",
+      "New combined amount = 72 + 6 + 6 = 84 books."
     ],
     "calculation": {
       "op": "ratioAdd",
       "a": 3,
       "b": 5,
-      "delta": 24,
-      "k": 7
+      "delta": 18,
+      "k": 6,
+      "differenceAfter": true
     },
     "diagram": {
       "kind": "ratioBars",
       "labels": [
-        "Mei",
-        "Ravi"
+        "Class A",
+        "Class B"
       ],
       "units": [
         3,
         5
       ],
-      "alt": "Mei has 3 equal units and Ravi has 5 equal units before receiving more stickers."
+      "alt": "Before the equal additions, Class A and Class B had 3 and 5 equal ratio units respectively."
     },
-    "provenance": "Original Pocket LaoShi draft; independent review pending",
-    "revision": "1",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2a revised; independent review pending",
+    "revision": "2",
     "qaStatus": "draft"
   },
   {
@@ -4179,36 +4184,37 @@
     "marks": 2,
     "ao": "AO3",
     "difficulty": "advanced",
-    "stem": "Mei and Ravi have stickers in the ratio 4:7. Ravi has 39 more stickers than Mei. Each receives 8 additional stickers. How many stickers do they have altogether now?",
-    "answer": 159,
-    "hint": "Use the difference in ratio units to find the original amounts.",
+    "stem": "Jia and Noah originally had cards in the ratio 4:7. A friend gave each of them 3 cards. Noah's collection was then larger by 15 cards. How many cards did they have altogether after receiving the cards?",
+    "answer": 61,
+    "hint": "When the same amount is added to both quantities, their difference stays the same. Use the difference to find one original ratio unit.",
     "steps": [
-      "Difference = 3 units = 39",
-      "1 unit = 13",
-      "Original total = 11 × 13 = 143",
-      "New total = 143 + 8 + 8 = 159"
+      "The difference is unchanged because both quantities increased by 3.",
+      "3 units = 15, so 1 unit = 5.",
+      "Original combined amount = (4 + 7) × 5 = 55.",
+      "New combined amount = 55 + 3 + 3 = 61 cards."
     ],
     "calculation": {
       "op": "ratioAdd",
       "a": 4,
       "b": 7,
-      "delta": 39,
-      "k": 8
+      "delta": 15,
+      "k": 3,
+      "differenceAfter": true
     },
     "diagram": {
       "kind": "ratioBars",
       "labels": [
-        "Mei",
-        "Ravi"
+        "Jia",
+        "Noah"
       ],
       "units": [
         4,
         7
       ],
-      "alt": "Mei has 4 equal units and Ravi has 7 equal units before receiving more stickers."
+      "alt": "Before the equal additions, Jia and Noah had 4 and 7 equal ratio units respectively."
     },
-    "provenance": "Original Pocket LaoShi draft; independent review pending",
-    "revision": "1",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2a revised; independent review pending",
+    "revision": "2",
     "qaStatus": "draft"
   },
   {
@@ -4232,36 +4238,37 @@
     "marks": 2,
     "ao": "AO3",
     "difficulty": "advanced",
-    "stem": "Mei and Ravi have stickers in the ratio 2:4. Ravi has 28 more stickers than Mei. Each receives 9 additional stickers. How many stickers do they have altogether now?",
-    "answer": 102,
-    "hint": "Use the difference in ratio units to find the original amounts.",
+    "stem": "Basket A and Basket B initially contained oranges in the ratio 3:8. Seven oranges were placed in each basket. Basket B then contained 20 more oranges than Basket A. Find the total number of oranges in both baskets now.",
+    "answer": 58,
+    "hint": "When the same amount is added to both quantities, their difference stays the same. Use the difference to find one original ratio unit.",
     "steps": [
-      "Difference = 2 units = 28",
-      "1 unit = 14",
-      "Original total = 6 × 14 = 84",
-      "New total = 84 + 9 + 9 = 102"
+      "The difference is unchanged because both quantities increased by 7.",
+      "5 units = 20, so 1 unit = 4.",
+      "Original combined amount = (3 + 8) × 4 = 44.",
+      "New combined amount = 44 + 7 + 7 = 58 oranges."
     ],
     "calculation": {
       "op": "ratioAdd",
-      "a": 2,
-      "b": 4,
-      "delta": 28,
-      "k": 9
+      "a": 3,
+      "b": 8,
+      "delta": 20,
+      "k": 7,
+      "differenceAfter": true
     },
     "diagram": {
       "kind": "ratioBars",
       "labels": [
-        "Mei",
-        "Ravi"
+        "Basket A",
+        "Basket B"
       ],
       "units": [
-        2,
-        4
+        3,
+        8
       ],
-      "alt": "Mei has 2 equal units and Ravi has 4 equal units before receiving more stickers."
+      "alt": "Before the equal additions, Basket A and Basket B had 3 and 8 equal ratio units respectively."
     },
-    "provenance": "Original Pocket LaoShi draft; independent review pending",
-    "revision": "1",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2a revised; independent review pending",
+    "revision": "2",
     "qaStatus": "draft"
   },
   {
@@ -4285,36 +4292,37 @@
     "marks": 2,
     "ao": "AO3",
     "difficulty": "advanced",
-    "stem": "Mei and Ravi have stickers in the ratio 3:6. Ravi has 45 more stickers than Mei. Each receives 10 additional stickers. How many stickers do they have altogether now?",
-    "answer": 155,
-    "hint": "Use the difference in ratio units to find the original amounts.",
+    "stem": "Team A and Team B had scores in the ratio 4:9 before a bonus round. Each team earned 5 bonus points. After the bonus, Team B led by 15 points. What was their combined score after the bonus?",
+    "answer": 49,
+    "hint": "When the same amount is added to both quantities, their difference stays the same. Use the difference to find one original ratio unit.",
     "steps": [
-      "Difference = 3 units = 45",
-      "1 unit = 15",
-      "Original total = 9 × 15 = 135",
-      "New total = 135 + 10 + 10 = 155"
+      "The difference is unchanged because both quantities increased by 5.",
+      "5 units = 15, so 1 unit = 3.",
+      "Original combined amount = (4 + 9) × 3 = 39.",
+      "New combined amount = 39 + 5 + 5 = 49 points."
     ],
     "calculation": {
       "op": "ratioAdd",
-      "a": 3,
-      "b": 6,
-      "delta": 45,
-      "k": 10
+      "a": 4,
+      "b": 9,
+      "delta": 15,
+      "k": 5,
+      "differenceAfter": true
     },
     "diagram": {
       "kind": "ratioBars",
       "labels": [
-        "Mei",
-        "Ravi"
+        "Team A",
+        "Team B"
       ],
       "units": [
-        3,
-        6
+        4,
+        9
       ],
-      "alt": "Mei has 3 equal units and Ravi has 6 equal units before receiving more stickers."
+      "alt": "Before the equal additions, Team A and Team B had 4 and 9 equal ratio units respectively."
     },
-    "provenance": "Original Pocket LaoShi draft; independent review pending",
-    "revision": "1",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2a revised; independent review pending",
+    "revision": "2",
     "qaStatus": "draft"
   },
   {
@@ -4338,36 +4346,37 @@
     "marks": 2,
     "ao": "AO3",
     "difficulty": "advanced",
-    "stem": "Mei and Ravi have stickers in the ratio 4:6. Ravi has 32 more stickers than Mei. Each receives 11 additional stickers. How many stickers do they have altogether now?",
-    "answer": 182,
-    "hint": "Use the difference in ratio units to find the original amounts.",
+    "stem": "Tray A and Tray B originally held muffins in the ratio 5:8. Four muffins were added to each tray. Tray B then held 18 more muffins than Tray A. How many muffins were on the two trays altogether then?",
+    "answer": 86,
+    "hint": "When the same amount is added to both quantities, their difference stays the same. Use the difference to find one original ratio unit.",
     "steps": [
-      "Difference = 2 units = 32",
-      "1 unit = 16",
-      "Original total = 10 × 16 = 160",
-      "New total = 160 + 11 + 11 = 182"
+      "The difference is unchanged because both quantities increased by 4.",
+      "3 units = 18, so 1 unit = 6.",
+      "Original combined amount = (5 + 8) × 6 = 78.",
+      "New combined amount = 78 + 4 + 4 = 86 muffins."
     ],
     "calculation": {
       "op": "ratioAdd",
-      "a": 4,
-      "b": 6,
-      "delta": 32,
-      "k": 11
+      "a": 5,
+      "b": 8,
+      "delta": 18,
+      "k": 4,
+      "differenceAfter": true
     },
     "diagram": {
       "kind": "ratioBars",
       "labels": [
-        "Mei",
-        "Ravi"
+        "Tray A",
+        "Tray B"
       ],
       "units": [
-        4,
-        6
+        5,
+        8
       ],
-      "alt": "Mei has 4 equal units and Ravi has 6 equal units before receiving more stickers."
+      "alt": "Before the equal additions, Tray A and Tray B had 5 and 8 equal ratio units respectively."
     },
-    "provenance": "Original Pocket LaoShi draft; independent review pending",
-    "revision": "1",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2a revised; independent review pending",
+    "revision": "2",
     "qaStatus": "draft"
   },
   {
@@ -4391,36 +4400,37 @@
     "marks": 2,
     "ao": "AO3",
     "difficulty": "advanced",
-    "stem": "Mei and Ravi have stickers in the ratio 2:5. Ravi has 51 more stickers than Mei. Each receives 12 additional stickers. How many stickers do they have altogether now?",
-    "answer": 143,
-    "hint": "Use the difference in ratio units to find the original amounts.",
+    "stem": "Farah and Daniel each received 6 extra tokens. Daniel then had 20 more tokens than Farah. Before receiving the extra tokens, their numbers of tokens were in the ratio 5:9. How many tokens did they have altogether afterwards?",
+    "answer": 82,
+    "hint": "When the same amount is added to both quantities, their difference stays the same. Use the difference to find one original ratio unit.",
     "steps": [
-      "Difference = 3 units = 51",
-      "1 unit = 17",
-      "Original total = 7 × 17 = 119",
-      "New total = 119 + 12 + 12 = 143"
+      "The difference is unchanged because both quantities increased by 6.",
+      "4 units = 20, so 1 unit = 5.",
+      "Original combined amount = (5 + 9) × 5 = 70.",
+      "New combined amount = 70 + 6 + 6 = 82 tokens."
     ],
     "calculation": {
       "op": "ratioAdd",
-      "a": 2,
-      "b": 5,
-      "delta": 51,
-      "k": 12
+      "a": 5,
+      "b": 9,
+      "delta": 20,
+      "k": 6,
+      "differenceAfter": true
     },
     "diagram": {
       "kind": "ratioBars",
       "labels": [
-        "Mei",
-        "Ravi"
+        "Farah",
+        "Daniel"
       ],
       "units": [
-        2,
-        5
+        5,
+        9
       ],
-      "alt": "Mei has 2 equal units and Ravi has 5 equal units before receiving more stickers."
+      "alt": "Before the equal additions, Farah and Daniel had 5 and 9 equal ratio units respectively."
     },
-    "provenance": "Original Pocket LaoShi draft; independent review pending",
-    "revision": "1",
+    "provenance": "Original Pocket LaoShi draft; PL-027 A2a revised; independent review pending",
+    "revision": "2",
     "qaStatus": "draft"
   }
 ]
