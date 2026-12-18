@@ -1,0 +1,32 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {makeStructured,makeMCQ,reviewStructured} from '../shared/sg-formats.mjs';
+import {validateBank,markObjective} from '../shared/engine.mjs';
+const bank=JSON.parse(readFileSync(new URL('../sg/drafts/fractions-percentage-ratio.json',import.meta.url)));
+const gcd=(a,b)=>b?gcd(b,a%b):a;
+assert.deepEqual(validateBank(bank,'sg'),[]);
+const ratios=new Set(),keys=new Set();
+for(let i=102;i<=111;i++){
+ const q=bank.find(q=>q.id==='sg-p6-fpr-'+i);
+ const {a,b,delta,k,differenceAfter}=q.calculation;
+ assert.ok(differenceAfter && b>a && gcd(a,b)===1);
+ assert.ok(delta%(b-a)===0 && k>0);
+ ratios.add(a+':'+b);
+ const unit=delta/(b-a),first=a*unit+k,second=b*unit+k;
+ assert.equal(second-first,delta);
+ assert.equal(first+second,q.answer);
+ keys.add(q.answer);
+ assert.equal(q.revision,'2');assert.equal(q.qaStatus,'draft');
+ assert.deepEqual(q.diagram.units,[a,b]);
+ assert.equal(markObjective(q,String(q.answer)).earned,2);
+ assert.equal(makeMCQ(q),null);
+ const s=makeStructured(q);
+ assert.deepEqual(validateBank([s],'sg'),[]);
+ assert.equal(s.answer,q.answer);assert.equal(s.marks,4);assert.equal(s.rubric.length,4);
+ assert.match(s.rubric[0].criterion,/unchanged difference/);
+ assert.equal(s.rubric[3].criterion,'Correct final combined amount: '+q.answer);
+ assert.equal(reviewStructured(s,['r4']),1);
+ assert.equal(reviewStructured(s,['r1','r2','r3','r4']),4);
+}
+assert.equal(ratios.size,10);
+console.log('PASS 10 ratio invariant numeric items and 10 structured variants; '+keys.size+' distinct answers');
