@@ -41,3 +41,31 @@ export function commitMark(storage,journalKey,allowed,entries){
  }catch{return {accepted:false,complete:false}}
  return {accepted:true,complete:replayMark(storage,journalKey,allowed)};
 }
+
+// A page-lifetime exclusive writer lock. Same edition/path also covers NT.
+// Unsupported browsers retain single-tab operation with explicit limitations.
+export async function acquirePracticeWriter(locks,key){
+ if(!locks?.request)return {status:'unsupported'};
+ return new Promise(resolve=>{
+  try{Promise.resolve(locks.request(key,{mode:'exclusive',ifAvailable:true},lock=>{
+   if(!lock){resolve({status:'busy'});return}
+   return new Promise(release=>resolve({status:'acquired',release}));
+  })).catch(()=>resolve({status:'unavailable'}))}catch{resolve({status:'unavailable'})}
+ });
+}
+export function readPracticeBaseline(storage,keys){return keys.map(key=>[key,storage.getItem(key)])}
+export function practiceBaselineMatches(storage,baseline){try{return baseline.every(([key,value])=>storage.getItem(key)===value)}catch{return false}}
+// Invalid journals are preserved verbatim in a bounded recovery slot. Never
+// overwrite an earlier quarantine, discard a valid pending journal, or clear on quota failure.
+export function recoverMarkJournal(storage,journalKey,allowed){
+ try{
+  const raw=storage.getItem(journalKey);if(raw===null)return 'clean';
+  let valid=false;try{const j=JSON.parse(raw);valid=j?.schema===1&&Array.isArray(j.entries)&&j.entries.length>0&&j.entries.length<=allowed.length&&j.entries.every(e=>Array.isArray(e)&&e.length===2&&allowed.includes(e[0])&&typeof e[1]==='string')&&new Set(j.entries.map(e=>e[0])).size===j.entries.length&&j.entries.every(e=>{try{const v=JSON.parse(e[1]);return v!==null&&typeof v==='object'&&!Array.isArray(v)}catch{return false}})}catch{}
+  if(valid)return replayMark(storage,journalKey,allowed)?'replayed':'blocked';
+  const quarantine=journalKey+'-quarantine';
+  const existing=storage.getItem(quarantine);if(existing!==null&&existing!==raw)return 'blocked';
+  if(existing===null)storage.setItem(quarantine,raw);
+  if(storage.getItem(quarantine)!==raw||storage.getItem(journalKey)!==raw)return 'blocked';
+  storage.removeItem(journalKey);return 'quarantined';
+ }catch{return 'blocked'}
+}
