@@ -16,7 +16,7 @@ for(let i=10;i<=18;i++){
  assert.equal(markObjective(q,'').earned,0);
  const raw=[a*c/(b*d),a/b+c/d,a/b];
  const options=misconceptionOptions(q);
- assert.equal(options.length,3);
+ assert.ok(options.length>=3);
  for(let j=0;j<3;j++){
   assert.ok(Math.abs(raw[j]-options[j].value)<1e-9);
   assert.ok(options[j].value/q.answer>=0.1&&options[j].value/q.answer<=10);

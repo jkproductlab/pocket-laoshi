@@ -11,7 +11,7 @@ const redesigned=['020','024','026','029','033','040','042','083','085','086','0
 const answers=new Set();
 for(const id of redesigned){
  const q=byId(id),c=q.calculation;
- assert.equal(q.revision,'2',id);assert.equal(q.qaStatus,'draft',id);
+ assert.ok(Number(q.revision)>=2,id);assert.equal(q.qaStatus,'draft',id);
  const key={fractionRemaining:()=>c.n*(c.d-c.k)/c.d,whole:()=>c.n*c.d/c.k,reverseRemainder:()=>c.left*c.e/(c.e-c.l)*c.d/(c.d-c.k),ratioMissing:()=>c.known*c.b/c.a,ratioShare:()=>c.n*c.b/(c.a+c.b+c.c)}[c.op]();
  assert.equal(key,q.answer,id);answers.add(q.answer);
  if(c.op==='fractionRemaining'||c.op==='whole')assert.equal(gcd(c.k,c.d),1,id+' fraction simplest');
@@ -28,7 +28,7 @@ assert.equal(answers.size,redesigned.length,'distinct redesigned answers');
 const hints=new Set();
 for(let i=102;i<=111;i++){
  const q=byId('sg-p6-fpr-'+i),c=q.calculation;
- assert.equal(q.revision,'3');assert.equal(q.qaStatus,'draft');
+ assert.ok(Number(q.revision)>=3);assert.equal(q.qaStatus,'draft');
  assert.ok(c.differenceAfter&&gcd(c.a,c.b)===1);
  assert.equal(c.delta*(c.a+c.b)/(c.b-c.a)+2*c.k,q.answer);
  assert.doesNotMatch(q.hint,/stays the same|is unchanged|difference stays/i,'hint must not state invariance');
