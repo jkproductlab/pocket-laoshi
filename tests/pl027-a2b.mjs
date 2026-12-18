@@ -20,7 +20,7 @@ for(const id of redesigned){
  if(c.op==='ratioShare')assert.equal(gcd(gcd(c.a,c.b),c.c),1,id+' ratio simplest');
  assert.equal(markObjective(q,String(q.answer)).earned,2,id);
  const mcq=makeMCQ(q,q.ao==='AO1'?1:2);
- if(q.ao==='AO3'){assert.equal(mcq,null,id);const s=makeStructured(q);assert.deepEqual(validateBank([s],'sg'),[],id);assert.equal(s.rubric.length,4,id);assert.equal(reviewStructured(s,['r4']),1,id)}
+ if(q.ao==='AO3'){assert.equal(mcq,null,id);const s=makeStructured(q);assert.deepEqual(validateBank([s],'sg'),[],id);assert.equal(s.rubric.length,4,id);assert.equal(reviewStructured(s,['r4'],{answer:String(s.answer)}),1,id)}
  else{assert.ok(mcq,id+' MCQ generated');assert.equal(new Set(mcq.options.map(o=>o.label)).size,4,id+' distinct options');assert.equal(mcq.numericAnswer,q.answer,id)}
 }
 assert.equal(answers.size,redesigned.length,'distinct redesigned answers');
@@ -36,7 +36,7 @@ for(let i=102;i<=111;i++){
  const s=makeStructured(q);
  assert.match(s.rubric[0].criterion,/unchanged difference/);
  assert.equal(s.rubric[3].criterion,'Correct final combined amount: '+q.answer);
- assert.equal(reviewStructured(s,['r4']),1);
+ assert.equal(reviewStructured(s,['r4'],{answer:String(s.answer)}),1);
 }
 assert.equal(hints.size,10,'varied hints');
 assert.doesNotMatch(byId('sg-p6-fpr-105').steps.join(' '),/1 units/);

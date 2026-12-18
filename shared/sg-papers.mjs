@@ -1,5 +1,6 @@
 import {paperSpecs,validatePaper} from './engine.mjs';
-import {formatVariants,reviewStructured} from './sg-formats.mjs';
+import {formatVariants,reviewStructured,structuredReviewEligibility,hasExamWorking,parseSGNumber} from './sg-formats.mjs';
+export {parseSGNumber};
 // Internal sampling blueprint, not an official SEAB topic weighting.
 const strands=['numberAlgebra','measurementGeometry','statistics'];
 const source=q=>q.sourceId??q.id;
@@ -10,6 +11,30 @@ const p1=[...pick(eligible(mcq.filter(q=>q.marks===1),'p1'),[5,4,1],used,rng),..
 const p2=[...pick(eligible(numeric,'p2'),[3,1,1],used,rng),...pick(eligible(structured,'p2'),[5,4,1],used,rng)];
 for(const [key,paper] of Object.entries({p1,p2})){const errors=validatePaper(paper,key);if(errors.length)throw Error(errors.join('; '))}
 return {p1,p2};}
-export function parseSGNumber(raw){if(typeof raw!=='string'&&typeof raw!=='number')return null;const s=String(raw).trim();if(!s)return null;const fraction=s.match(/^([+-]?\d+)\s*\/\s*(\d+)$/);const mixed=s.match(/^([+-]?\d+)\s+(\d+)\s*\/\s*(\d+)$/);let n;if(mixed){const w=Number(mixed[1]),a=Number(mixed[2]),b=Number(mixed[3]);if(!b||a>=b)return null;n=(mixed[1].startsWith('-')?-1:1)*(Math.abs(w)+a/b)}else if(fraction){if(Number(fraction[2])===0)return null;n=Number(fraction[1])/Number(fraction[2])}else{if(!/^[+-]?(?:(?:\d+|\d{1,3}(?:,\d{3})+)(?:\.\d+)?|\.\d+)$/.test(s))return null;n=Number(s.replaceAll(',',''))}return Number.isFinite(n)?n:null}
-export function scoreSGPaper(paper,responses={},reviews={}){let confirmed=0,pending=0;const detail=[];for(const q of paper){const r=responses[q.id]??{},answer=typeof r.answer==='string'||typeof r.answer==='number'?String(r.answer).trim():'',working=typeof r.working==='string'?r.working.trim():'';let earned=0,maxPending=0,state='blank';if(q.format==='mcq'){if(answer){earned=answer===q.answer?q.marks:0;state=earned?'correct':'incorrect'}}else if(q.format==='numeric'){const n=parseSGNumber(answer);if(n!==null&&Math.abs(n-q.answer)<=(q.tolerance??1e-9)){earned=q.marks;state='correct'}else if(working){if(Object.hasOwn(reviews,q.id)){const m=reviews[q.id];if(m!==0&&m!==1)throw Error('Invalid short-answer review');earned=m;state='reviewed'}else{maxPending=1;state='pending'}}else if(answer)state='incorrect'}else if(q.format==='structured'){if(answer||working){if(Object.hasOwn(reviews,q.id)){earned=reviewStructured(q,reviews[q.id]);state='reviewed'}else{maxPending=q.marks;state='pending'}}}else throw Error('Unsupported format');confirmed+=earned;pending+=maxPending;detail.push({id:q.id,sourceId:source(q),state,earned,maxPending,marks:q.marks})}return {confirmed,pending,total:paper.reduce((n,q)=>n+q.marks,0),detail}}
+export function scoreSGPaper(paper,responses={},reviews={}){
+ let confirmed=0,pending=0;const detail=[];
+ for(const q of paper){
+  const r=responses[q.id]??{},answer=typeof r.answer==='string'||typeof r.answer==='number'?String(r.answer).trim():'';
+  const working=hasExamWorking(r);let earned=0,maxPending=0,state='blank';
+  if(q.format==='mcq'){
+   if(answer){earned=answer===q.answer?q.marks:0;state=earned?'correct':'incorrect'}
+  }else if(q.format==='numeric'){
+   const n=parseSGNumber(answer);
+   if(n!==null&&Math.abs(n-q.answer)<=(q.tolerance??1e-9)){earned=q.marks;state='correct'}
+   else if(working){
+    if(Object.hasOwn(reviews,q.id)){const m=reviews[q.id];if(m!==0&&m!==1)throw Error('Invalid short-answer review');earned=m;state='reviewed'}
+    else{maxPending=1;state='pending'}
+   }else if(answer)state='incorrect';
+  }else if(q.format==='structured'){
+   const eligible=structuredReviewEligibility(q,r);
+   if(eligible.length){
+    if(Object.hasOwn(reviews,q.id)){earned=reviewStructured(q,reviews[q.id],r);state='reviewed'}
+    else{maxPending=eligible.length;state='pending'}
+   }else if(answer)state='incorrect';
+  }else throw Error('Unsupported format');
+  confirmed+=earned;pending+=maxPending;
+  detail.push({id:q.id,sourceId:source(q),state,earned,maxPending,marks:q.marks})
+ }
+ return {confirmed,pending,total:paper.reduce((n,q)=>n+q.marks,0),detail}
+}
 export function paperTiming(key,started,now=Date.now()){if(!paperSpecs[key]||!Number.isSafeInteger(started)||!Number.isFinite(now))throw Error('Invalid timing');const deadline=started+paperSpecs[key].minutes*60000;return {deadline,seconds:Math.max(0,Math.ceil((deadline-now)/1000)),expired:now>=deadline}}

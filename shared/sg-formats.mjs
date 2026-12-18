@@ -38,8 +38,8 @@ export function misconceptionOptions(q){
  pieDiff:()=>[[c.total*c.values[c.a]/100,'Give first share only'],[c.total*c.values[c.b]/100,'Give second share only'],[c.values[c.a]-c.values[c.b],'Give percentage point difference'],[c.total*(c.values[c.a]+c.values[c.b])/100,'Add both shares']]
  };
  if(!rules[c.op])return [];
- const seen=new Set([clean(n)]),out=[];const angle=['supplement','isosceles'].includes(c.op);const count=/how many/i.test(q.stem)&&!/how many (?:litres|millilitres|dollars|cents|kilograms|metres|centimetres|kilometres|square|degrees|percent|hours|minutes|seconds)/i.test(q.stem);const valid=x=>Number.isFinite(x)&&x>=0&&(!angle||(x>0&&x<180))&&(!count||Number.isInteger(x));
- for(const [value,reason] of rules[c.op]()){const x=clean(value);if(!valid(x)||seen.has(x))continue;seen.add(x);out.push({value:x,reason})}
+ const seen=new Set([clean(n)]),out=[];const angle=['supplement','isosceles'].includes(c.op);const count=(/\bfind (?:the )?(?:total )?number of\b/i.test(q.stem))||/how many/i.test(q.stem)&&!/how many (?:litres|millilitres|dollars|cents|kilograms|metres|centimetres|kilometres|square|degrees|percent|hours|minutes|seconds)/i.test(q.stem);const valid=x=>Number.isFinite(x)&&x>=0&&(!angle||(x>0&&x<180))&&(!count||Number.isInteger(x));
+ for(const [value,reason] of rules[c.op]()){const x=clean(value);if(!valid(x)||seen.has(x)|| (c.fractionOperands&&Math.abs(value-x)>1e-9))continue;seen.add(x);out.push({value:x,reason})}
  return out;
 }
 export function makeMCQ(q,marks=1){if(q.format!=='numeric'||!['AO1','AO2'].includes(q.ao)||![1,2].includes(marks))return null;const pool=misconceptionOptions(q);let h=0;for(const ch of q.id)h=(h*31+ch.charCodeAt(0))>>>0;const wantAbove=h%4;const above=pool.filter(d=>d.value>q.answer),below=pool.filter(d=>d.value<q.answer);const distractors=[...above.slice(0,wantAbove),...below.slice(0,3-Math.min(wantAbove,above.length)),...above.slice(wantAbove),...below.slice(3-Math.min(wantAbove,above.length))].slice(0,3);if(distractors.length!==3)return null;if(clean(q.answer)!==q.answer)return null;const rows=[{value:q.answer,reason:'Correct answer'},...distractors];let seed=2166136261;for(const ch of q.id)seed=Math.imul(seed^ch.charCodeAt(0),16777619)>>>0;const ordered=[...rows];for(let i=ordered.length-1;i>0;i--){seed=(Math.imul(seed,1664525)+1013904223)>>>0;const j=Math.floor(seed/4294967296*(i+1));[ordered[i],ordered[j]]=[ordered[j],ordered[i]]}const options=ordered.map((r,i)=>({id:'ABCD'[i],label:String(r.value),reason:r.reason}));return {...q,id:q.id+'-mcq',sourceId:q.id,format:'mcq',marks,answer:options[ordered.findIndex(r=>r.reason==='Correct answer')].id,numericAnswer:q.answer,options,paperEligibility:['p1'],qaStatus:'draft',provenance:q.provenance+'; generated misconception options, review pending'}}
@@ -68,6 +68,26 @@ const evidence={
 };
 const detail=evidence[c.op]();
 const rubric=criteria.map(([criterion,marks],i)=>({id:'r'+(i+1),criterion:detail[i],marks}));
-return {...q,id:q.id+'-structured',sourceId:q.id,format:'structured',marks:4,paperEligibility:['p2'],rubric,reviewGuidance:'Provisional only. Award one mark per distinct demonstrated mathematical achievement. Accept equivalent methods; allow consistent follow-through after an earlier arithmetic error for subsequent method achievements, but the final accuracy mark requires the correct answer. Do not award the same achievement twice. A correct final answer without evidence earns the final accuracy mark only.',qaStatus:'draft',provenance:q.provenance+'; provisional human marking only'};}
+return {...q,id:q.id+'-structured',sourceId:q.id,format:'structured',marks:4,paperEligibility:['p2'],rubric,reviewGuidance:'Provisional only. Award one mark per distinct demonstrated mathematical achievement. Accept equivalent methods; allow consistent follow-through after an earlier arithmetic error for subsequent method achievements, but the final accuracy mark requires the correct number or fraction in the answer field. Do not award the same achievement twice. A correct final answer without evidence earns the final accuracy mark only.',qaStatus:'draft',provenance:q.provenance+'; provisional human marking only'};}
 export function formatVariants(bank){return {mcq:bank.map(q=>makeMCQ(q,q.ao==='AO1'?1:2)).filter(Boolean),structured:bank.map(makeStructured).filter(Boolean)}}
-export function reviewStructured(q,selected){if(q.format!=='structured'||!Array.isArray(selected)||new Set(selected).size!==selected.length)throw Error('Invalid review');const map=new Map(q.rubric.map(r=>[r.id,r.marks]));if(selected.some(id=>!map.has(id)))throw Error('Unknown criterion');return selected.reduce((n,id)=>n+map.get(id),0)}
+export function parseSGNumber(raw){if(typeof raw!=='string'&&typeof raw!=='number')return null;const s=String(raw).trim();if(!s)return null;const fraction=s.match(/^([+-]?\d+)\s*\/\s*(\d+)$/);const mixed=s.match(/^([+-]?\d+)\s+(\d+)\s*\/\s*(\d+)$/);let n;if(mixed){const w=Number(mixed[1]),a=Number(mixed[2]),b=Number(mixed[3]);if(!b||a>=b)return null;n=(mixed[1].startsWith('-')?-1:1)*(Math.abs(w)+a/b)}else if(fraction){if(Number(fraction[2])===0)return null;n=Number(fraction[1])/Number(fraction[2])}else{if(!/^[+-]?(?:(?:\d+|\d{1,3}(?:,\d{3})+)(?:\.\d+)?|\.\d+)$/.test(s))return null;n=Number(s.replaceAll(',',''))}return Number.isFinite(n)?n:null}
+// Presence is not proof of mathematical correctness. A human must inspect the working.
+export function hasExamWorking(response={}){
+ return !!(typeof response?.working==='string'&&response.working.trim())||response?.ink===true;
+}
+export function hasExamResponse(response={}){
+ return !!(typeof response?.answer==='string'&&response.answer.trim())||hasExamWorking(response);
+}
+export function structuredReviewEligibility(q,response={}){
+ if(q.format!=='structured'||q.marks!==4||!Array.isArray(q.rubric)||q.rubric.length!==4||
+  q.rubric.some((r,i)=>r?.id!=='r'+(i+1)||r.marks!==1))throw Error('Invalid structured rubric');
+ const allowed=hasExamWorking(response)?['r1','r2','r3']:[];
+ const n=parseSGNumber(response?.answer);
+ if(n!==null&&Number.isFinite(q.answer)&&Math.abs(n-q.answer)<=(q.tolerance??1e-9))allowed.push('r4');
+ return allowed;
+}
+export function reviewStructured(q,selected,response={}){
+ const allowed=structuredReviewEligibility(q,response);
+ if(!Array.isArray(selected)||new Set(selected).size!==selected.length||selected.some(id=>!allowed.includes(id)))throw Error('Review criterion not eligible for the submitted answer and working');
+ return selected.length;
+}

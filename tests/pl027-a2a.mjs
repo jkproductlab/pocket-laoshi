@@ -25,8 +25,8 @@ for(let i=102;i<=111;i++){
  assert.equal(s.answer,q.answer);assert.equal(s.marks,4);assert.equal(s.rubric.length,4);
  assert.match(s.rubric[0].criterion,/unchanged difference/);
  assert.equal(s.rubric[3].criterion,'Correct final combined amount: '+q.answer);
- assert.equal(reviewStructured(s,['r4']),1);
- assert.equal(reviewStructured(s,['r1','r2','r3','r4']),4);
+ assert.equal(reviewStructured(s,['r4'],{answer:String(s.answer)}),1);
+ assert.equal(reviewStructured(s,['r1','r2','r3','r4'],{answer:String(s.answer),working:'method evidence'}),4);
 }
 assert.equal(ratios.size,10);
 console.log('PASS 10 ratio invariant numeric items and 10 structured variants; '+keys.size+' distinct answers');
