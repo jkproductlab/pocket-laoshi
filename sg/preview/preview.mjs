@@ -156,17 +156,18 @@ function reviewQuestion(q,p,article,inkVisible){
  const inputs=[],criteria=q.format==='structured'?q.rubric:[{id:'method',criterion:'Award 1 mark only if the submitted method is correct.',marks:1}];
  for(const c of criteria){
   const label=document.createElement('label'),input=document.createElement('input');input.type='checkbox';
-  input.disabled=!eligible.includes(c.id);
-  input.checked=!input.disabled&&(q.format==='structured'?(p.reviews[q.id]??[]).includes(c.id):p.reviews[q.id]===1);
-  const note=input.disabled?(c.id==='r4'?' — correct numeric final answer required':' — submitted working required'):'';
-  label.append(input,document.createTextNode(c.criterion+' ('+c.marks+' mark)'+note));fs.append(label);inputs.push({input,id:c.id})
+  const allowed=eligible.includes(c.id),accuracy=c.id==='r4';
+  input.disabled=!allowed||accuracy;
+  input.checked=allowed&&(accuracy||(q.format==='structured'?(p.reviews[q.id]??[]).includes(c.id):p.reviews[q.id]===1));
+  const note=accuracy?(allowed?' — correct final answer, fixed on confirmation':' — correct numeric final answer required'):(!allowed?' — submitted working required':'');
+  label.append(input,document.createTextNode(c.criterion+' ('+c.marks+' mark)'+note));fs.append(label);inputs.push({input,id:c.id,allowed})
  }
  addText(fs,'p','Select only demonstrated achievements, not the number of steps written. Marks are provisional.');
  const confirm=addText(fs,'button','Confirm reviewed marks');
  confirm.onclick=()=>{
   if(stale||p!==state()||p.submitted===null||screen!=='results')return;
   const had=Object.hasOwn(p.reviews,q.id),previous=p.reviews[q.id];
-  const selection=q.format==='structured'?inputs.filter(x=>x.input.checked&&!x.input.disabled).map(x=>x.id):Number(inputs[0].input.checked);
+  const selection=q.format==='structured'?inputs.filter(x=>x.input.checked&&x.allowed).map(x=>x.id):Number(inputs[0].input.checked);
   let d;try{d=commitExamReview(session,session.active,q,selection)}catch(e){notify(e.message);return}
   if(!save()){if(had)p.reviews[q.id]=previous;else delete p.reviews[q.id];return}
   const correct=d.earned===q.marks,src=q.sourceId??q.id;

@@ -88,6 +88,6 @@ export function structuredReviewEligibility(q,response={}){
 }
 export function reviewStructured(q,selected,response={}){
  const allowed=structuredReviewEligibility(q,response);
- if(!Array.isArray(selected)||new Set(selected).size!==selected.length||selected.some(id=>!allowed.includes(id)))throw Error('Review criterion not eligible for the submitted answer and working');
+ if(!Array.isArray(selected)||new Set(selected).size!==selected.length||selected.some(id=>!allowed.includes(id))||(allowed.includes('r4')&&!selected.includes('r4')))throw Error('Review criteria must match the submitted answer and working');
  return selected.length;
 }

@@ -28,7 +28,7 @@ test('all 58 structured variants enforce exact eligible criteria for every check
    assert.equal(initial.confirmed,0);
    assert.equal(initial.pending,allowed.length);
    for(const selection of allSelections){
-    const valid=selection.every(id=>allowed.includes(id));
+    const valid=selection.every(id=>allowed.includes(id))&&(!allowed.includes('r4')||selection.includes('r4'));
     if(valid){assert.equal(reviewStructured(q,selection,r),selection.length);assert.equal(scoreSGPaper([q],{[q.id]:r},{[q.id]:selection}).confirmed,selection.length)}
     else{
      assert.throws(()=>reviewStructured(q,selection,r));
@@ -46,6 +46,7 @@ test('answers only, method only and wrong answers cannot exceed allowed marks; d
  const q={...structured[0],answer:.5};
  assert.equal(scoreSGPaper([q],{[q.id]:{answer:'1/2'}}).pending,1);
  assert.equal(scoreSGPaper([q],{[q.id]:{answer:'1/2'}},{[q.id]:['r4']}).confirmed,1);
+ assert.throws(()=>scoreSGPaper([q],{[q.id]:{answer:'1/2'}},{[q.id]:[]}));
  const r={[q.id]:{answer:'0.6',working:'valid method with arithmetic error'}};
  assert.equal(scoreSGPaper([q],r,{[q.id]:['r1','r2','r3']}).confirmed,3);
  assert.throws(()=>scoreSGPaper([q],r,{[q.id]:ids}));
@@ -116,7 +117,7 @@ test('review screen handler disables unearned criteria, refuses pre-submission a
  let article=el('article');context.reviewQuestion(q,p,article,false);assert.equal(article.children.length,0);
  submitPaper(s,'p2',103000);context.reviewQuestion(q,p,article,false);
  const field=article.children[0],checks=field.children.filter(c=>c.tag==='label').map(c=>c.children[0]),button=field.children.find(c=>c.tag==='button');
- assert.deepEqual(checks.map(c=>!!c.disabled),[true,true,true,false]);
+ assert.deepEqual(checks.map(c=>!!c.disabled),[true,true,true,true]);assert.equal(checks[3].checked,true);
  for(const c of checks)c.checked=true;button.onclick();
  assert.equal(p.reviews[q.id],undefined);assert.equal(historyWrites,0);assert.equal(rerenders,0);
  written=true;button.onclick();assert.deepEqual(Array.from(p.reviews[q.id]),['r4']);assert.equal(historyWrites,1);assert.equal(rerenders,1);
