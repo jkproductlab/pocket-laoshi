@@ -39,8 +39,8 @@ test('A7a 032 mixed-rank authentic whole options; 053 remains feasible without f
  assert.ok(v.options.every(o=>Number(o.label)>0&&Number(o.label)<240));
  assert.equal(new Set(v.options.map(o=>o.label)).size,4);
 });
-test('Percentage topic aggregate rank concentration improved without excluding any items',()=>{
- const items=bank.filter(q=>q.topic==='Percentage'&&q.ao!=='AO3');assert.equal(items.length,27);
+test('A7a unchanged percentage-of-whole and percentage-whole rank distribution',()=>{
+ const items=bank.filter(q=>q.topic==='Percentage'&&q.ao!=='AO3'&&Number(q.id.slice(-3))<64);assert.equal(items.length,18);
  const ranks=[0,0,0,0];for(const q of items){const m=makeMCQ(q,1);assert.ok(m);ranks[m.options.map(x=>Number(x.label)).sort((a,b)=>a-b).indexOf(q.answer)]++;}
- assert.ok(Math.max(...ranks)<=11,JSON.stringify(ranks)); // A6c peak: 14/27.
+ assert.deepEqual(ranks,[0,9,7,2]); // A7a-controlled subset; A7b checks the full topic separately.
 });
