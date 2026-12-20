@@ -1,9 +1,11 @@
 import {canonical,hashObject,exactKeys} from './canonical.mjs';
 import {canonicalFamily} from './package-builder.mjs';
+import {conversionRegistry} from './p6-conversion-registry.mjs';
 import {decimalRegistry} from './p6-decimal-registry.mjs';
 import {batchRegistry} from './p6-batch-registry.mjs';
 import {batchItemKeys} from './p6-batch.mjs';
 const specs={
+ ...Object.fromEntries(Object.keys(conversionRegistry).map(id=>[id,batchItemKeys])),
  ...Object.fromEntries(Object.keys(decimalRegistry).map(id=>[id,batchItemKeys])),
  ...Object.fromEntries(Object.keys(batchRegistry).map(id=>[id,batchItemKeys])),
  'proper-fraction-division-decimal': ['id','parameters','status','stem','answer','hint','solution','numeric','mcq','mcqExclusion','alternatives','rejectedOptions'],

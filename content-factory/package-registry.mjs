@@ -1,10 +1,12 @@
 // Pinned development registry; no curriculum approval. No answer-bearing generators imported.
 import {batchRegistry} from './p6-batch-registry.mjs';
 import {decimalRegistry} from './p6-decimal-registry.mjs';
+import {conversionRegistry} from './p6-conversion-registry.mjs';
 export const STATUS='experimental-not-for-release';
 const entries={
  ...Object.fromEntries(Object.entries(batchRegistry).map(([id,r])=>[id,{...r,kind:"batch-ledger"}])),
  ...decimalRegistry,
+ ...conversionRegistry,
  'proper-fraction-division-decimal':{kind:'fraction',revision:1,objective:'PL-001 P5/P6 divide proper fraction by proper fraction',seed:'cf001',count:297,sourceHash:'59500c9a98fc43ce5e0aab56b4a330dea6fbcbdef4f0ac3a33f404cbdd4c0758',idPrefix:'cf-sg-p6-fraction-div-v1-',unit:'decimal'},
  'rectangular-corner-cutout-area':{kind:'geometry',revision:1,objective:'PL-001 P5/P6 L-shaped composite area',seed:'cf002b',count:881,sourceHash:'b9aa8d387a4ab1f300828b2657dd6204f2fce9242cb5fee9840b3bbedc3d7adc',idPrefix:'cf-sg-p6-cutout-area-v1-',unit:'cm²'}
 };
