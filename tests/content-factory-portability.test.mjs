@@ -24,8 +24,8 @@ test('signed item policy modes resist re-signed tampering and trusted wrapper ha
  for(const id of portabilityIds){
   const s=buildPortability(id),p=createV2(id,s,privateKey,window),e=p.publicEnvelope,mode=registry[id].answerMode;
   assert.equal(immutableRegisteredLedger(id).sha256,s.sha256);assert.equal(verifyV2Complete(p,policy,s),s.payload.items.length);
-  const pub=verifyV2Public(e,policy).questions;assert.equal(pub.schemaVersion,2);assert.equal(JSON.parse(e.manifestText).schemaVersion,2);
-  for(const i of pub.items){assert.deepEqual(Object.keys(i).sort(),['answerMode','format','id','stem','unit']);assert.equal(i.answerMode,mode);}
+  const pub=verifyV2Public(e,policy).questions;assert.equal(pub.schemaVersion,3);assert.equal(JSON.parse(e.manifestText).schemaVersion,3);
+  for(const i of pub.items){assert.deepEqual(Object.keys(i).sort(),['format','id','stem','unit']);assert.equal(JSON.parse(e.manifestText).defaultAnswerMode,mode);}
   const first=s.payload.items[0];
   assert.equal(gradeVerifiedAnswer(p,policy,s,first.id,first.answer),'correct');
   assert.equal(gradeVerifiedAnswer(p,policy,s,first.id,'999999'),'incorrect');
@@ -33,7 +33,7 @@ test('signed item policy modes resist re-signed tampering and trusted wrapper ha
   assert.equal(gradeVerifiedAnswer(p,policy,s,first.id,alt),mode==='integer-only'?'invalid':'correct');
   if(mode==='decimal-or-fraction'){const [w,r,m]=first.parameters;assert.equal(gradeVerifiedAnswer(p,policy,s,first.id,(1000*w+r+m)+'/1000'),'correct');}
   else assert.equal(gradeVerifiedAnswer(p,policy,s,first.id,first.answer+'/1'),'invalid');
-  for(const mutate of [d=>d.items[0].answerMode=mode==='integer-only'?'decimal-or-fraction':'integer-only',d=>delete d.items[0].answerMode,d=>d.items[0].answerMode='unknown',d=>d.items[0].answerMode=null,d=>d.items[0].answer='999',d=>d.schemaVersion=1]){
+  for(const mutate of [d=>d.items[0].answerMode=mode==='integer-only'?'decimal-or-fraction':'integer-only',d=>d.items[0].answerMode=mode,d=>d.items[0].answerMode='unknown',d=>d.items[0].answerMode=null,d=>d.items[0].answer='999',d=>d.schemaVersion=1]){
    const changed=resign(e,mutate);assert.throws(()=>verifyV2Public(changed,policy));assert.throws(()=>gradeVerifiedAnswer({...p,publicEnvelope:changed},policy,s,first.id,first.answer));
   }
   assert.throws(()=>gradeVerifiedAnswer(p,policy,s,'missing',first.answer));

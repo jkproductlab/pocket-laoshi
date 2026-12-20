@@ -41,7 +41,7 @@ test('two conversion families use exact 3dp answers and signed private grading f
   const pub=verifyV2Public(e,policy).questions,priv=JSON.parse(p.privateText);
   assert.equal(new Set(priv.items.map(i=>i.answer)).size,50);
   for(const [index,i] of pub.items.entries()){
-   assert.deepEqual(Object.keys(i).sort(),['answerMode','format','id','stem','unit']);const j=priv.items[index];assert.equal(j.id,i.id);
+   assert.deepEqual(Object.keys(i).sort(),['format','id','stem','unit']);const j=priv.items[index];assert.equal(j.id,i.id);
    const [w,r]=s.payload.items[index].parameters;assert.equal(evaluateExactAnswer(j.answer,(w*1000+r)+'/1000','decimal-or-fraction'),'correct');
    assert.equal(evaluateExactAnswer(j.answer,j.answer+'0'),'correct');assert.equal(evaluateExactAnswer(j.answer,j.answer+' '+i.unit),'invalid');
    dp3+=Number(j.answer.split('.')[1].length===3);count++;
@@ -54,9 +54,9 @@ test('two conversion families use exact 3dp answers and signed private grading f
  }assert.equal(count,100);assert.equal(dp3,75);
 });
 
-test('all fourteen registered family canonical answer keys fit the evaluator bounds',()=>{
+test('all fifteen registered family canonical answer keys fit the evaluator bounds',()=>{
  let used=0;for(const id of Object.keys(registry)){
   const l=canonicalFamily(id);
   for(const i of l.payload.items){assert.equal(evaluateExactAnswer(i.answer,i.answer),'correct',i.id);used++;}
- }assert.equal(used,3095);
+ }assert.equal(used,3175);
 });
