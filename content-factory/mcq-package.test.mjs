@@ -1,0 +1,46 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {generateKeyPairSync,sign} from 'node:crypto';
+import {buildPercentageMCQ} from './percentage-mcq.mjs';
+import {createMCQPackage,verifyMCQComplete,gradeMCQBatch} from './mcq-package.mjs';
+import {verifyMCQPublic} from './mcq-public-verifier.mjs';
+import {canonical,hashText} from './canonical.mjs';
+const {privateKey,publicKey}=generateKeyPairSync('ed25519');
+const policy={trustedPublicKey:publicKey,now:100,activeVersion:1,revokedKeyIds:[]};
+const make=()=>createMCQPackage(privateKey,{version:1,issuedAt:90,expiresAt:200});
+const rows=buildPercentageMCQ();
+test('independent arithmetic and balanced positions',()=>{
+ const counts=[0,0,0,0];assert.equal(rows.length,40);
+ for(const r of rows){const [,p,part]=r.stem.match(/^(\d+)% of a number is (\d+)/);const idx=r.options.findIndex(o=>o.id===r.answer);assert.equal(Number(r.options[idx].text)*Number(p),Number(part)*100);assert.equal(new Set(r.options.map(o=>o.text)).size,4);counts[idx]++;}
+ assert.deepEqual(counts,[10,10,10,10]);
+});
+test('public and complete verification, no explicit answer fields',()=>{
+ const p=make();const q=verifyMCQPublic(p.publicEnvelope,policy).questions;
+ assert.equal(q.items.length,40);for(const i of q.items)assert.deepEqual(Object.keys(i).sort(),['format','id','options','stem']);
+ verifyMCQComplete(p,policy);
+});
+test('all options and invalid inputs',()=>{
+ const p=make();
+ for(const o of ['o1','o2','o3','o4','unknown',null,{},['o1']]){
+ const results=gradeMCQBatch(p,policy,rows.map(r=>({itemId:r.id,input:o})));
+ assert.deepEqual(results.map(r=>r.outcome),rows.map(r=>typeof o!=='string'||!['o1','o2','o3','o4'].includes(o)?'invalid':r.answer===o?'correct':'incorrect'));
+ }
+});
+test('version, expiry, wrong key, revocation',()=>{
+ const p=make();for(const change of [{activeVersion:2},{now:200},{now:89},{trustedPublicKey:generateKeyPairSync('ed25519').publicKey},{revokedKeyIds:[JSON.parse(p.publicEnvelope.manifestText).keyId]}])assert.throws(()=>verifyMCQComplete(p,{...policy,...change}));
+});
+test('tamper and re-sign',()=>{
+ for(const target of ['publicText','privateText']){
+ const p=make(),e=p.publicEnvelope,m=JSON.parse(e.manifestText);
+ const q=JSON.parse(target==='publicText'?e.publicText:p.privateText);
+ if(target==='publicText'){q.items[0].options.reverse();e.publicText=canonical(q);m.publicHash=hashText(e.publicText);}
+ else{q.items[0].answer='o4';p.privateText=canonical(q);m.privateHash=hashText(p.privateText);}
+ assert.throws(()=>verifyMCQComplete(p,policy));
+ e.manifestText=canonical(m);e.signature=sign(null,Buffer.from(e.manifestText),privateKey).toString('base64url');
+ assert.throws(()=>verifyMCQComplete(p,policy));
+ }
+});
+test('malformed batches fail closed',()=>{
+ const p=make(),r={itemId:rows[0].id,input:'o1'};
+ for(const b of [[],[r,r],[{...r,itemId:'unknown'}],[{...r,extra:true}],Array(1),[{itemId:r.itemId,get input(){throw Error('getter invoked');}}]])assert.throws(()=>gradeMCQBatch(p,policy,b));
+});
