@@ -34,7 +34,7 @@ test('new numeric families use shared bounded v2 pipeline with ephemeral keys',(
   for(const x of [e.policyText,e.manifestText])assert.ok(Buffer.byteLength(x)<limits.manifestBytes);
   for(const x of [e.publicText,p.privateText])assert.ok(Buffer.byteLength(x)<limits.artifactBytes);
   const pub=verifyV2Public(e,policy).questions;
-  for(const i of pub.items)assert.deepEqual(Object.keys(i).sort(),['format','id','stem','unit']);
+  for(const i of pub.items)assert.deepEqual(Object.keys(i).sort(),['answerMode','format','id','stem','unit']);
   assert.throws(()=>verifyV2Public({...e,publicText:e.publicText+' '},policy));
   assert.throws(()=>verifyV2Complete({...p,privateText:p.privateText+' '},policy,s));
  }

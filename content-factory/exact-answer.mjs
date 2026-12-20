@@ -21,11 +21,12 @@ function fraction(s){
 // Outer ASCII spaces are accepted; no unit suffix, comma, exponent, sign +,
 // mixed fraction, Unicode or internal whitespace. Negative zero input equals zero.
 export function evaluateExactAnswer(expected,input,mode='decimal-only'){
- if(mode!=='decimal-only'&&mode!=='decimal-or-fraction')throw Error('unknown answer policy');
+ if(mode!=='decimal-only'&&mode!=='decimal-or-fraction'&&mode!=='integer-only')throw Error('unknown answer policy');
  if(!isCanonicalDecimal(expected))throw Error('noncanonical expected answer');
- const target=decimal(expected);if(!target)throw Error('expected answer outside bounds');
+ const target=decimal(expected);if(!target||(mode==='integer-only'&&expected.includes('.')))throw Error('expected answer outside bounds');
  if(typeof input!=='string'||input.length>MAX_INPUT)return 'invalid';
  const s=input.replace(/^ +| +$/g,'');
+ if(mode==='integer-only'&&!/^-?(0|[1-9][0-9]*)(?![\s\S])/.test(s))return 'invalid';
  const value=decimal(s)||(mode==='decimal-or-fraction'?fraction(s):null);
  if(!value)return 'invalid';
  return value[0]*target[1]===target[0]*value[1]?'correct':'incorrect';

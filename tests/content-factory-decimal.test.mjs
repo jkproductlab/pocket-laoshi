@@ -24,7 +24,7 @@ test('two new decimal families pass trusted reconstruction and real v2 signing; 
   const p=createV2(id,s,privateKey,{version:1,issuedAt:900,expiresAt:2000}),e=p.publicEnvelope;
   assert.equal(verifyV2Complete(p,policy,s),s.payload.items.length);
   const pub=verifyV2Public(e,policy).questions,priv=JSON.parse(p.privateText);
-  for(const [index,i] of pub.items.entries()){assert.deepEqual(Object.keys(i).sort(),['format','id','stem','unit']);assert.equal(priv.items[index].id,i.id);assert.ok(isCanonicalDecimal(priv.items[index].answer));noninteger+=Number(priv.items[index].answer.includes('.'));}
+  for(const [index,i] of pub.items.entries()){assert.deepEqual(Object.keys(i).sort(),['answerMode','format','id','stem','unit']);assert.equal(priv.items[index].id,i.id);assert.ok(isCanonicalDecimal(priv.items[index].answer));noninteger+=Number(priv.items[index].answer.includes('.'));}
   const bad=structuredClone(s);bad.payload.items[0].answer+='0';bad.sha256=hashObject(bad.payload);assert.throws(()=>validateSource(id,bad));
   priv.items[0].answer='1.00';const privateText=canonical(priv),m=JSON.parse(e.manifestText);m.privateHash=hashText(privateText);const manifestText=canonical(m),signature=signed(manifestText),pm=JSON.parse(e.policyText);
   pm.innerManifestHash=hashText(manifestText);pm.innerSignatureHash=hashText(signature);const policyText=canonical(pm);
