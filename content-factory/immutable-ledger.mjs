@@ -1,6 +1,9 @@
 import {canonical,hashObject,exactKeys} from './canonical.mjs';
 import {canonicalFamily} from './package-builder.mjs';
+import {batchRegistry} from './p6-batch-registry.mjs';
+import {batchItemKeys} from './p6-batch.mjs';
 const specs={
+ ...Object.fromEntries(Object.keys(batchRegistry).map(id=>[id,batchItemKeys])),
  'proper-fraction-division-decimal': ['id','parameters','status','stem','answer','hint','solution','numeric','mcq','mcqExclusion','alternatives','rejectedOptions'],
  'rectangular-corner-cutout-area': ['id','parameters','status','format','stem','answer','unit','hint','solution','diagram']
 };

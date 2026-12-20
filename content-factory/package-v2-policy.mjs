@@ -3,7 +3,8 @@ import {canonical,hashText} from './canonical.mjs';
 import {boundedBytes,boundedParse,exactEnvelope,limits,plainText} from './bounded-input.mjs';
 import {verifyPublic,keyId} from './package-verifier.mjs';
 import {entry,STATUS} from './package-registry.mjs';
-export const ledgerHashes=Object.freeze({'proper-fraction-division-decimal':'e75fd1153d5fa9adbaf777d904979faf9be6072684b14ea1afcf41ef2239c1bb','rectangular-corner-cutout-area':'38c654b09e5fcf59e11d7aa48f9cc4b70ff437052b048402393d78a35e742ff2'});
+import {batchRegistry} from './p6-batch-registry.mjs';
+export const ledgerHashes=Object.freeze({...Object.fromEntries(Object.entries(batchRegistry).map(([id,r])=>[id,r.sourceHash])),'proper-fraction-division-decimal':'e75fd1153d5fa9adbaf777d904979faf9be6072684b14ea1afcf41ef2239c1bb','rectangular-corner-cutout-area':'38c654b09e5fcf59e11d7aa48f9cc4b70ff437052b048402393d78a35e742ff2'});
 export const MAX_AGE=7*24*60*60;
 export function verifyRaw(text,sig,key){
  if(!(key instanceof KeyObject)||key.type!=='public'||key.asymmetricKeyType!=='ed25519')throw Error('trusted public KeyObject required');
