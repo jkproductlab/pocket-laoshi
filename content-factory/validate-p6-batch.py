@@ -35,6 +35,14 @@ def expected_text(id,p,ans):
     if id=='p6-liquid-capacity':
         l,w,h=p;return(f'A rectangular tank has internal base dimensions {l} cm by {w} cm. Water is {h} cm deep. How much water is in the tank in millilitres?','Find volume in cubic centimetres. One cubic centimetre is one millilitre.',f'{l} × {w} × {h} = {ans} cm³ = {ans} ml.')
     return('The recorded values are '+', '.join(map(str,p))+'. Find their arithmetic mean.','Add all values, then divide by the number of values.',' + '.join(map(str,p))+f' = {sum(p)}; {sum(p)} ÷ {len(p)} = {ans}.')
+# Explicit historical anchor IDs; do not silently include future bank rows.
+anchor_ids={
+'p6-order-of-operations': [f'sg-p6-num-{i:03d}' for i in range(1,23,3)],
+'p6-percent-of-whole': [f'sg-p6-fpr-{i:03d}' for i in range(46,55)],
+'p6-equivalent-ratio': [f'sg-p6-fpr-{i:03d}' for i in range(82,92)],
+'p6-liquid-capacity': [f'sg-p6-geo-{i:03d}' for i in range(54,62)],
+'p6-arithmetic-mean': [f'sg-p6-stat-{i:03d}' for i in range(1,6)]
+}
 for id,(objective,unit,bank,op,domain) in specs.items():
     raw=json.loads((Path(sys.argv[1])/(id+'.json')).read_text());p=raw['payload']
     expected_hash=hashlib.sha256(json.dumps(p,ensure_ascii=False,sort_keys=True,separators=(',',':')).encode()).hexdigest()
@@ -53,8 +61,16 @@ for id,(objective,unit,bank,op,domain) in specs.items():
     check(len({i['id'] for i in items.values()})==len(items) and len({i['stem'] for i in items.values()})==len(items),'unique IDs/stems')
     check(p['counts']==dict(domain=len(domain),accepted=len(items),excluded=len(excl)),'counts')
     anchors=json.loads((Path(__file__).resolve().parent.parent/'sg'/'drafts'/(bank+'.json')).read_text())
-    anchors=[q for q in anchors if q['calculation']['op']==op and (id!='p6-arithmetic-mean' or int(q['id'][-3:])<=5)]
+    anchors=[q for q in anchors if q['id'] in anchor_ids[id]]
+    check(sorted(q['id'] for q in anchors)==sorted(anchor_ids[id]) and all(q['calculation']['op']==op for q in anchors),'pinned anchors')
     for q in anchors:
         c=q['calculation'];k=tuple(c[j] for j in {'addProduct':['x','y','z'],'percent':['n','p'],'ratioMissing':['a','b','known'],'water':['l','w','h'],'mean':[]}[op]) if op!='mean' else tuple(c['values'])
         check(k in items and Fraction(items[k]['answer'])==Fraction(str(q['answer'])) and q['objectiveRef']==objective,'anchor '+q['id'])
+    if id=='p6-arithmetic-mean':
+        breakdown={'nonascending-only':0,'noninteger-only':0,'both':0}
+        for k in excl:
+            a=sorted(k)!=list(k); b=Fraction(sum(k),len(k)).denominator!=1
+            breakdown['both' if a and b else 'nonascending-only' if a else 'noninteger-only']+=1
+        check(sum(breakdown.values())==len(excl),'exclusion breakdown')
+        print(json.dumps(dict(id=id,exclusionBreakdown=breakdown)))
     print(json.dumps(dict(id=id,counts=p['counts'],anchors=len(anchors),hash=raw['sha256'])))

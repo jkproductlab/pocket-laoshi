@@ -21,9 +21,9 @@ export function verifyPublic({manifestText,signature,publicText},trustedPublicKe
  if(p.schemaVersion!==1||p.status!==STATUS||p.familyId!==m.familyId||!Array.isArray(p.items)||p.items.length!==m.count)throw Error('public contract');
  const ids=new Set();
  for(const i of p.items){
-  exactKeys(i,r.unit==='cm²'?['id','stem','format','unit','diagram']:['id','stem','format','unit']);
+  exactKeys(i,r.kind==='geometry'?['id','stem','format','unit','diagram']:['id','stem','format','unit']);
   if(typeof i.id!=='string'||!i.id.startsWith(r.idPrefix)||ids.has(i.id)||typeof i.stem!=='string'||!i.stem||i.format!=='numeric'||i.unit!==r.unit)throw Error('public item');ids.add(i.id);
-  if(r.unit==='cm²'){
+  if(r.kind==='geometry'){
    const d=i.diagram;exactKeys(d,['kind','width','height','cutWidth','cutHeight','unit','origin','vertices','alt']);
    const {width:w,height:h,cutWidth:x,cutHeight:y}=d;
    if(![w,h,x,y].every(n=>Number.isSafeInteger(n)&&n>0)||x>=w||y>=h||d.kind!=='lShape'||d.origin!=='top-left'||d.unit!=='cm'||typeof d.alt!=='string'||canonical(d.vertices)!==canonical([[0,0],[w-x,0],[w-x,y],[w,y],[w,h],[0,h]]))throw Error('diagram contract');

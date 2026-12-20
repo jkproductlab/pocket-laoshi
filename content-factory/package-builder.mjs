@@ -2,13 +2,16 @@
 import {sign,createPublicKey} from 'node:crypto';
 import {build as fractionBuild,evaluate as fractionEvaluate} from './fraction-division.mjs';
 import {build as geometryBuild,domain as geometryDomain,evaluate as geometryEvaluate} from './geometry-cutout.mjs';
+import {buildDecimal} from './p6-decimal.mjs';
+import {isCanonicalDecimal} from './exact-decimal.mjs';
 import {buildBatch} from './p6-batch.mjs';
 import {buildCanonicalLedger} from './canonical-ledger.mjs';
 import {canonical,hashText,parseCanonical} from './canonical.mjs';
 import {STATUS,entry} from './package-registry.mjs';
 import {registryHash,keyId,verifyPublic} from './package-verifier.mjs';
 function source(id){
- const r=entry(id);const s=r.seed==='cf005'?buildBatch(id):r.unit==='decimal'?fractionBuild(r.seed):geometryBuild(r.seed);
+ const r=entry(id);const build=({'batch-ledger':()=>buildBatch(id),'decimal-ledger':()=>buildDecimal(id),fraction:()=>fractionBuild(r.seed),geometry:()=>geometryBuild(r.seed)})[r.kind];
+ if(!build)throw Error('unregistered family kind');const s=build();
  if(s.sha256!==r.sourceHash||s.payload.items.length!==r.count)throw Error('registered source mismatch');
  return s;
 }
@@ -18,21 +21,22 @@ export function validateSource(id,input){
  const expected=source(id);if(canonical(input)!==canonical(expected))throw Error('source differs from trusted registered build');return expected;
 }
 export function canonicalFamily(id){
- const r=entry(id);if(r.seed==='cf005')return source(id);
+ const r=entry(id);if(r.kind==='batch-ledger'||r.kind==='decimal-ledger')return source(id);
  const family={id,revision:r.revision,objective:r.objective,status:STATUS};
  let domain,evaluate;
- if(r.unit==='decimal'){
+ if(r.kind==='fraction'){
   const gcd=(a,b)=>b?gcd(b,a%b):a,fs=[];
   for(let d=2;d<=10;d++)for(let n=1;n<d;n++)if(gcd(n,d)===1)fs.push([n,d]);
   domain=fs.flatMap(a=>fs.map(b=>[...a,...b]));evaluate=fractionEvaluate;
- }else{domain=geometryDomain();evaluate=geometryEvaluate;}
+ }else if(r.kind==='geometry'){domain=geometryDomain();evaluate=geometryEvaluate;}else throw Error('unregistered family kind');
  const result=buildCanonicalLedger({family,domain,evaluate,seed:r.seed});
  if(canonical(result.payload.items)!==canonical(source(id).payload.items))throw Error('adapter changed items');
  return result;
 }
 function artifacts(id,input){
  const r=entry(id),s=validateSource(id,input).payload;
- const pub={schemaVersion:1,status:STATUS,familyId:id,items:s.items.map(i=>({id:i.id,stem:i.stem,format:'numeric',unit:r.unit,...(r.unit==='cm²'?{diagram:i.diagram}:{})}))};
+ if(r.kind==='decimal-ledger'&&s.items.some(i=>!isCanonicalDecimal(i.answer)))throw Error('decimal answer format');
+ const pub={schemaVersion:1,status:STATUS,familyId:id,items:s.items.map(i=>({id:i.id,stem:i.stem,format:'numeric',unit:r.unit,...(r.kind==='geometry'?{diagram:i.diagram}:{})}))};
  const priv={schemaVersion:1,status:STATUS,familyId:id,items:s.items.map(i=>({id:i.id,answer:i.answer,hint:i.hint,solution:i.solution}))};
  return {publicText:canonical(pub),privateText:canonical(priv)};
 }
