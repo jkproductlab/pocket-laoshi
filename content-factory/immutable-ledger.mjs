@@ -1,0 +1,17 @@
+import {canonical,hashObject,exactKeys} from './canonical.mjs';
+import {canonicalFamily} from './package-builder.mjs';
+const specs={
+ 'proper-fraction-division-decimal': ['id','parameters','status','stem','answer','hint','solution','numeric','mcq','mcqExclusion','alternatives','rejectedOptions'],
+ 'rectangular-corner-cutout-area': ['id','parameters','status','format','stem','answer','unit','hint','solution','diagram']
+};
+function freezeTree(v){if(v&&typeof v==='object'){for(const x of Object.values(v))freezeTree(x);Object.freeze(v);}return v;}
+export function immutableRegisteredLedger(id,input=canonicalFamily(id)){
+ if(!Object.hasOwn(specs,id))throw Error('unregistered ledger');
+ const expected=canonicalFamily(id);
+ // Strict registered reconstruction also checks nested item and exclusion shape.
+ if(canonical(input)!==canonical(expected))throw Error('ledger differs from pinned source');
+ const clone=JSON.parse(canonical(input));
+ for(const i of clone.payload.items)exactKeys(i,specs[id]);
+ if(hashObject(clone.payload)!==clone.sha256)throw Error('ledger digest');
+ return freezeTree(clone);
+}
