@@ -1,0 +1,19 @@
+name: CF012 Thai experimental verification
+on:
+  push:
+    branches: [dev/pl-cf-012-th-money]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/dev/pl-cf-012-th-money'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node content-factory/th-money-pin.mjs
+      - run: node --test content-factory/th-money.test.mjs content-factory/th-money-package.test.mjs
+      - run: node --test tests/*.mjs
