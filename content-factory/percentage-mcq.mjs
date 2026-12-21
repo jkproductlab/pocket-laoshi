@@ -1,24 +1,28 @@
 // CF011 R2: deterministic experimental placement, not secret randomness.
-import {createHash} from 'node:crypto';
+import {createHash,createHmac} from 'node:crypto';
 const hash=s=>createHash('sha256').update(s).digest('hex');
-function permutation(label){
- return Array.from({length:40},(_,i)=>i).sort((a,b)=>hash(label+':'+a).localeCompare(hash(label+':'+b)));
+function permutation(label,seed){
+ const digest=s=>seed===undefined?hash(s):createHmac('sha256',seed).update(s).digest('hex');
+ return Array.from({length:40},(_,i)=>i).sort((a,b)=>digest(label+':'+a).localeCompare(digest(label+':'+b)));
 }
-export function buildPercentageMCQ(){
+export function buildPercentageMCQ(seed){
+ if(seed!==undefined&&(!Buffer.isBuffer(seed)||seed.length!==32))throw Error('generation seed');
+ const digest=s=>seed===undefined?hash(s):createHmac('sha256',seed).update(s).digest('hex');
+ const quantities=seed===undefined?Array.from({length:40},(_,i)=>i):permutation('cf011-r4-quantity',seed);
  const positions=[],ranks=[];
- permutation('cf011-r2-position').forEach((n,i)=>positions[n]=i%4);
- permutation('cf011-r2-rank').forEach((n,i)=>ranks[n]=i%4);
+ permutation('cf011-r2-position',seed).forEach((n,i)=>positions[n]=i%4);
+ permutation('cf011-r2-rank',seed).forEach((n,i)=>ranks[n]=i%4);
  const rows=[];
  for(let n=0;n<40;n++){
-  const p=[10,20,25,40,50][n%5],whole=200+100*n,part=whole*p/100;
+  const p=[10,20,25,40,50][n%5],whole=200+100*quantities[n],part=whole*p/100;
   const id='sg-p6-na2-mcq-'+String(n+1).padStart(3,'0');
-  const lower=[part,whole-part,whole/2,whole-p,part*p/100,part/2].filter((v,i,a)=>Number.isSafeInteger(v)&&v>0&&v<whole&&a.indexOf(v)===i);
+  const lower=[part,whole-part,whole/2,whole-p,part*p/100,part/2,whole/4].filter((v,i,a)=>Number.isSafeInteger(v)&&v>0&&v<whole&&a.indexOf(v)===i);
   const upper=[whole+part,whole+p,whole*2].filter((v,i,a)=>v>whole&&a.indexOf(v)===i);
   const rank=ranks[n],values=[...lower.slice(0,rank),whole,...upper.slice(0,3-rank)];
   if(values.length!==4||new Set(values).size!==4)throw Error('distractor diversity');
-  const options=values.map(v=>({id:'o-'+hash(id+':'+v).slice(0,24),text:String(v)}));
+  const options=values.map(v=>({id:'o-'+digest(id+':'+v).slice(0,24),text:String(v)}));
   const answer=options.find(o=>o.text===String(whole));
-  const distractors=options.filter(o=>o!==answer).sort((a,b)=>hash('order:'+a.id).localeCompare(hash('order:'+b.id)));
+  const distractors=options.filter(o=>o!==answer).sort((a,b)=>digest('order:'+a.id).localeCompare(digest('order:'+b.id)));
   distractors.splice(positions[n],0,answer);
   rows.push({id,stem:p+'% of a number is '+part+'. What is the number?',format:'single-select',options:distractors,answer:answer.id,solution:part+' × 100 ÷ '+p+' = '+whole});
  }
