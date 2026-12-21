@@ -10,6 +10,6 @@ export function buildPercentageChangeLedger(){
  return buildCanonicalLedger({family:{id:percentageChangeId,revision:1,objective:percentageChangeObjective,status},domain,seed:'cf012',evaluate:parameters=>{
   const r=lookup.get(parameters.join(':'));
   const factor=100+(r.direction==='increase'?r.percent:-r.percent);
-  return {item:{id:r.id,parameters,status,format:'numeric',unit:r.unit,stem:r.stem,answer:r.answer,hint:'Find the percentage change, then add or subtract it from the original amount.',solution:r.original+' × '+factor+' ÷ 100 = '+r.answer+'.'}};
+  return {item:{id:r.id,parameters,status,format:'numeric',unit:'number',stem:r.stem,answer:r.answer,hint:'Find the percentage change, then add or subtract it from the original amount.',solution:r.original+' × '+factor+' ÷ 100 = '+r.answer+'.'}};
  }});
 }
