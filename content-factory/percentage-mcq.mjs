@@ -1,14 +1,15 @@
 // CF011 R2: deterministic experimental placement, not secret randomness.
-import {createHash,createHmac} from 'node:crypto';
-const hash=s=>createHash('sha256').update(s).digest('hex');
+import {createHmac,randomBytes} from 'node:crypto';
+// Generate in trusted environment; caller must persist securely and enforce issuance uniqueness.
+export function generateMCQSeed(){return randomBytes(32);}
 function permutation(label,seed){
- const digest=s=>seed===undefined?hash(s):createHmac('sha256',seed).update(s).digest('hex');
+ const digest=s=>createHmac('sha256',seed).update(s).digest('hex');
  return Array.from({length:40},(_,i)=>i).sort((a,b)=>digest(label+':'+a).localeCompare(digest(label+':'+b)));
 }
 export function buildPercentageMCQ(seed){
- if(seed!==undefined&&(!Buffer.isBuffer(seed)||seed.length!==32))throw Error('generation seed');
- const digest=s=>seed===undefined?hash(s):createHmac('sha256',seed).update(s).digest('hex');
- const quantities=seed===undefined?Array.from({length:40},(_,i)=>i):permutation('cf011-r4-quantity',seed);
+ if(!Buffer.isBuffer(seed)||seed.length!==32)throw Error('generation seed');
+ const digest=s=>createHmac('sha256',seed).update(s).digest('hex');
+ const quantities=permutation('cf011-r4-quantity',seed);
  const positions=[],ranks=[];
  permutation('cf011-r2-position',seed).forEach((n,i)=>positions[n]=i%4);
  permutation('cf011-r2-rank',seed).forEach((n,i)=>ranks[n]=i%4);
