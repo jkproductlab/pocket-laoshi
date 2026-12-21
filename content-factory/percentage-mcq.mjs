@@ -1,4 +1,4 @@
-// CF011 R7: seeded experimental distractor selection.
+// CF011 R8: seeded magnitude-aware experimental distractor selection.
 import {createHmac,randomBytes} from 'node:crypto';
 // Generate in trusted environment; caller must persist securely and enforce issuance uniqueness.
 export function generateMCQSeed(){return randomBytes(32);}
@@ -18,8 +18,8 @@ export function buildPercentageMCQ(seed){
  for(let n=0;n<40;n++){
   const p=[10,20,25,40,50][n%5],unit=100/gcd(p,100),whole=unit*(30+quantities[n]*3+parseInt(digest('quantity:'+n).slice(0,4),16)%3),part=whole*p/100;
   const id='sg-p6-na2-mcq-'+String(n+1).padStart(3,'0');
-  const lower=[part,whole-part,whole/2,whole/4,part/2,whole*3/4,whole-unit,whole-2*unit,whole-3*unit].map(v=>Math.round(v/unit)*unit).filter((v,i,a)=>Number.isSafeInteger(v)&&v>0&&v<whole&&a.indexOf(v)===i);
-  const upper=[whole+part,whole*1.5,whole*2,whole*1.25,whole+unit,whole+2*unit,whole+3*unit].map(v=>Math.round(v/unit)*unit).filter((v,i,a)=>v>whole&&a.indexOf(v)===i);
+  const lower=[...Array.from({length:12},(_,j)=>whole-unit*(j+1)),...Array.from({length:8},(_,j)=>whole*(0.55+j*0.05)),part,whole-part,whole/2,whole/4,part/2,whole*3/4,whole-unit,whole-2*unit,whole-3*unit].map(v=>Math.round(v/unit)*unit).filter((v,i,a)=>Number.isSafeInteger(v)&&v>0&&v<whole&&a.indexOf(v)===i);
+  const upper=[...Array.from({length:12},(_,j)=>whole+unit*(j+1)),...Array.from({length:8},(_,j)=>whole*(1.1+j*0.1)),whole+part,whole*1.5,whole*2,whole*1.25,whole+unit,whole+2*unit,whole+3*unit].map(v=>Math.round(v/unit)*unit).filter((v,i,a)=>v>whole&&a.indexOf(v)===i);
   // Prefer comparable digit lengths where possible, without requiring them.
   // Seeded ordering varies the selected misconception/nearby-value candidates.
   const choose=(pool,count,side)=>{
