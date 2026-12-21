@@ -27,9 +27,11 @@ function validTimes(version,issuedAt,expiresAt){
 }
 export function verifyMCQPublic(e,policy){
  exactEnvelope(e,['manifestText','signature','publicText']);
- exactEnvelope(policy,['trustedPublicKey','now','activeVersion','revokedKeyIds']);
- const {trustedPublicKey:key,now,activeVersion,revokedKeyIds}=policy;
+ exactEnvelope(policy,['trustedPublicKey','now','activeVersion','revokedKeyIds','expectedManifestHash']);
+ const {trustedPublicKey:key,now,activeVersion,revokedKeyIds,expectedManifestHash}=policy;
  verifyRaw(e.manifestText,e.signature,key);
+ // Pin must originate from independently approved trusted configuration, never the received envelope.
+ if(typeof expectedManifestHash!=='string'||!/^[a-f0-9]{64}$/.test(expectedManifestHash)||hashText(e.manifestText)!==expectedManifestHash)throw Error('independent manifest approval mismatch');
  if(!Number.isSafeInteger(now)||now<0||!Number.isSafeInteger(activeVersion)||activeVersion<1||!validRevocations(revokedKeyIds)||revokedKeyIds.includes(keyId(key)))throw Error('trust policy');
  const m=boundedParse(e.manifestText,limits.manifestBytes);
  exactEnvelope(m,['schemaVersion','kind','family','status','count','version','issuedAt','expiresAt','keyId','publicHash','privateHash','seedCommitment']);
