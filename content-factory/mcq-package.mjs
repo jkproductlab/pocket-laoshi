@@ -1,9 +1,10 @@
 import {verifyMCQPublic,MAX_AGE,keyId} from './mcq-public-verifier.mjs';
 export {verifyMCQPublic} from './mcq-public-verifier.mjs';
 // CF011 isolated experimental envelope. Numeric registry and schemas unchanged.
-import {sign,createPublicKey,createHmac} from 'node:crypto';
+import {sign,createPublicKey,createHmac,KeyObject} from 'node:crypto';
 import {canonical,hashText} from './canonical.mjs';
 import {boundedBytes,exactEnvelope,limits} from './bounded-input.mjs';
+import {reserveMCQSeed} from './mcq-seed-ledger.mjs';
 import {buildPercentageMCQ,evaluateOption} from './percentage-mcq.mjs';
 const family='sg-p6-na2-percentage-mcq',status='experimental-not-for-release';
 function seedCommitment(seed){return createHmac('sha256',seed).update('cf011-seeded-v2-commitment').digest('hex');}
@@ -14,9 +15,11 @@ function artifacts(seed){
 function validTimes(version,issuedAt,expiresAt){
  if(!Number.isSafeInteger(version)||version<1||!Number.isSafeInteger(issuedAt)||issuedAt<0||!Number.isSafeInteger(expiresAt)||expiresAt<=issuedAt||expiresAt-issuedAt>MAX_AGE)throw Error('issuance policy');
 }
-export function createMCQPackage(key,{version,issuedAt,expiresAt},seed){
+export function createMCQPackage(key,{version,issuedAt,expiresAt},seed,ledgerDirectory){
+ if(!(key instanceof KeyObject)||key.type!=='private'||key.asymmetricKeyType!=='ed25519')throw Error('trusted private Ed25519 KeyObject required');
  validTimes(version,issuedAt,expiresAt);
  if(!Buffer.isBuffer(seed)||seed.length!==32)throw Error('private generation seed required');
+ reserveMCQSeed(ledgerDirectory,seed);
  const {publicText,privateText}=artifacts(seed);
  const manifestText=canonical({schemaVersion:2,kind:'cf011-mcq',family,status,count:40,seedCommitment:seedCommitment(seed),version,issuedAt,expiresAt,keyId:keyId(createPublicKey(key)),publicHash:hashText(publicText),privateHash:hashText(privateText)});
  return {publicEnvelope:{manifestText,signature:sign(null,Buffer.from(manifestText),key).toString('base64url'),publicText},privateText};
