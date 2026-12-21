@@ -1,16 +1,15 @@
-import {verifyMCQPublic} from './mcq-public-verifier.mjs';
+import {verifyMCQPublic,MAX_AGE,keyId} from './mcq-public-verifier.mjs';
 export {verifyMCQPublic} from './mcq-public-verifier.mjs';
 // CF011 isolated experimental envelope. Numeric registry and schemas unchanged.
-import {sign,createPublicKey} from 'node:crypto';
+import {sign,createPublicKey,createHmac} from 'node:crypto';
 import {canonical,hashText} from './canonical.mjs';
 import {boundedBytes,exactEnvelope,limits} from './bounded-input.mjs';
-import {MAX_AGE} from './package-v2-policy.mjs';
-import {keyId} from './package-verifier.mjs';
 import {buildPercentageMCQ,evaluateOption} from './percentage-mcq.mjs';
 const family='sg-p6-na2-percentage-mcq',status='experimental-not-for-release';
+function seedCommitment(seed){return createHmac('sha256',seed).update('cf011-seeded-v2-commitment').digest('hex');}
 function artifacts(seed){
  const rows=buildPercentageMCQ(seed);
- return {publicText:canonical({schemaVersion:1,family,items:rows.map(({answer,solution,...q})=>q)}),privateText:canonical({schemaVersion:1,family,items:rows.map(({id,answer,solution})=>({id,answer,solution}))})};
+ return {publicText:canonical({schemaVersion:2,family,items:rows.map(({answer,solution,...q})=>q)}),privateText:canonical({schemaVersion:2,family,items:rows.map(({id,answer,solution})=>({id,answer,solution}))})};
 }
 function validTimes(version,issuedAt,expiresAt){
  if(!Number.isSafeInteger(version)||version<1||!Number.isSafeInteger(issuedAt)||issuedAt<0||!Number.isSafeInteger(expiresAt)||expiresAt<=issuedAt||expiresAt-issuedAt>MAX_AGE)throw Error('issuance policy');
@@ -19,13 +18,14 @@ export function createMCQPackage(key,{version,issuedAt,expiresAt},seed){
  validTimes(version,issuedAt,expiresAt);
  if(!Buffer.isBuffer(seed)||seed.length!==32)throw Error('private generation seed required');
  const {publicText,privateText}=artifacts(seed);
- const manifestText=canonical({schemaVersion:1,kind:'cf011-mcq',family,status,count:40,version,issuedAt,expiresAt,keyId:keyId(createPublicKey(key)),publicHash:hashText(publicText),privateHash:hashText(privateText)});
+ const manifestText=canonical({schemaVersion:2,kind:'cf011-mcq',family,status,count:40,seedCommitment:seedCommitment(seed),version,issuedAt,expiresAt,keyId:keyId(createPublicKey(key)),publicHash:hashText(publicText),privateHash:hashText(privateText)});
  return {publicEnvelope:{manifestText,signature:sign(null,Buffer.from(manifestText),key).toString('base64url'),publicText},privateText};
 }
 export function verifyMCQComplete(p,policy,seed){
  if(!Buffer.isBuffer(seed)||seed.length!==32)throw Error('private generation seed required');
  exactEnvelope(p,['publicEnvelope','privateText']);
  const result=verifyMCQPublic(p.publicEnvelope,policy);
+ if(result.manifest.seedCommitment!==seedCommitment(seed))throw Error('seed commitment mismatch');
  boundedBytes(p.privateText,limits.artifactBytes);
  if(hashText(p.privateText)!==result.manifest.privateHash)throw Error('private digest');
  const expected=artifacts(seed);
