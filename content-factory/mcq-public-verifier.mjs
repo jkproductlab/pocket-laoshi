@@ -1,7 +1,26 @@
 import {hashText} from './canonical.mjs';
 import {boundedParse,boundedBytes,exactEnvelope,limits,plainText} from './bounded-input.mjs';
-import {verifyRaw,MAX_AGE} from './package-v2-policy.mjs';
-import {keyId} from './package-verifier.mjs';
+import {KeyObject,verify} from 'node:crypto';
+export const MAX_AGE=7*24*60*60;
+export function keyId(key){
+ if(!(key instanceof KeyObject)||key.type!=='public'||key.asymmetricKeyType!=='ed25519')throw Error('trusted public KeyObject required');
+ return hashText(key.export({type:'spki',format:'der'}).toString('hex'));
+}
+function verifyRaw(text,sig,key){
+ keyId(key);
+ boundedBytes(text,limits.manifestBytes);
+ if(typeof sig!=='string'||!/^[A-Za-z0-9_-]{86}$/.test(sig))throw Error('signature encoding');
+ const bytes=Buffer.from(sig,'base64url');
+ if(bytes.toString('base64url')!==sig||!verify(null,Buffer.from(text),key,bytes))throw Error('bad signature');
+}
+function validRevocations(list){
+ if(!Array.isArray(list)||Object.getPrototypeOf(list)!==Array.prototype||list.length>1024||Reflect.ownKeys(list).length!==list.length+1)return false;
+ for(let i=0;i<list.length;i++){
+  const d=Object.getOwnPropertyDescriptor(list,String(i));
+  if(!d||!Object.hasOwn(d,'value')||typeof d.value!=='string'||!/^[a-f0-9]{64}$/.test(d.value))return false;
+ }
+ return true;
+}
 const family='sg-p6-na2-percentage-mcq',status='experimental-not-for-release';
 function validTimes(version,issuedAt,expiresAt){
  if(!Number.isSafeInteger(version)||version<1||!Number.isSafeInteger(issuedAt)||issuedAt<0||!Number.isSafeInteger(expiresAt)||expiresAt<=issuedAt||expiresAt-issuedAt>MAX_AGE)throw Error('issuance policy');
@@ -11,7 +30,7 @@ export function verifyMCQPublic(e,policy){
  exactEnvelope(policy,['trustedPublicKey','now','activeVersion','revokedKeyIds']);
  const {trustedPublicKey:key,now,activeVersion,revokedKeyIds}=policy;
  verifyRaw(e.manifestText,e.signature,key);
- if(!Number.isSafeInteger(now)||now<0||!Number.isSafeInteger(activeVersion)||activeVersion<1||!Array.isArray(revokedKeyIds)||revokedKeyIds.length>1024||revokedKeyIds.some(x=>typeof x!=='string'||!/^[a-f0-9]{64}$/.test(x))||revokedKeyIds.includes(keyId(key)))throw Error('trust policy');
+ if(!Number.isSafeInteger(now)||now<0||!Number.isSafeInteger(activeVersion)||activeVersion<1||!validRevocations(revokedKeyIds)||revokedKeyIds.includes(keyId(key)))throw Error('trust policy');
  const m=boundedParse(e.manifestText,limits.manifestBytes);
  exactEnvelope(m,['schemaVersion','kind','family','status','count','version','issuedAt','expiresAt','keyId','publicHash','privateHash']);
  validTimes(m.version,m.issuedAt,m.expiresAt);
