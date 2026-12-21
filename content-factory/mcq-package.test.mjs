@@ -2,13 +2,16 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {generateKeyPairSync,sign} from 'node:crypto';
 import {buildPercentageMCQ} from './percentage-mcq.mjs';
-import {createMCQPackage,verifyMCQComplete,gradeMCQBatch} from './mcq-package.mjs';
+import {createMCQPackage,verifyMCQComplete as verifyComplete,gradeMCQBatch as gradeBatch,gradeMCQSingle} from './mcq-package.mjs';
 import {verifyMCQPublic} from './mcq-public-verifier.mjs';
 import {canonical,hashText} from './canonical.mjs';
 const {privateKey,publicKey}=generateKeyPairSync('ed25519');
 const policy={trustedPublicKey:publicKey,now:100,activeVersion:1,revokedKeyIds:[]};
-const make=()=>createMCQPackage(privateKey,{version:1,issuedAt:90,expiresAt:200});
-const rows=buildPercentageMCQ();
+const seed=Buffer.alloc(32,17); // synthetic test fixture only
+const verifyMCQComplete=(p,policy)=>verifyComplete(p,policy,seed);
+const gradeMCQBatch=(p,policy,requests)=>gradeBatch(p,policy,requests,seed);
+const make=()=>createMCQPackage(privateKey,{version:1,issuedAt:90,expiresAt:200},seed);
+const rows=buildPercentageMCQ(seed);
 test('independent arithmetic and balanced positions',()=>{
  const counts=[0,0,0,0],ranks=[0,0,0,0];assert.equal(rows.length,40);
  for(const r of rows){const [,p,part]=r.stem.match(/^(\d+)% of a number is (\d+)/);const idx=r.options.findIndex(o=>o.id===r.answer);assert.equal(Number(r.options[idx].text)*Number(p),Number(part)*100);assert.equal(new Set(r.options.map(o=>o.text)).size,4);counts[idx]++;ranks[r.options.filter(o=>Number(o.text)<Number(r.options[idx].text)).length]++;}
@@ -44,4 +47,35 @@ test('tamper and re-sign',()=>{
 test('malformed batches fail closed',()=>{
  const p=make(),r={itemId:rows[0].id,input:'o1'};
  for(const b of [[],[r,r],[{...r,itemId:'unknown'}],[{...r,extra:true}],Array(1),[{itemId:r.itemId,get input(){throw Error('getter invoked');}}]])assert.throws(()=>gradeMCQBatch(p,policy,b));
+});
+
+test('mandatory private seed and deterministic reconstruction',()=>{
+ const p=make(),other=Buffer.alloc(32,18);
+ assert.deepEqual(make(),p);
+ assert.notDeepEqual(buildPercentageMCQ(seed),buildPercentageMCQ(other));
+ assert.throws(()=>verifyComplete(p,policy,other));
+ assert.throws(()=>verifyComplete(p,policy));
+ assert.throws(()=>createMCQPackage(privateKey,{version:1,issuedAt:90,expiresAt:200}));
+ assert.throws(()=>createMCQPackage(privateKey,{version:1,issuedAt:90,expiresAt:200},Buffer.alloc(31)));
+ assert.ok(!JSON.stringify(p.publicEnvelope).includes(seed.toString('hex')));
+});
+test('single batch parity across all options and invalid inputs',()=>{
+ const p=make();
+ for(const row of rows)for(const input of [...row.options.map(o=>o.id),null,'unknown',{}]){
+ const r={itemId:row.id,input};
+ assert.deepEqual(gradeMCQSingle(p,policy,r,seed),gradeMCQBatch(p,policy,[r])[0]);
+ }
+});
+test('strict public trust policy',()=>{
+ const p=make();
+ const accessor=[];Object.defineProperty(accessor,'0',{get(){throw Error('accessor invoked');}});
+ for(const change of [{trustedPublicKey:privateKey},{trustedPublicKey:generateKeyPairSync('ec',{namedCurve:'prime256v1'}).publicKey},{revokedKeyIds:Array(1)},{revokedKeyIds:accessor},{revokedKeyIds:['bad']}])assert.throws(()=>verifyMCQPublic(p.publicEnvelope,{...policy,...change}));
+});
+test('seed diversity preserves balance and valid arithmetic',()=>{
+ for(let n=0;n<64;n++){
+ const rs=buildPercentageMCQ(Buffer.alloc(32,n)),positions=[0,0,0,0],ranks=[0,0,0,0];
+ assert.equal(rs.length,40);
+ for(const r of rs){const [,p,part]=r.stem.match(/^(\d+)% of a number is (\d+)/);const i=r.options.findIndex(o=>o.id===r.answer),v=Number(r.options[i].text);assert.equal(v*Number(p),Number(part)*100);assert.equal(new Set(r.options.map(o=>o.text)).size,4);positions[i]++;ranks[r.options.filter(o=>Number(o.text)<v).length]++;}
+ assert.deepEqual(positions,[10,10,10,10]);assert.deepEqual(ranks,[10,10,10,10]);
+ }
 });
