@@ -100,3 +100,24 @@ test('ledger rejects insecure mode and symlink',()=>{
 test('bias detector catches synthetic shortcut and reports seeded sample',()=>{
  const synthetic=Array.from({length:40},(_,i)=>({answer:'a',options:[{id:'a',text:'400'},{id:'b',text:'101'},{id:'c',text:'202'},{id:'d',text:'303'}]}));assert.equal(auditNumericMCQ(synthetic).rules.find(r=>r.rule==='divisible:400').accuracy,1);const report=auditNumericMCQ(Array.from({length:64},(_,n)=>buildPercentageMCQ(Buffer.alloc(32,n))).flat());assert.equal(report.count,2560);assert.deepEqual(report.positions,[640,640,640,640]);assert.deepEqual(report.ranks,[640,640,640,640]);console.log('R6 bias top rules',JSON.stringify(report.rules.slice(0,10)));
 });
+
+import {assessMCQQuality} from './mcq-quality-gate.mjs';
+const devSeeds=Array.from({length:64},(_,n)=>Buffer.alloc(32,n));
+const testHoldout=Array.from({length:64},(_,n)=>Buffer.alloc(32,n+64)); // synthetic smoke test, not independent QA holdout
+const arithmeticOracle=r=>{const m=r.stem.match(/^(\d+)% of a number is (\d+)\. What is the number\?$/);return m?Number(m[2])*100/Number(m[1]):NaN;};
+test('quality gate rejects missing, overlapping and invalid evidence',()=>{
+ const base={development:devSeeds,holdout:testHoldout,build:buildPercentageMCQ,oracle:arithmeticOracle};
+ for(const change of [{development:[]},{holdout:devSeeds},{oracle:()=>-1},{build:()=>[]}])assert.equal(assessMCQQuality({...base,...change}).status,'fail');
+});
+test('expanded bias rules detect mean and complement shortcuts',()=>{
+ const rows=[{answer:'b',options:[{id:'a',text:'1'},{id:'b',text:'4'},{id:'c',text:'6'},{id:'d',text:'7'}]}];
+ const report=auditNumericMCQ(rows);
+ assert.equal(report.rules.find(r=>r.rule==='closest-to-mean').accuracy,1);
+ assert.ok(report.rules.some(r=>r.rule==='not:digits:1'));
+});
+test('quality gate reports synthetic smoke sample without asserting acceptance',()=>{
+ const report=assessMCQQuality({development:devSeeds,holdout:testHoldout,build:buildPercentageMCQ,oracle:arithmeticOracle});
+ assert.equal(report.development?.count,2560);assert.equal(report.holdout?.count,2560);
+ assert.ok(['target','warning','fail'].includes(report.status));
+ console.log('R7 smoke gate',JSON.stringify(report));
+});
