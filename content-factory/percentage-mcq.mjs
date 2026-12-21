@@ -1,4 +1,4 @@
-// CF011 R2: deterministic experimental placement, not secret randomness.
+// CF011 R7: seeded experimental distractor selection.
 import {createHmac,randomBytes} from 'node:crypto';
 // Generate in trusted environment; caller must persist securely and enforce issuance uniqueness.
 export function generateMCQSeed(){return randomBytes(32);}
@@ -20,7 +20,17 @@ export function buildPercentageMCQ(seed){
   const id='sg-p6-na2-mcq-'+String(n+1).padStart(3,'0');
   const lower=[part,whole-part,whole/2,whole/4,part/2,whole*3/4,whole-unit,whole-2*unit,whole-3*unit].map(v=>Math.round(v/unit)*unit).filter((v,i,a)=>Number.isSafeInteger(v)&&v>0&&v<whole&&a.indexOf(v)===i);
   const upper=[whole+part,whole*1.5,whole*2,whole*1.25,whole+unit,whole+2*unit,whole+3*unit].map(v=>Math.round(v/unit)*unit).filter((v,i,a)=>v>whole&&a.indexOf(v)===i);
-  const rank=ranks[n],values=[...lower.slice(0,rank),whole,...upper.slice(0,3-rank)];
+  // Prefer comparable digit lengths where possible, without requiring them.
+  // Seeded ordering varies the selected misconception/nearby-value candidates.
+  const choose=(pool,count,side)=>{
+   const digits=String(whole).length;
+   const ordered=pool.slice().sort((a,b)=>{
+    const da=String(a).length===digits?0:1,db=String(b).length===digits?0:1;
+    return da-db||digest('distractor:'+n+':'+side+':'+a).localeCompare(digest('distractor:'+n+':'+side+':'+b));
+   });
+   return ordered.slice(0,count);
+  };
+  const rank=ranks[n],values=[...choose(lower,rank,'lower'),whole,...choose(upper,3-rank,'upper')];
   if(values.length!==4||new Set(values).size!==4)throw Error('distractor diversity');
   const options=values.map(v=>({id:'o-'+digest(id+':'+v).slice(0,24),text:String(v)}));
   const answer=options.find(o=>o.text===String(whole));
