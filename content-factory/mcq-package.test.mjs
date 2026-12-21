@@ -10,9 +10,9 @@ const policy={trustedPublicKey:publicKey,now:100,activeVersion:1,revokedKeyIds:[
 const make=()=>createMCQPackage(privateKey,{version:1,issuedAt:90,expiresAt:200});
 const rows=buildPercentageMCQ();
 test('independent arithmetic and balanced positions',()=>{
- const counts=[0,0,0,0];assert.equal(rows.length,40);
- for(const r of rows){const [,p,part]=r.stem.match(/^(\d+)% of a number is (\d+)/);const idx=r.options.findIndex(o=>o.id===r.answer);assert.equal(Number(r.options[idx].text)*Number(p),Number(part)*100);assert.equal(new Set(r.options.map(o=>o.text)).size,4);counts[idx]++;}
- assert.deepEqual(counts,[10,10,10,10]);
+ const counts=[0,0,0,0],ranks=[0,0,0,0];assert.equal(rows.length,40);
+ for(const r of rows){const [,p,part]=r.stem.match(/^(\d+)% of a number is (\d+)/);const idx=r.options.findIndex(o=>o.id===r.answer);assert.equal(Number(r.options[idx].text)*Number(p),Number(part)*100);assert.equal(new Set(r.options.map(o=>o.text)).size,4);counts[idx]++;ranks[r.options.filter(o=>Number(o.text)<Number(r.options[idx].text)).length]++;}
+ assert.deepEqual(counts,[10,10,10,10]);assert.deepEqual(ranks,[10,10,10,10]);assert.ok(rows.some((r,i)=>r.options[i%4].id!==r.answer));
 });
 test('public and complete verification, no explicit answer fields',()=>{
  const p=make();const q=verifyMCQPublic(p.publicEnvelope,policy).questions;
@@ -21,9 +21,10 @@ test('public and complete verification, no explicit answer fields',()=>{
 });
 test('all options and invalid inputs',()=>{
  const p=make();
- for(const o of ['o1','o2','o3','o4','unknown',null,{},['o1']]){
- const results=gradeMCQBatch(p,policy,rows.map(r=>({itemId:r.id,input:o})));
- assert.deepEqual(results.map(r=>r.outcome),rows.map(r=>typeof o!=='string'||!['o1','o2','o3','o4'].includes(o)?'invalid':r.answer===o?'correct':'incorrect'));
+ for(const idx of [0,1,2,3,-1,-2,-3]){
+ const inputs=rows.map(r=>idx>=0?r.options[idx].id:idx===-1?'unknown':idx===-2?null:{});
+ const results=gradeMCQBatch(p,policy,rows.map((r,i)=>({itemId:r.id,input:inputs[i]})));
+ assert.deepEqual(results.map(r=>r.outcome),rows.map((r,i)=>idx<0?'invalid':r.answer===inputs[i]?'correct':'incorrect'));
  }
 });
 test('version, expiry, wrong key, revocation',()=>{
@@ -34,7 +35,7 @@ test('tamper and re-sign',()=>{
  const p=make(),e=p.publicEnvelope,m=JSON.parse(e.manifestText);
  const q=JSON.parse(target==='publicText'?e.publicText:p.privateText);
  if(target==='publicText'){q.items[0].options.reverse();e.publicText=canonical(q);m.publicHash=hashText(e.publicText);}
- else{q.items[0].answer='o4';p.privateText=canonical(q);m.privateHash=hashText(p.privateText);}
+ else{q.items[0].answer=rows[0].options.find(o=>o.id!==rows[0].answer).id;p.privateText=canonical(q);m.privateHash=hashText(p.privateText);}
  assert.throws(()=>verifyMCQComplete(p,policy));
  e.manifestText=canonical(m);e.signature=sign(null,Buffer.from(e.manifestText),privateKey).toString('base64url');
  assert.throws(()=>verifyMCQComplete(p,policy));
