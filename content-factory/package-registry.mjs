@@ -7,6 +7,7 @@ import {mixedRegistry} from './mixed-registry.mjs';
 import {modes} from './answer-mode.mjs';
 export const STATUS='experimental-not-for-release';
 const entries={
+ 'th-p3-money':{kind:'th-money-ledger',revision:1,objective:'Provisional TH P3 ค 2.1 ป.3/1 money word problems (2551/2560)',seed:'cf012-th',count:200,sourceHash:'1319701b40bb145ba90fe7299c3228d87aa891a44dbd97c01d17b57b4a5bdbdf',idPrefix:'cf-th-p3-money-v1-',unit:'THB',answerMode:'integer-only'},
  ...Object.fromEntries(Object.entries(batchRegistry).map(([id,r])=>[id,{...r,kind:"batch-ledger"}])),
  ...decimalRegistry,
  ...conversionRegistry,
