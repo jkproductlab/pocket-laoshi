@@ -2,6 +2,7 @@
 import {sign,createPublicKey} from 'node:crypto';
 import {build as fractionBuild,evaluate as fractionEvaluate} from './fraction-division.mjs';
 import {build as geometryBuild,domain as geometryDomain,evaluate as geometryEvaluate} from './geometry-cutout.mjs';
+import {buildPercentageChangeLedger} from './percentage-change-ledger.mjs';
 import {buildMixed} from './mixed-division.mjs';
 import {pinnedMode,modeField} from './answer-mode.mjs';
 import {buildPortability} from './portability.mjs';
@@ -15,7 +16,7 @@ import {canonical,hashText,parseCanonical} from './canonical.mjs';
 import {STATUS,entry} from './package-registry.mjs';
 import {registryHash,keyId,verifyPublic} from './package-verifier.mjs';
 function source(id){
- const r=entry(id);const build=({'batch-ledger':()=>buildBatch(id),'decimal-ledger':()=>buildDecimal(id),'conversion-ledger':()=>buildConversion(id),'portability-ledger':()=>buildPortability(id),'mixed-ledger':()=>buildMixed(id),fraction:()=>fractionBuild(r.seed),geometry:()=>geometryBuild(r.seed)})[r.kind];
+ const r=entry(id);const build=({'percentage-change-ledger':()=>buildPercentageChangeLedger(),'batch-ledger':()=>buildBatch(id),'decimal-ledger':()=>buildDecimal(id),'conversion-ledger':()=>buildConversion(id),'portability-ledger':()=>buildPortability(id),'mixed-ledger':()=>buildMixed(id),fraction:()=>fractionBuild(r.seed),geometry:()=>geometryBuild(r.seed)})[r.kind];
  if(!build)throw Error('unregistered family kind');const s=build();
  if(s.sha256!==r.sourceHash||s.payload.items.length!==r.count)throw Error('registered source mismatch');
  return s;
@@ -26,7 +27,7 @@ export function validateSource(id,input){
  const expected=source(id);if(canonical(input)!==canonical(expected))throw Error('source differs from trusted registered build');return expected;
 }
 export function canonicalFamily(id){
- const r=entry(id);if(r.kind==='batch-ledger'||r.kind==='decimal-ledger'||r.kind==='conversion-ledger'||r.kind==='portability-ledger'||r.kind==='mixed-ledger')return source(id);
+ const r=entry(id);if(r.kind==='percentage-change-ledger'||r.kind==='batch-ledger'||r.kind==='decimal-ledger'||r.kind==='conversion-ledger'||r.kind==='portability-ledger'||r.kind==='mixed-ledger')return source(id);
  const family={id,revision:r.revision,objective:r.objective,status:STATUS};
  let domain,evaluate;
  if(r.kind==='fraction'){
