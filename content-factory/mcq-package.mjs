@@ -45,3 +45,8 @@ export function gradeMCQBatch(p,policy,requests){
  }
  return out;
 }
+
+// Single-item grading uses exactly the same verified path as batch grading.
+export function gradeMCQSingle(p,policy,request){
+ return gradeMCQBatch(p,policy,[request])[0];
+}
