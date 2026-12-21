@@ -2,6 +2,7 @@
 import {createHmac,randomBytes} from 'node:crypto';
 // Generate in trusted environment; caller must persist securely and enforce issuance uniqueness.
 export function generateMCQSeed(){return randomBytes(32);}
+function gcd(a,b){return b===0?a:gcd(b,a%b);}
 function permutation(label,seed){
  const digest=s=>createHmac('sha256',seed).update(s).digest('hex');
  return Array.from({length:40},(_,i)=>i).sort((a,b)=>digest(label+':'+a).localeCompare(digest(label+':'+b)));
@@ -15,10 +16,10 @@ export function buildPercentageMCQ(seed){
  permutation('cf011-r2-rank',seed).forEach((n,i)=>ranks[n]=i%4);
  const rows=[];
  for(let n=0;n<40;n++){
-  const p=[10,20,25,40,50][n%5],whole=800+400*quantities[n],part=whole*p/100;
+  const p=[10,20,25,40,50][n%5],unit=100/gcd(p,100),whole=unit*(30+quantities[n]*3+parseInt(digest('quantity:'+n).slice(0,4),16)%3),part=whole*p/100;
   const id='sg-p6-na2-mcq-'+String(n+1).padStart(3,'0');
-  const lower=[part,whole-part,whole/2,whole/4,part/2,whole*3/4].map(v=>Math.round(v/100)*100).filter((v,i,a)=>Number.isSafeInteger(v)&&v>0&&v<whole&&a.indexOf(v)===i);
-  const upper=[whole+part,whole*1.5,whole*2,whole*1.25].map(v=>Math.round(v/100)*100).filter((v,i,a)=>v>whole&&a.indexOf(v)===i);
+  const lower=[part,whole-part,whole/2,whole/4,part/2,whole*3/4,whole-unit,whole-2*unit,whole-3*unit].map(v=>Math.round(v/unit)*unit).filter((v,i,a)=>Number.isSafeInteger(v)&&v>0&&v<whole&&a.indexOf(v)===i);
+  const upper=[whole+part,whole*1.5,whole*2,whole*1.25,whole+unit,whole+2*unit,whole+3*unit].map(v=>Math.round(v/unit)*unit).filter((v,i,a)=>v>whole&&a.indexOf(v)===i);
   const rank=ranks[n],values=[...lower.slice(0,rank),whole,...upper.slice(0,3-rank)];
   if(values.length!==4||new Set(values).size!==4)throw Error('distractor diversity');
   const options=values.map(v=>({id:'o-'+digest(id+':'+v).slice(0,24),text:String(v)}));
