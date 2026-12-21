@@ -7,6 +7,7 @@ import {decimalRegistry} from './p6-decimal-registry.mjs';
 import {batchRegistry} from './p6-batch-registry.mjs';
 import {batchItemKeys} from './p6-batch.mjs';
 const specs={
+ 'th-p3-money':batchItemKeys,
  ...Object.fromEntries(Object.keys(mixedRegistry).map(id=>[id,batchItemKeys])),
  ...Object.fromEntries(Object.keys(portabilityRegistry).map(id=>[id,batchItemKeys])),
  ...Object.fromEntries(Object.keys(conversionRegistry).map(id=>[id,batchItemKeys])),
