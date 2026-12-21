@@ -12,7 +12,7 @@ export function buildPercentageMCQ(){
  for(let n=0;n<40;n++){
   const p=[10,20,25,40,50][n%5],whole=200+100*n,part=whole*p/100;
   const id='sg-p6-na2-mcq-'+String(n+1).padStart(3,'0');
-  const lower=[part,whole-part,whole/2,whole-p].filter((v,i,a)=>v<whole&&a.indexOf(v)===i);
+  const lower=[part,whole-part,whole/2,whole-p,part*p/100,part/2].filter((v,i,a)=>Number.isSafeInteger(v)&&v>0&&v<whole&&a.indexOf(v)===i);
   const upper=[whole+part,whole+p,whole*2].filter((v,i,a)=>v>whole&&a.indexOf(v)===i);
   const rank=ranks[n],values=[...lower.slice(0,rank),whole,...upper.slice(0,3-rank)];
   if(values.length!==4||new Set(values).size!==4)throw Error('distractor diversity');
