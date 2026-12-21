@@ -8,6 +8,7 @@ export function auditNumericMCQ(rows){
  rules.push(['closest-to-mean',(v,vs)=>Math.abs(v-vs.reduce((a,b)=>a+b,0)/4)===Math.min(...vs.map(x=>Math.abs(x-vs.reduce((a,b)=>a+b,0)/4)))]);
  rules.push(['farthest-from-mean',(v,vs)=>Math.abs(v-vs.reduce((a,b)=>a+b,0)/4)===Math.max(...vs.map(x=>Math.abs(x-vs.reduce((a,b)=>a+b,0)/4)))]);
  for(let rank=0;rank<4;rank++)rules.push(['rank:'+rank,(v,vs)=>vs.filter(x=>x<v).length===rank]);
+ rules.push(...rules.map(([name,match])=>['not:'+name,(v,vs)=>!match(v,vs)]));
  const stats=rules.map(([rule])=>({rule,soleMatches:0,soleCorrect:0,expectedCorrect:0}));
  const positions=[0,0,0,0],ranks=[0,0,0,0];
  for(const row of rows){
