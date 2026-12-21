@@ -8,7 +8,7 @@ export function buildThMoney(){
  return buildCanonicalLedger({family:{id:thMoneyId,revision:1,objective:thMoneyObjective,status},domain,seed:'cf012-th',evaluate:parameters=>{
  const [t,i,j]=parameters;
  const a=21+7*i,b=8+3*j;
- const paid=100+50*(i%3);
+ const paid=a+b<100?100:200;
  const names=['มะลิ','ต้น','ฟ้า','นิด','แก้ว'];
  const name=names[(i+j)%names.length];
  let stem,answer,hint,solution;
