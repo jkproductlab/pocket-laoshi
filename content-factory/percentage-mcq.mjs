@@ -15,10 +15,10 @@ export function buildPercentageMCQ(seed){
  permutation('cf011-r2-rank',seed).forEach((n,i)=>ranks[n]=i%4);
  const rows=[];
  for(let n=0;n<40;n++){
-  const p=[10,20,25,40,50][n%5],whole=200+100*quantities[n],part=whole*p/100;
+  const p=[10,20,25,40,50][n%5],whole=800+400*quantities[n],part=whole*p/100;
   const id='sg-p6-na2-mcq-'+String(n+1).padStart(3,'0');
-  const lower=[part,whole-part,whole/2,whole-p,part*p/100,part/2,whole/4].filter((v,i,a)=>Number.isSafeInteger(v)&&v>0&&v<whole&&a.indexOf(v)===i);
-  const upper=[whole+part,whole+p,whole*2].filter((v,i,a)=>v>whole&&a.indexOf(v)===i);
+  const lower=[part,whole-part,whole/2,whole/4,part/2,whole*3/4].map(v=>Math.round(v/100)*100).filter((v,i,a)=>Number.isSafeInteger(v)&&v>0&&v<whole&&a.indexOf(v)===i);
+  const upper=[whole+part,whole*1.5,whole*2,whole*1.25].map(v=>Math.round(v/100)*100).filter((v,i,a)=>v>whole&&a.indexOf(v)===i);
   const rank=ranks[n],values=[...lower.slice(0,rank),whole,...upper.slice(0,3-rank)];
   if(values.length!==4||new Set(values).size!==4)throw Error('distractor diversity');
   const options=values.map(v=>({id:'o-'+digest(id+':'+v).slice(0,24),text:String(v)}));
@@ -30,7 +30,7 @@ export function buildPercentageMCQ(seed){
  return rows;
 }
 export function evaluateOption(options,answer,input){
- if(!Array.isArray(options)||options.length!==4||new Set(options.map(o=>o.id)).size!==4||!options.some(o=>o.id===answer))throw Error('invalid trusted options');
+ if(!Array.isArray(options)||options.length!==4||new Set(options.map(o=>o.id)).size!==4||new Set(options.map(o=>o.text)).size!==4||!options.some(o=>o.id===answer))throw Error('invalid trusted options');
  if(typeof input!=='string'||!options.some(o=>o.id===input))return 'invalid';
  return input===answer?'correct':'incorrect';
 }
