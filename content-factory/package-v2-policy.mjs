@@ -8,7 +8,7 @@ import {portabilityRegistry} from './portability-registry.mjs';
 import {conversionRegistry} from './p6-conversion-registry.mjs';
 import {decimalRegistry} from './p6-decimal-registry.mjs';
 import {batchRegistry} from './p6-batch-registry.mjs';
-export const ledgerHashes=Object.freeze({...Object.fromEntries(Object.entries({...batchRegistry,...decimalRegistry,...conversionRegistry,...portabilityRegistry,...mixedRegistry}).map(([id,r])=>[id,r.sourceHash])),'proper-fraction-division-decimal':'e75fd1153d5fa9adbaf777d904979faf9be6072684b14ea1afcf41ef2239c1bb','rectangular-corner-cutout-area':'38c654b09e5fcf59e11d7aa48f9cc4b70ff437052b048402393d78a35e742ff2'});
+export const ledgerHashes=Object.freeze({'th-p3-money':'1319701b40bb145ba90fe7299c3228d87aa891a44dbd97c01d17b57b4a5bdbdf',...Object.fromEntries(Object.entries({...batchRegistry,...decimalRegistry,...conversionRegistry,...portabilityRegistry,...mixedRegistry}).map(([id,r])=>[id,r.sourceHash])),'proper-fraction-division-decimal':'e75fd1153d5fa9adbaf777d904979faf9be6072684b14ea1afcf41ef2239c1bb','rectangular-corner-cutout-area':'38c654b09e5fcf59e11d7aa48f9cc4b70ff437052b048402393d78a35e742ff2'});
 export const MAX_AGE=7*24*60*60;
 export function verifyRaw(text,sig,key){
  if(!(key instanceof KeyObject)||key.type!=='public'||key.asymmetricKeyType!=='ed25519')throw Error('trusted public KeyObject required');
