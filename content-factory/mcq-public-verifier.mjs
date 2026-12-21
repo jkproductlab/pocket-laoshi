@@ -27,7 +27,7 @@ export function verifyMCQPublic(e,policy){
   if(typeof i.id!=='string'||!/^sg-p6-na2-mcq-[0-9]{3}$/.test(i.id)||ids.has(i.id)||i.format!=='single-select'||!Array.isArray(i.options)||i.options.length!==4)throw Error('item shape');
   ids.add(i.id);plainText(i.stem);
   const texts=new Set(),opts=new Set();
-  for(const o of i.options){exactEnvelope(o,['id','text']);if(!['o1','o2','o3','o4'].includes(o.id)||opts.has(o.id)||texts.has(o.text))throw Error('option shape');plainText(o.text);opts.add(o.id);texts.add(o.text);}
+  for(const o of i.options){exactEnvelope(o,['id','text']);if(typeof o.id!=='string'||!/^o-[a-f0-9]{24}$/.test(o.id)||opts.has(o.id)||texts.has(o.text))throw Error('option shape');plainText(o.text);opts.add(o.id);texts.add(o.text);}
  }
  return {manifest:m,questions:q};
 }
