@@ -1,0 +1,15 @@
+name: CF011 experimental regression
+on:
+  push:
+    branches: [dev/pl-cf-011-mcq]
+permissions:
+  contents: read
+jobs:
+  mcq:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test content-factory/mcq-package.test.mjs
