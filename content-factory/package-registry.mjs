@@ -7,6 +7,7 @@ import {mixedRegistry} from './mixed-registry.mjs';
 import {modes} from './answer-mode.mjs';
 export const STATUS='experimental-not-for-release';
 const entries={
+ 'p6-percentage-change':{kind:'percentage-change-ledger',revision:1,objective:'Provisional SG-P6-NA2 percentage increase and decrease',seed:'cf012',count:200,sourceHash:'1c73fb300fa75ff46cdf0e5a919e8e0393461f36b33272a7a49e842537ba6182',idPrefix:'cf-sg-p6-percentage-change-v1-',unit:'number',answerMode:'integer-only'},
  ...Object.fromEntries(Object.entries(batchRegistry).map(([id,r])=>[id,{...r,kind:"batch-ledger"}])),
  ...decimalRegistry,
  ...conversionRegistry,
