@@ -1,4 +1,8 @@
 import test from 'node:test';
+import {mkdtempSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {generateMCQSeed} from './percentage-mcq.mjs';
 import assert from 'node:assert/strict';
 import {generateKeyPairSync,sign} from 'node:crypto';
 import {buildPercentageMCQ} from './percentage-mcq.mjs';
@@ -10,11 +14,12 @@ const policy={trustedPublicKey:publicKey,now:100,activeVersion:1,revokedKeyIds:[
 const seed=Buffer.alloc(32,17); // synthetic test fixture only
 const verifyMCQComplete=(p,policy)=>verifyComplete(p,policy,seed);
 const gradeMCQBatch=(p,policy,requests)=>gradeBatch(p,policy,requests,seed);
-const make=()=>createMCQPackage(privateKey,{version:1,issuedAt:90,expiresAt:200},seed);
+const issuance={version:1,issuedAt:90,expiresAt:200};
+const make=()=>{const dir=mkdtempSync(join(tmpdir(),'cf011-test-'));try{return createMCQPackage(privateKey,issuance,seed,dir);}finally{rmSync(dir,{recursive:true,force:true});}};
 const rows=buildPercentageMCQ(seed);
 test('independent arithmetic and balanced positions',()=>{
  const counts=[0,0,0,0],ranks=[0,0,0,0];assert.equal(rows.length,40);
- for(const r of rows){const [,p,part]=r.stem.match(/^(\d+)% of a number is (\d+)/);const idx=r.options.findIndex(o=>o.id===r.answer);assert.equal(Number(r.options[idx].text)*Number(p),Number(part)*100);assert.equal(new Set(r.options.map(o=>o.text)).size,4);counts[idx]++;ranks[r.options.filter(o=>Number(o.text)<Number(r.options[idx].text)).length]++;}
+ for(const r of rows){const [,p,part]=r.stem.match(/^(\d+)% of a number is (\d+)/);const idx=r.options.findIndex(o=>o.id===r.answer);assert.equal(Number(r.options[idx].text)*Number(p),Number(part)*100);assert.equal(new Set(r.options.map(o=>o.text)).size,4);assert.ok(r.options.every(o=>Number(o.text)%100===0));counts[idx]++;ranks[r.options.filter(o=>Number(o.text)<Number(r.options[idx].text)).length]++;}
  assert.deepEqual(counts,[10,10,10,10]);assert.deepEqual(ranks,[10,10,10,10]);assert.ok(rows.some((r,i)=>r.options[i%4].id!==r.answer));
 });
 test('public and complete verification, no explicit answer fields',()=>{
@@ -78,4 +83,9 @@ test('seed diversity preserves balance and valid arithmetic',()=>{
  for(const r of rs){const [,p,part]=r.stem.match(/^(\d+)% of a number is (\d+)/);const i=r.options.findIndex(o=>o.id===r.answer),v=Number(r.options[i].text);assert.equal(v*Number(p),Number(part)*100);assert.equal(new Set(r.options.map(o=>o.text)).size,4);positions[i]++;ranks[r.options.filter(o=>Number(o.text)<v).length]++;}
  assert.deepEqual(positions,[10,10,10,10]);assert.deepEqual(ranks,[10,10,10,10]);
  }
+});
+
+test('persistent reservation rejects reuse and schema v1 fails closed',()=>{
+ const dir=mkdtempSync(join(tmpdir(),'cf011-ledger-'));
+ try{const fresh=generateMCQSeed();assert.equal(fresh.length,32);const p=createMCQPackage(privateKey,issuance,fresh,dir);assert.throws(()=>createMCQPackage(privateKey,issuance,fresh,dir));assert.throws(()=>buildPercentageMCQ());const m=JSON.parse(p.publicEnvelope.manifestText);assert.equal(m.schemaVersion,2);assert.match(m.seedCommitment,/^[a-f0-9]{64}$/);verifyComplete(p,policy,fresh);m.schemaVersion=1;const manifestText=canonical(m);assert.throws(()=>verifyMCQPublic({...p.publicEnvelope,manifestText,signature:sign(null,Buffer.from(manifestText),privateKey).toString('base64url')},policy));}finally{rmSync(dir,{recursive:true,force:true});}
 });
