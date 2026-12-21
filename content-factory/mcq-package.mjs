@@ -8,31 +8,33 @@ import {MAX_AGE} from './package-v2-policy.mjs';
 import {keyId} from './package-verifier.mjs';
 import {buildPercentageMCQ,evaluateOption} from './percentage-mcq.mjs';
 const family='sg-p6-na2-percentage-mcq',status='experimental-not-for-release';
-function artifacts(){
- const rows=buildPercentageMCQ();
+function artifacts(seed){
+ const rows=buildPercentageMCQ(seed);
  return {publicText:canonical({schemaVersion:1,family,items:rows.map(({answer,solution,...q})=>q)}),privateText:canonical({schemaVersion:1,family,items:rows.map(({id,answer,solution})=>({id,answer,solution}))})};
 }
 function validTimes(version,issuedAt,expiresAt){
  if(!Number.isSafeInteger(version)||version<1||!Number.isSafeInteger(issuedAt)||issuedAt<0||!Number.isSafeInteger(expiresAt)||expiresAt<=issuedAt||expiresAt-issuedAt>MAX_AGE)throw Error('issuance policy');
 }
-export function createMCQPackage(key,{version,issuedAt,expiresAt}){
+export function createMCQPackage(key,{version,issuedAt,expiresAt},seed){
  validTimes(version,issuedAt,expiresAt);
- const {publicText,privateText}=artifacts();
+ if(!Buffer.isBuffer(seed)||seed.length!==32)throw Error('private generation seed required');
+ const {publicText,privateText}=artifacts(seed);
  const manifestText=canonical({schemaVersion:1,kind:'cf011-mcq',family,status,count:40,version,issuedAt,expiresAt,keyId:keyId(createPublicKey(key)),publicHash:hashText(publicText),privateHash:hashText(privateText)});
  return {publicEnvelope:{manifestText,signature:sign(null,Buffer.from(manifestText),key).toString('base64url'),publicText},privateText};
 }
-export function verifyMCQComplete(p,policy){
+export function verifyMCQComplete(p,policy,seed){
+ if(!Buffer.isBuffer(seed)||seed.length!==32)throw Error('private generation seed required');
  exactEnvelope(p,['publicEnvelope','privateText']);
  const result=verifyMCQPublic(p.publicEnvelope,policy);
  boundedBytes(p.privateText,limits.artifactBytes);
  if(hashText(p.privateText)!==result.manifest.privateHash)throw Error('private digest');
- const expected=artifacts();
+ const expected=artifacts(seed);
  if(expected.publicText!==p.publicEnvelope.publicText||expected.privateText!==p.privateText)throw Error('trusted reconstruction mismatch');
  return result;
 }
-export function gradeMCQBatch(p,policy,requests){
- const result=verifyMCQComplete(p,policy);
- const rows=new Map(buildPercentageMCQ().map(r=>[r.id,r]));
+export function gradeMCQBatch(p,policy,requests,seed){
+ const result=verifyMCQComplete(p,policy,seed);
+ const rows=new Map(buildPercentageMCQ(seed).map(r=>[r.id,r]));
  if(!Array.isArray(requests)||Object.getPrototypeOf(requests)!==Array.prototype||requests.length<1||requests.length>1000||Reflect.ownKeys(requests).length!==requests.length+1)throw Error('batch shape');
  const seen=new Set(),out=[];
  for(let n=0;n<requests.length;n++){
@@ -47,6 +49,6 @@ export function gradeMCQBatch(p,policy,requests){
 }
 
 // Single-item grading uses exactly the same verified path as batch grading.
-export function gradeMCQSingle(p,policy,request){
- return gradeMCQBatch(p,policy,[request])[0];
+export function gradeMCQSingle(p,policy,request,seed){
+ return gradeMCQBatch(p,policy,[request],seed)[0];
 }
