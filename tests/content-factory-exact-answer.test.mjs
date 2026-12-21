@@ -54,9 +54,9 @@ test('two conversion families use exact 3dp answers and signed private grading f
  }assert.equal(count,100);assert.equal(dp3,75);
 });
 
-test('all fifteen registered family canonical answer keys fit the evaluator bounds',()=>{
+test('all sixteen registered family canonical answer keys fit the evaluator bounds',()=>{
  let used=0;for(const id of Object.keys(registry)){
   const l=canonicalFamily(id);
   for(const i of l.payload.items){assert.equal(evaluateExactAnswer(i.answer,i.answer),'correct',i.id);used++;}
- }assert.equal(used,3175);
+ }assert.equal(used,3375);
 });
