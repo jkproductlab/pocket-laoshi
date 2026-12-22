@@ -1,0 +1,6 @@
+# Pocket LaoShi — Jekyll/GitHub Pages build configuration.
+# PL-APP-001 QA assets are owner/QA-only synthetic fixtures and must never be
+# published in a deployable/public build. Keep this exclusion in any future
+# deployment pipeline.
+exclude:
+  - qa/pl-app-001

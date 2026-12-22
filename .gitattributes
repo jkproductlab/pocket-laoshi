@@ -1,0 +1,3 @@
+# PL-APP-001 QA assets are owner/QA-only synthetic fixtures; exclude them
+# from git archive release tarballs / deployable packaging.
+qa/pl-app-001/** export-ignore
