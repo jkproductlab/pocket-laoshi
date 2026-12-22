@@ -1,4 +1,4 @@
-# PL-CORE-001 Round 1 — delivery report (implementation, not independent QA)
+# PL-CORE-001 — delivery report (Rounds 1+3 implementation, not independent QA)
 
 Verdict by gate:
 
@@ -104,3 +104,67 @@ pl-core-001.test.mjs, preserved/percentage-change.mjs,
 preserved/percentage-change-ledger.mjs, preserved/th-money.mjs.
 No existing file modified. Base `a55f1c82`; candidate commit recorded in the
 Register handoff.
+
+
+## Round 3 remediation (ChatGPT Round 2 review, 22 Dec 2026)
+
+Round 2 verdict: CONDITIONAL GO isolated remediation only, NO-GO freeze as
+delivered; 47/47 tests, 800/800 numeric, bias FAIL confirmed incl. fresh
+33.72%. Round 3 preserves Round 1 commit `6c510f9` and fixes all five major
+groups in one commit on the same branch. The successor was NOT tuned and the
+0.30 ceiling was NOT lowered.
+
+1. **Quarantine + R8 fixture.** Successor `sg-p6-na2-mcq-core` is no longer
+   listed and descriptor/generate/familySize/session reject it
+   (`quarantined-family`); it is reachable only by explicitly importing the
+   research-only `mcq-successor.mjs`. The adapter MCQ path now exposes the
+   frozen R8 generator (untouched, `d27d38cc`) as
+   `sg-p6-na2-mcq-r8-fixture`, status
+   `technical-fixture-only-non-educator-experimental`, with versioned
+   content-derived identity. MCQ harness is therefore technical-fixture
+   complete; the misconception-successor educational goal remains NO-GO /
+   deferred (not silently replaced).
+2. **Replay integrity.** Adapter v2 restore strictly validates bounded shape,
+   exact keys, version and public-item identity, and recomputes every saved
+   result from the regenerated private answer. Tampered result
+   (incorrect→correct), `attempts:null`, extra keys, wrong version and
+   oversized payloads are rejected. Invalid non-string/oversized attempts are
+   stored canonically (`inputKind`) and survive reload as invalid, never
+   blank. No private codes/answers in serialized or revision-queue output;
+   internal aggregate evidence is a separate explicitly-internal method.
+3. **Cross-seed identity.** Item ids are
+   `<family>@v<version>:<128-bit content digest>` over family/version/
+   registry/stem/options. Reviewer seeds independent-a/b at index 0 now yield
+   different ids; same-seed replay is stable; 80/80 unique across 2 seeds×40.
+   No raw seed/answer embedded. Applies to R8 fixture without modifying the
+   frozen generator.
+4. **Descriptor provenance/pins.** `verifyDescriptor` requires exact key sets
+   and exact match of every field incl. registry `sourceCommit`/`provenance`
+   (40-zero commit rejected). Local families carry deterministic content
+   digests (algebra `67261496…`, TH time v2 `276344c8…`) and registry hashes,
+   recomputed and checked fail-closed on load; R8 sourceHash is the frozen
+   generator file sha256 (`c0196df9…`, test-verified). Evaluated candidate
+   commit is recorded externally in the Register/report (no self-referential
+   pin, no issuer certification claim). Old ledger hashes/namespaces and
+   cross-registry rejection preserved.
+5. **Option membership.** MCQ input must be exactly one of the item's option
+   ids; `not-one-of-the-options`/non-strings are `invalid`, blank stays
+   `blank`, unknown format is rejected even with blank input. Private option
+   codes are never learner-facing (successor quarantined; R8 fixture has none).
+
+Warnings resolved in the same batch: SG currency word problems carry
+adapter-level `SGD` display unit (family unit `number-or-SGD`; canonical
+CF012 bytes/pin `1c73fb30…` unchanged); TH time v2 reparameterised to
+200/200 distinct stems (was 170/200) with version/digest/oracle updated and
+provisional mapping retained; bounded schema throughout (session ≤64 items,
+≤100 attempts/item, input ≤256 chars, working ≤10000, serialized ≤1MiB,
+exact request/descriptor keys); numeric formatting contract documented in
+adapter/README (plain integer, whitespace/leading zeros accepted, currency/
+decimal/comma/exponent/Thai-numeral forms invalid). No learner-facing grade
+or curriculum claim is made.
+
+Round 3 tests: `pl-core-001.test.mjs` 13/13 (9 original updated + 4 adverse
+probe groups). Baselines rerun in full for Round 3 (see README commands):
+CF009 `tests/*.mjs`, R8 `mcq-package.test.mjs`, CF014 four security files —
+exact counts recorded in the Register handoff. Hosted CI/educator/device/
+operational-security gates remain incomplete, labelled not passed.

@@ -5,8 +5,10 @@
 - M-1 Successor MCQ bias gate FAIL (dev 33.23%, holdout 33.29%, ceiling 0.30;
   top rule divisible:5). Structural: misconception ratios leave the unit grid;
   rank 0 feasible only for p∈{40,50}. Family NO-GO, frozen R8 retained.
-  Possible Round 2/3 directions (new scope): p>50 strata, different stem,
-  or educator-accepted diagnostic-vs-bias tradeoff with explicit owner decision.
+  Round 3: family QUARANTINED research-only (adapter rejects it); frozen R8
+  exposed as technical fixture only. Successor remains deferred NO-GO.
+  Possible future directions (new scope, owner/educator decision): p>50
+  strata, different stem, or educator-accepted diagnostic-vs-bias tradeoff.
   Do not relax thresholds silently.
 
 ## Warnings
@@ -36,3 +38,11 @@
 
 Educator review (SG + Thai), hosted CI, physical-device/offline evidence,
 operational security implementation, runtime integration, seed custody.
+
+## Round 3 closed (Round 2 majors 1–5 + warnings)
+
+Default successor exposure, replay trust, seed-independent identity,
+descriptor provenance gaps, option-membership grading, SG unit labelling,
+TH duplicate stems and unbounded schema — all fixed with adverse-probe tests
+(see REPORT.md Round 3). Remaining: M-1 successor bias (deferred), W-1/W-2
+successor research warnings, W-3 educator mapping, W-5 synthetic-only trust.

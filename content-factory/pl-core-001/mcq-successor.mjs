@@ -1,4 +1,8 @@
-// PL-CORE-001 successor percentage MCQ (experimental, development-only).
+// PL-CORE-001 successor percentage MCQ — QUARANTINED RESEARCH-ONLY (Round 3).
+// Bias gate NO-GO: this module is NOT reachable through adapter.mjs default
+// family selection/generate/session (adapter rejects sg-p6-na2-mcq-core).
+// Import it only explicitly for research/tests/evidence. Do not tune it or
+// lower the 0.30 bias ceiling; frozen R8 is the harness MCQ fixture.
 // Same stem/percentages as frozen R8 (d27d38cc): "p% of a number is A. What is the number?",
 // p in {10,20,25,40,50}, 40 items per seed. Unlike R8, at least 2 of 3 distractors are exact
 // misconception values (PL-CF-013 taxonomy M1-M9) and at most 1 is an M10 arithmetic neighbour.
@@ -9,6 +13,7 @@ import {createHmac} from 'node:crypto';
 
 const gcd=(a,b)=>b?gcd(b,a%b):a;
 
+export const SUCCESSOR_STATUS='quarantined-research-only-no-go';
 export const MISCONCEPTIONS=Object.freeze({
   M1:'Part-as-whole: returns the given part A',
   M2:'Complement amount: finds (100-p)% amount W-A instead of the whole',

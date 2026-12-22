@@ -59,14 +59,14 @@ const algebra=buildSgAlgebra();
 const time=buildThTime();
 const evidence={
   generatedBy:'content-factory/pl-core-001/evidence.mjs',
-  successorMCQ:{dev:assess('dev'),holdout:assess('holdout')},
+  successorMCQ:{status:'quarantined-research-only-no-go',adapterExposure:'none; explicit research import only',dev:assess('dev'),holdout:assess('holdout')},
   preserved:{
     sgPercentageChange:{count:200,pin:buildPercentageChangeLedger().sha256},
     thMoney:{count:200,pin:buildThMoney().sha256},
   },
   newFamilies:{
-    sgAlgebra:{count:algebra.length,oracle:`${algebra.filter(r=>sgAlgebraOracle(r.stem)===Number(r.answer)).length}/${algebra.length}`},
-    thTime:{count:time.length,oracle:`${time.filter(r=>thTimeOracle(r.stem)===Number(r.answer)).length}/${time.length}`},
+    sgAlgebra:{count:algebra.length,distinctStems:new Set(algebra.map(r=>r.stem)).size,oracle:`${algebra.filter(r=>sgAlgebraOracle(r.stem)===Number(r.answer)).length}/${algebra.length}`},
+    thTime:{count:time.length,distinctStems:new Set(time.map(r=>r.stem)).size,oracle:`${time.filter(r=>thTimeOracle(r.stem)===Number(r.answer)).length}/${time.length}`},
   },
   trustBoundary:exerciseTrustBoundary(),
 };

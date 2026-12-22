@@ -65,7 +65,7 @@ export function sgAlgebraOracle(stem){
 
 const thTime=(h,m)=>String(h).padStart(2,'0')+':'+String(m).padStart(2,'0')+' น.';
 
-// TH time: 4 templates x 50 = 200 items, Thai-first stems, answer in minutes
+// TH time v2 (Round 3 dedup): 4 templates x 50 = 200 items, 200 distinct stems, Thai-first, answer in minutes
 // (template 3 answer in hours-and-minutes total minutes), unit "minute".
 export function buildThTime(){
   const rows=[];
@@ -84,8 +84,10 @@ export function buildThTime(){
       stem=`${name}เริ่มทำการบ้านเวลา ${thTime(startH,startM)} ใช้เวลา ${dur} นาที จะทำเสร็จกี่นาทีหลังจากเวลา ${thTime(startH,0)}`;
       answer=startM+dur;hint='นำนาทีที่เริ่มบวกกับเวลาที่ใช้';
       solution=`${startM} + ${dur} = ${answer} นาที`;
-    }else if(t===2){ // hours+minutes to minutes
-      const h=1+(i%4),m=(i*9)%60;
+    }else if(t===2){ // hours+minutes to minutes; (h,m) pairs are distinct for
+      // all 50 i (h block changes every 13, m step 7 is invertible mod 60),
+      // so no duplicate rendered stems (Round 2: previously 170/200 unique).
+      const h=1+Math.floor(i/13),m=(i*7)%60;
       stem=`${h} ชั่วโมง ${m} นาที เป็นเวลาทั้งหมดกี่นาที`;
       answer=h*60+m;hint='1 ชั่วโมงเท่ากับ 60 นาที';
       solution=`${h} × 60 + ${m} = ${answer} นาที`;
@@ -96,7 +98,7 @@ export function buildThTime(){
       solution=`${total} = ${Math.floor(total/60)} × 60 + ${answer} นาที`;
     }
     if(!Number.isSafeInteger(answer)||answer<0)throw Error('time domain');
-    rows.push({id:`cf-th-p3-time-core-v1-${t}-${i}`,stem,answer:String(answer),unit:'minute',hint,solution,template:t});
+    rows.push({id:`cf-th-p3-time-core-v2-${t}-${i}`,stem,answer:String(answer),unit:'minute',hint,solution,template:t});
   }
   return rows;
 }
