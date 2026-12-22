@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Pocket LaoShi — PL-APP-001 local QA</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <header>
+    <small>JK PRODUCT LAB · OWNER/QA ONLY · LOCAL SYNTHETIC</small>
+    <h1>Pocket <span>LaoShi</span></h1>
+    <p id="edition-line">PL-APP-001 fixture practice</p>
+  </header>
+  <section id="disabled" hidden>
+    <h2 tabindex="-1">QA mode is disabled</h2>
+    <p>This isolated prototype only runs on localhost/file with <code>?qa=pl-app-001</code>. It is not a learner, pilot, staging or production build.</p>
+  </section>
+  <section id="app" hidden>
+    <p class="warning" role="note" id="boundary"></p>
+    <p id="storage-status" role="status"></p>
+    <div id="home">
+      <h2 tabindex="-1" id="home-title">Choose fixture practice</h2>
+      <label for="family" id="family-label">Topic / family</label>
+      <select id="family"></select>
+      <label for="language" id="language-label">Language / ภาษา</label>
+      <select id="language"></select>
+      <div class="actions">
+        <button id="start" type="button">Start 8 questions</button>
+        <button id="resume" type="button" class="secondary" hidden>Resume saved QA session</button>
+        <button id="diagnostics" type="button" class="secondary" hidden>R8 technical diagnostics only</button>
+        <button id="reset" type="button" class="secondary">Reset QA session</button>
+      </div>
+      <div id="reset-confirm" hidden role="group" aria-label="Confirm QA reset">
+        <p id="reset-text">Delete only this PL-APP-001 QA session? Existing Pocket LaoShi progress is untouched.</p>
+        <div class="row"><button id="reset-cancel" type="button" class="secondary">Cancel</button>
+        <button id="reset-yes" type="button">Delete QA session</button></div>
+      </div>
+    </div>
+    <div id="quiz" hidden>
+      <p id="status" role="status"></p>
+      <h2 id="question" tabindex="-1"></h2>
+      <p id="unit" class="note"></p>
+      <div id="options" aria-label="Answer choices"></div>
+      <div id="numeric">
+        <label for="answer" id="answer-label">Final answer (plain integer, no unit)</label>
+        <input id="answer" autocomplete="off" inputmode="numeric" maxlength="300">
+      </div>
+      <label for="working" id="working-label">Working (manual review only; no automatic method marks)</label>
+      <textarea id="working" maxlength="10000"></textarea>
+      <div class="actions">
+        <button id="check" type="button">Check answer</button>
+        <button id="hint" type="button" class="secondary">Show hint</button>
+        <button id="solution" type="button" class="secondary">Show solution</button>
+        <button id="pause" type="button" class="secondary">Pause &amp; save</button>
+      </div>
+      <div id="feedback" role="status" aria-live="polite"></div>
+      <div class="actions">
+        <button id="retry" type="button" class="secondary" hidden>Retry this question</button>
+        <button id="next" type="button" hidden>Next question</button>
+      </div>
+    </div>
+    <div id="results" hidden>
+      <h2 tabindex="-1" id="results-title">QA practice review</h2>
+      <p id="score" role="status"></p>
+      <div id="review"></div>
+      <h3 id="revision-title">Revision queue</h3>
+      <div id="revision"></div>
+      <div class="actions">
+        <button id="revise" type="button" class="secondary">Retry revision items</button>
+        <button id="back" type="button">Back to QA home</button>
+      </div>
+    </div>
+    <details id="export-box" hidden>
+      <summary>Recoverable snapshot (copy before closing)</summary>
+      <textarea id="export" readonly aria-label="Recoverable QA session snapshot"></textarea>
+    </details>
+  </section>
+  <footer>Synthetic QA only · no account, tracking, external API or service worker · answers client-visible, formative only</footer>
+</main>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>
