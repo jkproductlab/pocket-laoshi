@@ -3,8 +3,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {POOL} from '../../th/preview/pl-app-002-pool.mjs';
-import {ADAPTER,QA_INK_PREFIX,attempt,createSession,feedbackFor,hintFor,mark,
-  moveTo,normalizeInput,poolItems,poolStats,qaStorageKey,replayMatches,
+import {ADAPTER,QA_INK_PREFIX,attempt,createSession,feedbackFor,hintFor,
+  isQaInkKey,mark,moveTo,normalizeInput,normalizePreviewPath,poolItems,
+  poolStats,qaInkKey,qaInkPrefix,qaStorageKey,replayMatches,
   resetSession,restoreSession,revisionItemIds,saveSession,serializeSession,
   sessionItemIds,sessionSummary,setDraft,setPaused,showHint,validatePool}
   from '../../th/preview/pl-app-002-core.mjs';
@@ -100,7 +101,7 @@ test('persistence: isolated QA slot, CAS save/reset, restore replay, no migratio
   const key=qaStorageKey('/th/preview/index.html');
   assert.equal(key,'pocket-laoshi-qa-pl-app-002-th-v1@/th/preview');
   assert.ok(!key.includes('th-v2-draft-progress'));
-  assert.ok(QA_INK_PREFIX.startsWith('pocket-laoshi-qa-pl-app-002-th-'));
+  assert.equal(QA_INK_PREFIX,'pocket-laoshi-qa-pl-app-002-th-ink');
   const storage=memStorage();
   // Learner-like keys present must remain untouched.
   storage.setItem('pocket-laoshi-th-v2-draft-progress','{"learner":true}');
@@ -143,7 +144,7 @@ test('static integration: existing TH flow, offline precache, isolation boundari
   assert.ok(html.includes('src="pl-app-002.mjs"'));
   assert.ok(html.includes('href="nt.html"')); // NT route preserved
   // Offline: bumped cache precaches QA modules alongside existing assets.
-  assert.ok(sw.includes('laoshi-preview-th-v2-20261222-r43'));
+  assert.ok(sw.includes('laoshi-preview-th-v2-20261222-r44'));
   for(const p of ['./pl-app-002.mjs','./pl-app-002-core.mjs','./pl-app-002-pool.mjs',
     './preview.mjs','./nt.html','../drafts/numbers-operations.json'])
     assert.ok(sw.includes(`'${p}'`),p);
@@ -152,11 +153,69 @@ test('static integration: existing TH flow, offline precache, isolation boundari
     'practice-recovery','thai-practice','serviceWorker.register','sg-p6'])
     assert.ok(!glue.includes(banned),banned);
   assert.ok(glue.includes('qaStorageKey'));
-  assert.ok(glue.includes('QA_INK_PREFIX'));
+  assert.ok(glue.includes('qaInkKey'));
+  assert.ok(!glue.includes('QA_INK_PREFIX+')); // no unscoped ink keys
+  // Screen ownership: legacy show() defers to entered QA; QA observer +
+  // storage-event conflict handling present, no duplicate section unhide.
+  const preview=read('th/preview/preview.mjs');
+  assert.ok(preview.includes('qaOwnsScreen'));
+  assert.ok(preview.includes("$(s).hidden=qa||s!==id"));
+  assert.ok(glue.includes('MutationObserver'));
+  assert.ok(glue.includes("addEventListener('storage'"));
+  assert.ok(html.includes('id="qa002-unpause"'));
+  assert.equal(html.split('id="qa002-load-saved"').length-1,1);
   assert.ok(glue.includes("mountWorkingPad")); // pad reuse
   assert.ok(glue.includes('createVoiceTutor')); // voice reuse
   // Packaging: generator/docs excluded, QA 001 exclusion retained.
   assert.ok(read('_config.yml').includes('qa/pl-app-002'));
   assert.ok(read('_config.yml').includes('qa/pl-app-001'));
   assert.ok(read('.gitattributes').includes('qa/pl-app-002/** export-ignore'));
+});
+
+test('correction: QA ink scoped by normalized path+version+item, no cross-preview sharing',()=>{
+  const item='th-p3-money@v1:abc';
+  assert.equal(normalizePreviewPath('/th/preview/index.html'),'/th/preview');
+  assert.equal(normalizePreviewPath('/th/preview/'),'/th/preview');
+  assert.equal(normalizePreviewPath('/th/preview/nt.html'),'/th/preview');
+  assert.equal(qaInkKey('/th/preview/index.html',item),
+    'pocket-laoshi-qa-pl-app-002-th-ink-v1@/th/preview/'+item);
+  assert.equal(qaInkKey('/th/preview/',item),qaInkKey('/th/preview',item));
+  // Different deployments/previews and prefix-sibling paths never share.
+  assert.notEqual(qaInkKey('/owner/th/preview/',item),qaInkKey('/th/preview/',item));
+  assert.ok(!isQaInkKey('/th/preview',qaInkKey('/th/preview2',item)));
+  assert.ok(!isQaInkKey('/th/preview2',qaInkKey('/th/preview',item)));
+  assert.ok(isQaInkKey('/th/preview/index.html',qaInkKey('/th/preview/',item)));
+  // Learner ink and pre-correction unscoped QA ink are outside the namespace.
+  assert.ok(!isQaInkKey('/th/preview',
+    'pocket-laoshi-ink-v1@["/th/preview","th-p3-maths","practice","q1","1"]'));
+  assert.ok(!isQaInkKey('/th/preview','pocket-laoshi-qa-pl-app-002-th-ink@'+item));
+  assert.equal(qaInkPrefix('/'),QA_INK_PREFIX+'-v1@//');
+  assert.throws(()=>qaInkKey('/th/preview',''),/ink item/);
+});
+
+test('correction: paused revision position restores exactly (index/view/draft/pause)',()=>{
+  let s=createSession(POOL,{seed:'qa-th-rev',selection:'mixed',count:10});
+  s=attempt(POOL,s,s.itemIds[0],'999999').state;
+  s=attempt(POOL,s,s.itemIds[2],'999999').state;
+  s=setDraft(s,s.itemIds[2],'42');
+  s=setPaused(moveTo(s,2,'revision'),true);
+  const storage=memStorage(),key=qaStorageKey('/th/preview/');
+  const saved=saveSession(storage,key,POOL,s,null);
+  assert.equal(saved.ok,true);
+  const restored=restoreSession(POOL,storage.getItem(key));
+  assert.deepEqual(restored,s);
+  assert.equal(restored.index,2);
+  assert.equal(restored.view,'revision');
+  assert.equal(restored.paused,true);
+  assert.deepEqual(revisionItemIds(restored),[s.itemIds[0],s.itemIds[2]]);
+  // CAS: stale replace/reset against a changed slot both conflict, untouched.
+  const other=createSession(POOL,{seed:'other-tab',selection:'mixed',count:10});
+  assert.equal(saveSession(storage,key,POOL,other,null).reason,'conflict');
+  assert.equal(resetSession(storage,key,null).reason,'conflict');
+  assert.equal(storage.getItem(key),saved.raw);
+  // Storage failure is reported distinctly from conflict.
+  const broken={getItem:()=>saved.raw,setItem:()=>{throw Error('quota')},
+    removeItem:()=>{throw Error('quota')}};
+  assert.equal(saveSession(broken,key,POOL,s,saved.raw).reason,'storage');
+  assert.equal(resetSession(broken,key,saved.raw).reason,'storage');
 });

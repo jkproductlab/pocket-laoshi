@@ -16,7 +16,10 @@ export const ADAPTER=Object.freeze({
 });
 export const SESSION_VERSION=1;
 export const QA_KEY_PREFIX='pocket-laoshi-qa-pl-app-002-th-v1';
-export const QA_INK_PREFIX='pocket-laoshi-qa-pl-app-002-th-ink@';
+// Base only: actual ink keys are scoped by normalized preview path +
+// session version + item identity (see qaInkKey). The pre-correction
+// unscoped '...-ink@<item>' keys are never read, migrated or deleted.
+export const QA_INK_PREFIX='pocket-laoshi-qa-pl-app-002-th-ink';
 export const LIMITS=Object.freeze({
   poolPerFamily:200,minCount:4,maxCount:40,defaultCount:10,
   maxAttemptsPerItem:20,maxInputChars:64,maxSeedChars:64,maxSerializedChars:262144,
@@ -230,9 +233,26 @@ export function sessionSummary(state){
 }
 
 // --- Isolated persistence: one QA slot, exact-snapshot CAS, no migration ---
+export function normalizePreviewPath(pathname){
+  return String(pathname||'/').replace(/(?:index|nt)\.html$/,'').replace(/\/$/,'')||'/';
+}
 export function qaStorageKey(pathname){
-  const path=String(pathname||'/').replace(/(?:index|nt)\.html$/,'').replace(/\/$/,'')||'/';
-  return QA_KEY_PREFIX+'@'+path;
+  return QA_KEY_PREFIX+'@'+normalizePreviewPath(pathname);
+}
+// QA ink namespace for exactly one preview deployment + session version.
+// The trailing '/' boundary means '/th/preview' ink can never match or be
+// reset by '/th/preview2' (or any other preview path), and the item id
+// itself carries its family version (e.g. th-p3-money@v1:...). Learner ink
+// ('pocket-laoshi-ink-v1@...') is a different namespace, never touched.
+export function qaInkPrefix(pathname){
+  return QA_INK_PREFIX+'-v'+SESSION_VERSION+'@'+normalizePreviewPath(pathname)+'/';
+}
+export function qaInkKey(pathname,itemId){
+  if(typeof itemId!=='string'||!itemId)fail('bad-item','ink item id required');
+  return qaInkPrefix(pathname)+itemId;
+}
+export function isQaInkKey(pathname,key){
+  return typeof key==='string'&&key.startsWith(qaInkPrefix(pathname));
 }
 export function serializeSession(pool,state){
   validateState(pool,state);
