@@ -5,3 +5,4 @@
 exclude:
   - qa/pl-app-001
   - qa/pl-app-002
+  - qa/pl-app-003

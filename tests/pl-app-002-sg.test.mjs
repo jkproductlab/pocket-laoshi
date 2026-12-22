@@ -196,10 +196,10 @@ test('preview bundle: no diagnostic data/execution, precache, CSS, surfaces',()=
     assert.ok(html.includes(id),id);
   for(const css of ['#qa002-working-pad .pad-tools .pad-icon',
       '#qa002-working-pad .pad-expanded','#qa002-voice-panel button',
-      '#qa002-confirm{','#pl-app-002 button{min-height:44px}'])
+      '#qa002-confirm{','#pl-app-002 button,#pl-app-003 button{min-height:44px}'])
     assert.ok(html.includes(css),css);
   const sw=read('../sg/preview/sw.js');
-  assert.ok(sw.includes("CACHE=PREFIX+'r48'"));
+  assert.ok(sw.includes("CACHE=PREFIX+'r49'"));
   for(const asset of ['./pl-app-002.mjs','./pl-app-002-adapter.mjs',
       './pl-app-002-fixtures.mjs','../../shared/working-pad-ui.mjs',
       '../../shared/working-pad.mjs','../../shared/voice.mjs','./preview.mjs'])
