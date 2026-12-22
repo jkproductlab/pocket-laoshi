@@ -4,3 +4,4 @@
 # deployment pipeline.
 exclude:
   - qa/pl-app-001
+  - qa/pl-app-002
