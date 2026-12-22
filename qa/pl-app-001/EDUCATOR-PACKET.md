@@ -2,6 +2,12 @@
 
 Provisional synthetic QA fixtures from pinned core 7005d818. Educator signoff is still required; no curriculum/official PSLE/NT claim. Answers below are for reviewer/QA use and are client-visible in the local fixture.
 
+Remediation note (grouped fix): unattempted is now distinct from submitted-blank
+in results (unattempted solutions stay hidden), revision is a view over the
+same session preserving attempt history, and drafts/working are explicitly
+synthetic-only and manual-review only. Educator signoff is still required;
+this packet does not authorize learner use.
+
 Coverage gaps: only two numeric families per edition, 12 sampled fixture items each in app (source families are larger), no diagrams/structured marking, no educational MCQ successor (bias NO-GO quarantined), R8 technical only, TH objective wording/indicator and SG algebra scope need educator confirmation.
 
 ## p6-percentage-change v1 (en-SG, number-or-SGD)

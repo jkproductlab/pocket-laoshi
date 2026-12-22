@@ -3,8 +3,8 @@
 | Gate | Current evidence | Status / stop condition |
 |---|---|---|
 | Synthetic fixture integrity | Pinned core 7005d818; registry hashes in fixtures; quarantine test | QA only; educator signoff absent |
-| Replay/session | v3 budget + recompute + quota/conflict tests | Local only; not authenticated security |
-| Existing app preservation | New `qa/pl-app-001/` files only; separate storage; no SW | Verify exact diff independently |
+| Replay/session | v4 allowlisted restore, CAS save/reset, revision-view, draft/position, adverse + DOM-harness tests | Local only; not authenticated security; browser/device evidence pending |
+| Existing app preservation | `qa/pl-app-001/` plus root packaging exclusions (`_config.yml`, `.gitattributes`); separate storage; no SW; no deploy workflow | Verify exact diff independently; future deploy must keep exclusions |
 | Content/curriculum | 4 provisional numeric families; educator packet | NO-GO learner use until SG/TH educator approval |
 | MCQ | R8 diagnostics only; successor bias NO-GO quarantined | Educational MCQ incomplete |
 | E1 TH NT repetition | Carried forward, untouched | Pilot blocker for NT claims |
